@@ -1,20 +1,61 @@
-{{ $jsHome := resources.Get "js/home.js" | resources.Minify | resources.Fingerprint "sha512" }}
-<div id="background">
-  {{ partial "partials/home/background.html" . }}
+{{ $logo := resources.Get "img/gigigatgat.png" }}
+{{ $about := .Site.GetPage "/about" }}
+{{ $journal := .Site.GetPage "/posts" }}
+{{ $posts := where .Site.RegularPages "Section" "posts" }}
+{{ $postURLs := slice }}
+{{ range $posts }}
+  {{ $postURLs = $postURLs | append .RelPermalink }}
+{{ end }}
+{{ $inventory := .Site.GetPage "/tags" }}
+{{ $recipe := .Site.GetPage "/categories/kitchen" }}
+{{ $trip := .Site.GetPage "/tags/trip" }}
+{{ if not $trip }}
+  {{ $trip = (index .Sites 0).GetPage "/tags/trip" }}
+{{ end }}
+{{ $friends := .Site.GetPage "/friends" }}
+{{ if not $friends }}
+  {{ $friends = (index .Sites 0).GetPage "/friends" }}
+{{ end }}
+{{ $feed := .OutputFormats.Get "RSS" }}
+{{ $items := slice
+  (dict "label" "ABOUT" "icon" "passport.svg" "url" $about.RelPermalink)
+  (dict "label" "JOURNAL" "icon" "posts.svg" "url" $journal.RelPermalink)
+  (dict "label" "INVENTORY" "icon" "inventory.svg" "url" $inventory.RelPermalink)
+  (dict "label" "RECIPE" "icon" "recipe.svg" "url" $recipe.RelPermalink)
+  (dict "label" "TRIP" "icon" "trip.svg" "url" $trip.RelPermalink)
+  (dict "label" "FRIENDS" "icon" "links.svg" "url" $friends.RelPermalink)
+  (dict "label" "RANDOM" "icon" "random.svg" "url" $journal.RelPermalink)
+  (dict "label" "RSS" "icon" "rss.svg" "url" $feed.RelPermalink)
+  (dict "label" "SUPPORT ME" "icon" "kofi-ac.svg" "url" "https://ko-fi.com/gigigatgat")
+}}
+<div class="island-landing">
+  <div class="island-logo-group">
+    <h1>
+      <img class="island-logo nozoom" src="{{ $logo.RelPermalink }}" alt="{{ .Site.Title }}" width="{{ $logo.Width }}" height="{{ $logo.Height }}">
+    </h1>
+    {{ $audioIcon := resources.Get "icons/audio.svg" }}
+    <button class="island-logo-audio" type="button" aria-label="Play GiGiGatGat pronunciation">
+      {{ $audioIcon.Content | safeHTML }}
+    </button>
+    <audio id="island-pronunciation" src="{{ "audio/gigigatgat.mp3" | relURL }}" preload="none"></audio>
+  </div>
+  <nav aria-label="Site navigation">
+    <ul class="island-menu">
+      {{ range $items }}
+        {{ $icon := resources.Get (printf "icons/%s" .icon) }}
+        <li>
+          <a href="{{ .url }}"{{ if and (eq .icon "random.svg") $posts }} data-random-posts="{{ jsonify $postURLs }}"{{ end }}>
+            <img class="nozoom" src="{{ $icon.RelPermalink }}" alt="" width="72" height="72">
+            <span>{{ .label }}</span>
+          </a>
+        </li>
+      {{ end }}
+    </ul>
+  </nav>
 </div>
-<div id="hero" style="display:none">
-  {{ partial "partials/home/hero.html" . }}
-</div>
-<div id="profile" style="display:none">
-  {{ partial "partials/home/profile.html" . }}
-</div>
-<div id="card" style="display:none">
-  {{ partial "partials/home/card.html" . }}
-</div>
-<div id="page" style="display:none">
-  {{ partial "partials/home/page.html" . }}
-</div>
-<section>
-  {{ partial "recent-articles-demo.html" . }}
-</section>
-<script defer type="text/javascript" src="{{ $jsHome.RelPermalink }}" integrity="{{ $jsHome.Data.Integrity }}"></script>
+{{ $audioJS := resources.Get "js/island-pronunciation.js" | minify | fingerprint }}
+<script defer src="{{ $audioJS.RelPermalink }}" integrity="{{ $audioJS.Data.Integrity }}"></script>
+{{ if $posts }}
+  {{ $randomJS := resources.Get "js/island-random.js" | minify | fingerprint }}
+  <script defer src="{{ $randomJS.RelPermalink }}" integrity="{{ $randomJS.Data.Integrity }}"></script>
+{{ end }}

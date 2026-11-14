@@ -1,6 +1,7 @@
 <footer id="site-footer" class="py-10 print:hidden">
+  {{ $isIslandHome := and .IsHome (eq .Site.Params.homepage.layout "custom") }}
   {{/* Footer menu */}}
-  {{ if .Site.Params.footer.showMenu | default true }}
+  {{ if and (not $isIslandHome) (.Site.Params.footer.showMenu | default true) }}
     {{ if .Site.Menus.footer }}
     <nav class="flex flex-row pb-4 text-base font-medium text-neutral-500 dark:text-neutral-400">
       <ul class="flex flex-col list-none sm:flex-row">
@@ -14,58 +15,34 @@
     </nav>
     {{ end }}
   {{ end }}
-  <!-- Add blog running time -->
-  <p class="text-sm mb-1 mr-5 text-neutral-500 dark:text-neutral-400">
-    This blog is live for <span id="runningdays" class="running-days"></span> and counting.
-    <!-- <span id="busuanzi_container_site_uv" style='display:none'>You're the <span id="busuanzi_value_site_uv"></span><sup>th</sup> visitor to this space</span>. -->
+  {{/* Theme attribution */}}
+  {{ if and (not $isIslandHome) (.Site.Params.footer.showThemeAttribution | default true) }}
+  <p class="text-xs text-neutral-500 dark:text-neutral-400">
+    {{ $hugo := printf `<a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
+      href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a>`
+    }}
+    {{ $blowfish := printf `<a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
+      href="https://blowfish.page/" target="_blank" rel="noopener noreferrer">Blowfish</a>` }}
+    {{ i18n "footer.powered_by" (dict "Hugo" $hugo "Theme" $blowfish) | safeHTML }}
   </p>
-  <div class="flex items-center justify-between">
-    {{/* Copyright */}}
-    {{ if .Site.Params.footer.showCopyright | default true }}
-    <p class="text-sm text-neutral-500 dark:text-neutral-400">
-      {{- with replace .Site.Params.copyright "{ year }" now.Year  }}
-      {{ . | emojify | markdownify }}
-      {{- else }}
-      &copy;
-      {{ now.Format "2006" }}
-      {{ .Site.Author.name | markdownify | emojify }}
-      {{- end }}
-    </p>
-    {{ end }}
-
-    {{/* Theme attribution */}}
-    {{ if .Site.Params.footer.showThemeAttribution | default true }}
-    <p class="text-xs text-neutral-500 dark:text-neutral-400">
-      {{ $hugo := printf `<a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
-        href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a>`
-      }}
-      {{ $blowfish := printf `<a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
-        href="https://blowfish.page/" target="_blank" rel="noopener noreferrer">Blowfish</a>` }}
-      {{ i18n "footer.powered_by" (dict "Hugo" $hugo "Theme" $blowfish) | safeHTML }}
-    </p>
-    {{ end }}
-
-  </div>
+  {{ end }}
+  <p class="island-footer-credit text-sm mb-1 text-neutral-500 dark:text-neutral-400" lang="en">
+    {{ with resources.Get "img/wand.png" }}<img class="nozoom" src="{{ .RelPermalink }}" width="18" height="17" alt="">{{ end }}
+    Built by Island Representative Avocado<span id="runningdays"></span>
+  </p>
+  {{ if .Site.Params.footer.showCopyright | default true }}
+  <p class="text-sm text-neutral-500 dark:text-neutral-400">
+    © 2023-{{ now.Year }} 嘰嘰乞乞 All rights reserved.
+  </p>
+  {{ end }}
 
   <script defer src="https://vercount.one/js"></script>
   <!-- embed language toggle-->
   <script src="https://cdn.jsdelivr.net/npm/opencc-js@1.0.5/dist/umd/full.js"></script>
   <script src="/js/language-toggle.js"></script>
 
-  <!-- Add blog running time -->
-  <script>
-    let s1 = '2023-10-24'; //website start date
-    s1 = new Date(s1.replace(/-/g, "/"));
-    let s2 = new Date();
-    let timeDifference = s2.getTime() - s1.getTime();
-
-    let days = Math.floor(timeDifference / (1000 * 60 * 60 * 24));
-    let hours = Math.floor((timeDifference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    let minutes = Math.floor((timeDifference % (1000 * 60 * 60)) / (1000 * 60));
-
-    let result = days + " days, " + hours + " hours, " + minutes + " mins";
-    document.getElementById('runningdays').innerHTML = result;
-  </script>  
+  {{ $counterJS := resources.Get "js/island-counter.js" | minify | fingerprint }}
+  <script defer src="{{ $counterJS.RelPermalink }}" integrity="{{ $counterJS.Data.Integrity }}"></script>
   <script>
     {{ if not .Site.Params.disableImageZoom | default true }}
     mediumZoom(document.querySelectorAll("img:not(.nozoom)"), {
@@ -79,7 +56,7 @@
   {{ $jsProcess = $jsProcess | resources.Minify | resources.Fingerprint "sha512" }}
   <script type="text/javascript" src="{{ $jsProcess.RelPermalink }}" integrity="{{ $jsProcess.Data.Integrity }}"></script>
   {{/* Extend footer - eg. for extra scripts, etc. */}}
-  {{ if templates.Exists "partials/extend-footer.html" }}
+  {{ if and (not $isIslandHome) (templates.Exists "partials/extend-footer.html") }}
   {{ partialCached "extend-footer.html" . }}
   {{ end }}
 </footer>

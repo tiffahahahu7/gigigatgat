@@ -207,3 +207,233 @@ body ::-moz-selection {
     gap: 4px;
     cursor: pointer;
 }
+.island-home {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  min-height: 100svh;
+  height: auto;
+  padding-inline: clamp(0.5rem, 3vw, 2rem);
+  background: #f7f3e7 var(--island-mobile-background) no-repeat center / cover;
+  color: #514533;
+}
+
+@media (min-width: 64rem) {
+  .island-home {
+    background: #f7f3e7 var(--island-desktop-pattern) repeat center top / 46rem;
+  }
+}
+
+.island-home #main-content {
+  display: grid;
+  justify-items: center;
+  align-items: start;
+}
+
+.island-landing {
+  display: grid;
+  justify-items: center;
+  width: min(100%, 61rem);
+  padding-top: clamp(4.5rem, 12vh, 8rem);
+  padding-bottom: 1.5rem;
+  gap: clamp(1rem, 3vw, 2rem);
+}
+
+.island-logo {
+  width: min(76vw, 33rem);
+  height: auto;
+}
+
+.island-logo-group {
+  position: relative;
+}
+
+.island-logo-audio {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 0.75rem;
+  cursor: pointer;
+}
+
+.island-logo-audio:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.island-logo-audio svg {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .island-logo-audio:is(:hover, :focus-visible, .is-playing) svg {
+    animation: island-audio-rock 1.4s ease-in-out infinite;
+  }
+
+  .island-logo-audio:is(:hover, :focus-visible, .is-playing) .island-audio-bar {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: island-audio-pulse 720ms ease-in-out var(--bar-delay) infinite;
+  }
+
+  @keyframes island-audio-rock {
+    0%, 50%, 100% { transform: none; }
+    25% { transform: translateY(-2px) rotate(-6deg); }
+    75% { transform: translateY(-2px) rotate(6deg); }
+  }
+
+  @keyframes island-audio-pulse {
+    0%, 100% { transform: scaleY(1); }
+    50% { transform: scaleY(0.45); }
+  }
+}
+
+.island-landing nav {
+  width: 100%;
+}
+
+.island-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 1rem;
+  max-width: 43rem;
+  margin-inline: auto;
+  list-style: none;
+  padding: 0;
+}
+
+.island-menu li {
+  flex: 0 0 20%;
+}
+
+.island-menu a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  text-decoration: none;
+}
+
+.island-menu img,
+.island-home-link img {
+  display: block;
+  object-fit: contain;
+  transition: transform 240ms cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+.island-menu img {
+  width: clamp(2rem, 10vw, 4.5rem);
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.island-menu a span {
+  opacity: 0;
+  transform: translateY(0.2rem);
+  color: #564632;
+  font-size: clamp(0.49rem, 1.8vw, 0.73rem);
+  font-weight: 750;
+  letter-spacing: 0.05em;
+  line-height: 1.5;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.island-menu a:is(:hover, :focus-visible) span {
+  opacity: 1;
+  transform: none;
+}
+
+.island-menu a:is(:hover, :focus-visible) img,
+.island-home-link:is(:hover, :focus-visible) img {
+  transform: translateY(-0.23rem) scale(1.12);
+}
+
+.island-home-link {
+  position: fixed;
+  z-index: 101;
+  top: max(0.75rem, env(safe-area-inset-top));
+  right: max(0.75rem, env(safe-area-inset-right));
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.9rem;
+}
+
+.island-home-link img {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.island-menu a:focus-visible,
+.island-home-link:focus-visible {
+  outline: 2px solid #83613d;
+  outline-offset: 3px;
+}
+
+.island-home #site-footer {
+  padding-block: 1.5rem;
+  text-align: center;
+}
+
+.island-home #site-footer p {
+  color: #665742;
+}
+
+.island-footer-credit img {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+@media (width < 64rem) {
+  .island-home #site-footer p {
+    color: #fffbe7;
+  }
+}
+
+@media (width < 48rem) {
+  .island-menu {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.85rem 0.4rem;
+    max-width: 21rem;
+  }
+
+  .island-menu img {
+    width: clamp(3.5rem, 17vw, 4.5rem);
+  }
+
+  .island-menu a span {
+    font-size: 0.7rem;
+  }
+}
+
+@media (hover: none) {
+  .island-menu a span {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .island-menu img,
+  .island-menu a span,
+  .island-home-link img {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+@media (max-width: 75rem) {
+  body:not(.island-home) .main-menu {
+    margin-inline-end: 3rem;
+  }
+}
