@@ -438,6 +438,35 @@ body ::-moz-selection {
 .island-header-home img {
   width: 100%;
   height: auto;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .island-header-home img {
+    transform-origin: center 85%;
+  }
+
+  .island-header-home:focus-visible img {
+    animation: island-home-hop 680ms ease-in-out;
+  }
+
+  @media (hover: hover) {
+    .island-header-home:hover img {
+      animation: island-home-hop 680ms ease-in-out;
+    }
+  }
+
+  .island-header-home:active img {
+    animation: none;
+    transform: scale(1.04, 0.94);
+  }
+
+  @keyframes island-home-hop {
+    20% { transform: scale(1.04, 0.94); }
+    45% { transform: translateY(-5px) rotate(-7deg); }
+    72% { transform: translateY(-1px) rotate(4deg); }
+    100% { transform: none; }
+  }
 }
 
 #the-top:focus-within {
