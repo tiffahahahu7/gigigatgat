@@ -1,37 +1,11 @@
-<footer id="site-footer" class="py-10 print:hidden">
+<footer id="site-footer" class="print:hidden">
   {{ $isIslandHome := and .IsHome (eq .Site.Params.homepage.layout "custom") }}
-  {{/* Footer menu */}}
-  {{ if and (not $isIslandHome) (.Site.Params.footer.showMenu | default true) }}
-    {{ if .Site.Menus.footer }}
-    <nav class="flex flex-row pb-4 text-base font-medium text-neutral-500 dark:text-neutral-400">
-      <ul class="flex flex-col list-none sm:flex-row">
-        {{ range .Site.Menus.footer }}
-        <li class="flex mb-1 ltr:text-right rtl:text-left sm:mb-0 ltr:sm:mr-7 ltr:sm:last:mr-0 rtl:sm:ml-7 rtl:sm:last:ml-0">
-          <a class="decoration-primary-500 hover:underline hover:decoration-2 hover:underline-offset-2" href="{{ .URL }}"
-            title="{{ .Title }}">{{ .Name | markdownify | emojify }}</a>
-        </li>
-        {{ end }}
-      </ul>
-    </nav>
-    {{ end }}
-  {{ end }}
-  {{/* Theme attribution */}}
-  {{ if and (not $isIslandHome) (.Site.Params.footer.showThemeAttribution | default true) }}
-  <p class="text-xs text-neutral-500 dark:text-neutral-400">
-    {{ $hugo := printf `<a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
-      href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a>`
-    }}
-    {{ $blowfish := printf `<a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
-      href="https://blowfish.page/" target="_blank" rel="noopener noreferrer">Blowfish</a>` }}
-    {{ i18n "footer.powered_by" (dict "Hugo" $hugo "Theme" $blowfish) | safeHTML }}
-  </p>
-  {{ end }}
-  <p class="island-footer-credit text-sm mb-1 text-neutral-500 dark:text-neutral-400" lang="en">
+  <p class="island-footer-credit text-sm mb-1" lang="en">
     {{ with resources.Get "img/wand.png" }}<img class="nozoom" src="{{ .RelPermalink }}" width="18" height="17" alt="">{{ end }}
-    Built by Island Representative Avocado<span id="runningdays"></span>
+    Built by <a href="{{ ((index .Sites 0).GetPage "/about").RelPermalink }}">Avocado</a> <span id="runningdays"></span>
   </p>
   {{ if .Site.Params.footer.showCopyright | default true }}
-  <p class="text-sm text-neutral-500 dark:text-neutral-400">
+  <p class="text-sm">
     © 2023-{{ now.Year }} 嘰嘰乞乞 All rights reserved.
   </p>
   {{ end }}
