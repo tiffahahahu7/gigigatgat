@@ -1,3 +1,20 @@
+@font-face {
+  font-family: "HarmonyOS Sans SC";
+  src: local("HarmonyOS Sans SC"), url("https://cdn.jsdelivr.net/gh/irozhi/HarmonyOS-Sans/HarmonyOS_Sans_SC/HarmonyOS_Sans_SC_Medium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  unicode-range: U+2E80-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF, U+20000-323AF;
+}
+
+html {
+  font-family: "Nunito Variable", "HarmonyOS Sans SC", sans-serif;
+}
+
+code, kbd, samp, pre, .font-mono {
+  font-family: "Maple Mono CN", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
 /* db-card -------- start*/
 .db-card{margin:2.5rem 3rem;background:var(--card-background);border-radius: 7px;box-shadow: 0 6px 10px 0 #00000053;}
 .db-card-subject{display: flex;align-items:center;line-height:1.6;padding:0 12px;position:relative;}
@@ -234,7 +251,7 @@ body ::-moz-selection {
   display: grid;
   justify-items: center;
   width: min(100%, 61rem);
-  padding-top: clamp(4.5rem, 12vh, 8rem);
+  padding-top: clamp(0.5rem, 2vh, 1.5rem);
   padding-bottom: 1.5rem;
   gap: clamp(1rem, 3vw, 2rem);
 }
@@ -322,8 +339,7 @@ body ::-moz-selection {
   text-decoration: none;
 }
 
-.island-menu img,
-.island-home-link img {
+.island-menu img {
   display: block;
   object-fit: contain;
   transition: transform 240ms cubic-bezier(0.2, 0.75, 0.25, 1);
@@ -335,14 +351,20 @@ body ::-moz-selection {
   aspect-ratio: 1;
 }
 
+.island-menu a span,
+.island-header-bar nav :is(a, button) {
+  font-family: inherit;
+  font-weight: 750;
+  letter-spacing: 0.05em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
 .island-menu a span {
   opacity: 0;
   transform: translateY(0.2rem);
   color: #564632;
   font-size: clamp(0.49rem, 1.8vw, 0.73rem);
-  font-weight: 750;
-  letter-spacing: 0.05em;
-  line-height: 1.5;
   transition: opacity 180ms ease, transform 180ms ease;
 }
 
@@ -351,30 +373,83 @@ body ::-moz-selection {
   transform: none;
 }
 
-.island-menu a:is(:hover, :focus-visible) img,
-.island-home-link:is(:hover, :focus-visible) img {
+.island-menu a:is(:hover, :focus-visible) img {
   transform: translateY(-0.23rem) scale(1.12);
 }
 
-.island-home-link {
-  position: fixed;
-  z-index: 101;
-  top: max(0.75rem, env(safe-area-inset-top));
-  right: max(0.75rem, env(safe-area-inset-right));
-  display: grid;
-  place-items: center;
-  width: 3rem;
+.island-header {
   height: 3rem;
-  border-radius: 0.9rem;
+  flex-shrink: 0;
 }
 
-.island-home-link img {
-  width: 2.5rem;
-  height: 2.5rem;
+.island-header-bar {
+  position: fixed;
+  z-index: 100;
+  inset: 0 0 auto;
+  min-height: 3rem;
+  display: grid;
+  align-items: center;
+  grid-template-columns: 80px minmax(0, 1fr) 80px;
+  column-gap: 0.5rem;
+  padding: 0.125rem clamp(0.5rem, 3vw, 3rem);
+  color: #564632;
+  background: #8ac68a;
+}
+
+.island-header-bar nav {
+  grid-column: 2;
+}
+
+.island-header-bar ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 clamp(0.55rem, 2vw, 1.65rem);
+}
+
+.island-header-bar a,
+.island-header-bar button {
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.island-header-bar nav a,
+.island-header-bar button {
+  display: inline-block;
+  padding-block: 0.2rem;
+  color: inherit;
+  font-size: 0.7rem;
+  text-decoration: none;
+}
+
+.island-header-bar :is(a, button):hover,
+.island-header-bar nav [aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.island-header-home {
+  position: absolute;
+  top: 0.875rem;
+  right: clamp(0.5rem, 3vw, 3rem);
+  width: 80px;
+}
+
+.island-header-home img {
+  width: 100%;
+  height: auto;
+}
+
+#the-top:focus-within {
+  z-index: 101;
+}
+
+#main-content :is(h1, h2, h3, h4, h5, h6)[id] {
+  scroll-margin-top: 3rem;
 }
 
 .island-menu a:focus-visible,
-.island-home-link:focus-visible {
+.island-header-bar :is(a, button):focus-visible {
   outline: 2px solid #83613d;
   outline-offset: 3px;
 }
@@ -399,7 +474,19 @@ body ::-moz-selection {
   }
 }
 
+@media (width < 30rem) {
+  .island-logo-audio {
+    /* Offset the button against the PNG's transparent right margin. */
+    right: calc(14% - 52px);
+    bottom: 1rem;
+  }
+}
+
 @media (width < 48rem) {
+  .island-header-bar nav {
+    display: none;
+  }
+
   .island-menu {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -416,7 +503,7 @@ body ::-moz-selection {
   }
 }
 
-@media (hover: none) {
+@media (width < 48rem), (hover: none) {
   .island-menu a span {
     opacity: 1;
     transform: none;
@@ -425,15 +512,8 @@ body ::-moz-selection {
 
 @media (prefers-reduced-motion: reduce) {
   .island-menu img,
-  .island-menu a span,
-  .island-home-link img {
+  .island-menu a span {
     transition: none;
     transform: none !important;
-  }
-}
-
-@media (max-width: 75rem) {
-  body:not(.island-home) .main-menu {
-    margin-inline-end: 3rem;
   }
 }

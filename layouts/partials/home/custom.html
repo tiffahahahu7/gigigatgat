@@ -1,33 +1,16 @@
 {{ $logo := resources.Get "img/gigigatgat.png" }}
-{{ $about := .Site.GetPage "/about" }}
-{{ $journal := .Site.GetPage "/posts" }}
 {{ $posts := where .Site.RegularPages "Section" "posts" }}
 {{ $postURLs := slice }}
 {{ range $posts }}
   {{ $postURLs = $postURLs | append .RelPermalink }}
 {{ end }}
-{{ $inventory := .Site.GetPage "/tags" }}
-{{ $recipe := .Site.GetPage "/categories/kitchen" }}
-{{ $trip := .Site.GetPage "/tags/trip" }}
-{{ if not $trip }}
-  {{ $trip = (index .Sites 0).GetPage "/tags/trip" }}
-{{ end }}
-{{ $friends := .Site.GetPage "/friends" }}
-{{ if not $friends }}
-  {{ $friends = (index .Sites 0).GetPage "/friends" }}
-{{ end }}
+{{ $journal := .Site.GetPage "/posts" }}
 {{ $feed := .OutputFormats.Get "RSS" }}
-{{ $items := slice
-  (dict "label" "ABOUT" "icon" "passport.svg" "url" $about.RelPermalink)
-  (dict "label" "JOURNAL" "icon" "posts.svg" "url" $journal.RelPermalink)
-  (dict "label" "INVENTORY" "icon" "inventory.svg" "url" $inventory.RelPermalink)
-  (dict "label" "RECIPE" "icon" "recipe.svg" "url" $recipe.RelPermalink)
-  (dict "label" "TRIP" "icon" "trip.svg" "url" $trip.RelPermalink)
-  (dict "label" "FRIENDS" "icon" "links.svg" "url" $friends.RelPermalink)
+{{ $items := partial "island-nav-items.html" . | append (slice
   (dict "label" "RANDOM" "icon" "random.svg" "url" $journal.RelPermalink)
   (dict "label" "RSS" "icon" "rss.svg" "url" $feed.RelPermalink)
   (dict "label" "SUPPORT ME" "icon" "kofi-ac.svg" "url" "https://ko-fi.com/gigigatgat")
-}}
+)}}
 <div class="island-landing">
   <div class="island-logo-group">
     <h1>

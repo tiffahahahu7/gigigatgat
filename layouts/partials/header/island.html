@@ -1,0 +1,18 @@
+<header class="island-header print:hidden">
+  <div class="island-header-bar">
+    <nav aria-label="Main navigation">
+      <ul>
+        {{ range partial "island-nav-items.html" . }}
+        <li><a href="{{ .url }}"{{ if eq .url $.RelPermalink }} aria-current="page"{{ end }}>{{ lower .label }}</a></li>
+        {{ end }}
+        {{ if .Site.Params.enableSearch | default false }}
+        <li><button type="button" id="search-button">search</button></li>
+        {{ end }}
+      </ul>
+    </nav>
+    {{ $logo := resources.Get "img/logo.png" }}
+    <a class="island-header-home" href="{{ .Site.Home.RelPermalink }}" aria-label="{{ i18n "nav.home" | default "Home" }}"{{ if .IsHome }} aria-current="page"{{ end }}>
+      <img src="{{ $logo.RelPermalink }}" alt="" width="80" height="80" class="nozoom">
+    </a>
+  </div>
+</header>

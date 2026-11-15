@@ -1,0 +1,20 @@
+{{ $about := .Site.GetPage "/about" }}
+{{ $journal := .Site.GetPage "/posts" }}
+{{ $inventory := .Site.GetPage "/tags" }}
+{{ $recipe := .Site.GetPage "/categories/kitchen" }}
+{{ $trip := .Site.GetPage "/tags/trip" }}
+{{ if not $trip }}
+  {{ $trip = (index .Sites 0).GetPage "/tags/trip" }}
+{{ end }}
+{{ $friends := .Site.GetPage "/friends" }}
+{{ if not $friends }}
+  {{ $friends = (index .Sites 0).GetPage "/friends" }}
+{{ end }}
+{{ return (slice
+  (dict "label" "ABOUT" "icon" "passport.svg" "url" $about.RelPermalink)
+  (dict "label" "JOURNAL" "icon" "posts.svg" "url" $journal.RelPermalink)
+  (dict "label" "INVENTORY" "icon" "inventory.svg" "url" $inventory.RelPermalink)
+  (dict "label" "RECIPE" "icon" "recipe.svg" "url" $recipe.RelPermalink)
+  (dict "label" "TRIP" "icon" "trip.svg" "url" $trip.RelPermalink)
+  (dict "label" "FRIENDS" "icon" "links.svg" "url" $friends.RelPermalink)
+)}}
