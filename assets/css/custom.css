@@ -497,6 +497,12 @@ body ::-moz-selection {
   vertical-align: middle;
 }
 
+@media (width >= 48rem) {
+  .island-footer-credit #runningdays:not(:empty)::before {
+    content: " · ";
+  }
+}
+
 @media (width < 64rem) {
   .island-home #site-footer p {
     color: #fffbe7;
@@ -512,6 +518,10 @@ body ::-moz-selection {
 }
 
 @media (width < 48rem) {
+  .island-footer-credit #runningdays {
+    display: block;
+  }
+
   .island-header-bar nav {
     display: none;
   }

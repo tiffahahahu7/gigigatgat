@@ -20,7 +20,7 @@ function updateIslandCounter() {
     .filter(([value]) => value > 0)
     .map(([value, unit]) => `${value} ${unit}${value === 1 ? "" : "s"}`);
 
-  counter.textContent = ` · Island age: ${duration.join(", ") || "0 days"}`;
+  counter.textContent = `Island age: ${duration.join(", ") || "0 days"}`;
 }
 
 updateIslandCounter();
