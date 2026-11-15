@@ -549,3 +549,177 @@ body ::-moz-selection {
     transform: none !important;
   }
 }
+
+.island-about {
+  max-width: 48rem;
+  margin: 3.5rem auto 0;
+}
+
+.island-passports {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.island-passport {
+  overflow: hidden;
+  padding: clamp(0.75rem, 3vw, 1.25rem);
+  border: 1px solid #ded4b7;
+  border-radius: 1.5rem;
+  color: #4d3f30;
+  background: #faf4df;
+  box-shadow: 0 0.25rem 0 #ded4b7;
+}
+
+.island-passport-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-bottom: 0.75rem;
+  color: #71677b;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.island-passport-heading::before,
+.island-passport-heading::after {
+  content: "";
+  width: clamp(1rem, 10vw, 4.5rem);
+  height: 1px;
+  background: currentColor;
+}
+
+.island-passport-panel {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+  gap: clamp(0.75rem, 3vw, 1.5rem);
+  align-items: center;
+  padding: clamp(0.75rem, 3vw, 1.5rem);
+  border-radius: 0.75rem;
+  background-color: var(--passport-background);
+}
+
+.island-passport-panel::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--passport-pattern) repeat center / clamp(2.5rem, 9%, 5rem) auto;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.island-passport-photo {
+  width: min(100%, 11rem);
+  justify-self: center;
+}
+
+.island-passport-photo img {
+  width: 100%;
+  height: auto;
+  border: 0.35rem solid #fff9e5;
+  border-radius: 1.55rem;
+  background: #f4e6bc;
+}
+
+.island-passport-photo figcaption {
+  width: fit-content;
+  max-width: 100%;
+  margin: -0.3rem auto 0;
+  padding: 0.2rem 0.45rem;
+  border: 3px double #846744;
+  border-radius: 0.35rem;
+  color: #765637;
+  background: #faf4df;
+  font-size: clamp(0.65rem, 1.8vw, 0.85rem);
+  font-weight: 800;
+  line-height: 1.25;
+  text-align: center;
+  transform: rotate(6deg);
+}
+
+.island-passport-details {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.island-passport-motto {
+  position: relative;
+  width: fit-content;
+  margin-bottom: 0.4rem;
+  padding: 0.2rem 0.75rem;
+  border-radius: 1rem;
+  background: #faf4df;
+  font-weight: 750;
+}
+
+.island-passport-motto::after {
+  content: "";
+  position: absolute;
+  left: 0.7rem;
+  top: calc(100% - 1px);
+  border-top: 0.5rem solid #faf4df;
+  border-right: 0.65rem solid transparent;
+}
+
+.island-passport-field {
+  padding-block: 0.3rem;
+  border-bottom: 2px solid #faf4df;
+}
+
+.island-passport-name {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 750;
+}
+
+.island-passport-name svg {
+  flex: none;
+  color: #318746;
+}
+
+.island-passport-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  padding-top: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 750;
+}
+
+.island-passport-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+}
+
+.island-passport-links a:hover {
+  text-decoration: underline;
+}
+
+.island-passport-details h2 {
+  margin-top: 0.35rem;
+  font-size: clamp(1.25rem, 4vw, 2rem);
+  font-weight: 850;
+}
+
+.island-passport-registration {
+  margin-top: 0.75rem;
+  color: #765f43;
+  font-size: 0.85rem;
+  font-weight: 750;
+}
+
+@media (width < 30rem) {
+  .island-passport-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

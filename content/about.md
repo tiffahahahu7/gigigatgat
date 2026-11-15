@@ -2,6 +2,23 @@
 title: "關於嘰嘰乞乞"
 description: "Avocado和Sloth的博客"
 layout: about
+aliases:
+  - /en/about/
+island: gigigatgat
+registrationDate: "2023-10-24"
+passports:
+  - name: Avocado
+    backgroundColor: "#e6eccf"
+    portrait: img/avocado_avatar.png
+    stamp: Resident Rep.
+    title: 自由的移居者
+    motto: 但願我靈魂沒有生鏽
+  - name: Sloth
+    backgroundColor: "#fbeec1"
+    portrait: img/sloth_avatar.png
+    stamp: Island Resident
+    title: Sleeping Human
+    motto: Sleeping atm.
 showDate: false
 showHero: false
 showPagination: false

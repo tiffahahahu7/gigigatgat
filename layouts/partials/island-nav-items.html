@@ -1,4 +1,4 @@
-{{ $about := .Site.GetPage "/about" }}
+{{ $about := (index .Sites 0).GetPage "/about" }}
 {{ $journal := .Site.GetPage "/posts" }}
 {{ $inventory := .Site.GetPage "/tags" }}
 {{ $recipe := .Site.GetPage "/categories/kitchen" }}
