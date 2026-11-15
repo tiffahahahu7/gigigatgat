@@ -237,7 +237,7 @@ body ::-moz-selection {
 
 @media (min-width: 64rem) {
   .island-home {
-    background: #f7f3e7 var(--island-desktop-pattern) repeat center top / 46rem;
+    background: #f7f3e7 var(--island-desktop-background) no-repeat center / cover;
   }
 }
 
@@ -422,8 +422,7 @@ body ::-moz-selection {
   text-decoration: none;
 }
 
-.island-header-bar :is(a, button):hover,
-.island-header-bar nav [aria-current="page"] {
+.island-header-bar :is(a, button):hover {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
@@ -489,7 +488,7 @@ body ::-moz-selection {
 }
 
 .island-home #site-footer p {
-  color: #665742;
+  color: #fffbe7;
 }
 
 .island-footer-credit img {
@@ -500,12 +499,6 @@ body ::-moz-selection {
 @media (width >= 48rem) {
   .island-footer-credit #runningdays:not(:empty)::before {
     content: " · ";
-  }
-}
-
-@media (width < 64rem) {
-  .island-home #site-footer p {
-    color: #fffbe7;
   }
 }
 
