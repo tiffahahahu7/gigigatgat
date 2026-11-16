@@ -9,16 +9,16 @@ registrationDate: "2023-10-24"
 passports:
   - name: Avocado
     backgroundColor: "#e6eccf"
-    portrait: img/avocado_avatar.png
+    portrait: img/avocado_passport.png
     stamp: Resident Rep.
     title: 自由的移居者
     motto: 但願我靈魂沒有生鏽
   - name: Sloth
-    backgroundColor: "#fbeec1"
+    backgroundColor: "#d7d7d7"
     portrait: img/sloth_avatar.png
     stamp: Island Resident
     title: Sleeping Human
-    motto: Sleeping atm.
+    motto: Sleeping zzZ
 showDate: false
 showHero: false
 showPagination: false

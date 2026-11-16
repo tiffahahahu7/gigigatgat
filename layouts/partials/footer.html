@@ -1,5 +1,5 @@
-<footer id="site-footer" class="print:hidden">
-  {{ $isIslandHome := and .IsHome (eq .Site.Params.homepage.layout "custom") }}
+{{ $isIslandHome := and .IsHome (eq .Site.Params.homepage.layout "custom") }}
+<footer id="site-footer" class="print:hidden{{ if not .IsHome }} island-footer-with-background{{ end }}"{{ if not .IsHome }} style="--island-footer-background: url('{{ (resources.Get "icons/footer-bg.svg").RelPermalink }}')"{{ end }}>
   <p class="island-footer-credit text-sm mb-1" lang="en">
     {{ with resources.Get "img/wand.png" }}<img class="nozoom" src="{{ .RelPermalink }}" width="18" height="17" alt="">{{ end }}
     Built by <a href="{{ ((index .Sites 0).GetPage "/about").RelPermalink }}">Avocado</a> <span id="runningdays"></span>
