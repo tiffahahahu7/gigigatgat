@@ -316,7 +316,47 @@ mark {
   pointer-events: none;
 }
 
+.island-audio-tooltip {
+  position: absolute;
+  z-index: 1;
+  top: calc(100% + 0.2rem);
+  right: 0;
+  width: max-content;
+  padding: 0.45rem 0.9rem;
+  background: var(--tooltip-background) no-repeat center / 100% 100%;
+  color: var(--island-ink);
+  font-size: 0.8rem;
+  line-height: 1.3;
+  transform-origin: top right;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.island-logo-audio:is(:hover, :focus-visible) .island-audio-tooltip {
+  visibility: visible;
+}
+
+@media (width >= 52rem) {
+  .island-audio-tooltip {
+    top: 50%;
+    right: auto;
+    left: calc(100% + 0.25rem);
+    transform: translateY(-50%);
+    transform-origin: left center;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  .island-logo-audio:is(:hover, :focus-visible) .island-audio-tooltip {
+    animation: island-tooltip-pop 280ms ease-out;
+  }
+
+  @keyframes island-tooltip-pop {
+    0% { opacity: 0; scale: 0.85; }
+    65% { opacity: 1; scale: 1.05; }
+    100% { opacity: 1; scale: 1; }
+  }
+
   .island-logo-audio:is(:hover, :focus-visible, .is-playing) svg {
     animation: island-audio-rock 1.4s ease-in-out infinite;
   }

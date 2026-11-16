@@ -17,8 +17,10 @@
       <img class="island-logo nozoom" src="{{ $logo.RelPermalink }}" alt="{{ .Site.Title }}" width="{{ $logo.Width }}" height="{{ $logo.Height }}">
     </h1>
     {{ $audioIcon := resources.Get "icons/audio.svg" }}
+    {{ $dialogue := resources.Get "icons/dialogue2.svg" }}
     <button class="island-logo-audio" type="button" aria-label="Play GiGiGatGat pronunciation">
       {{ $audioIcon.Content | safeHTML }}
+      <span class="island-audio-tooltip" lang="zh-Hant" aria-hidden="true" style="--tooltip-background: url('{{ $dialogue.RelPermalink }}')">點擊播放<br>嘰嘰乞乞發音</span>
     </button>
     <audio id="island-pronunciation" src="{{ "audio/gigigatgat.mp3" | relURL }}" preload="none"></audio>
   </div>
