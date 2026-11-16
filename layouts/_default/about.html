@@ -11,7 +11,7 @@
     {{ end }}
     {{ range .Params.passports }}
     {{ $author := index $.Site.Data.authors (lower .name) }}
-    <section class="island-passport" aria-label="{{ .name }}">
+    <section class="island-passport" id="passport-{{ .name | urlize }}" aria-label="{{ .name }}">
       <p class="island-passport-heading" lang="en">Passport</p>
       <div class="island-passport-panel" style="--passport-pattern: url('{{ $leafPattern.RelPermalink }}'); --passport-background: {{ .backgroundColor | default "#e6eccf" | safeCSS }}">
         <figure class="island-passport-photo">

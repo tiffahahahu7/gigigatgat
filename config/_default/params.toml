@@ -34,7 +34,7 @@ smartTOCHideUnfocusedChildren = false
   showCopyright = true
   showThemeAttribution = true
   showAppearanceSwitcher = false
-  showScrollToTop = true
+  showScrollToTop = false
 
 [homepage]
   layout = "custom" # valid options: page, profile, hero, card, background, custom

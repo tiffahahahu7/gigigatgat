@@ -25,7 +25,6 @@ disqusShortname = 'gigigatgat'
 [taxonomies]
   tag = "tags"
   category = "categories"
-  author = "authors"
   series = "series"
 
 [sitemap]
@@ -52,10 +51,6 @@ disqusShortname = 'gigigatgat'
     [[related.indices]]
         name = "series"
         weight = 20
-
-    [[related.indices]]
-        name = "authors"
-        weight = 0
 
     [[related.indices]]
         name = "date"

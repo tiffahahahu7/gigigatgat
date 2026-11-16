@@ -79,8 +79,3 @@
    name = "Categories"
    pageRef = "categories"
    weight = 20
-
- [[footer]]
-   name = "Authors"
-   pageRef = "authors"
-   weight = 30

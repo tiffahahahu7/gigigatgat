@@ -645,6 +645,7 @@ mark {
 }
 
 .island-passport {
+  scroll-margin-top: calc(var(--island-header-height) + 1rem);
   overflow: hidden;
   padding: clamp(0.75rem, 3vw, 1.25rem);
   border: 1px solid var(--island-border);

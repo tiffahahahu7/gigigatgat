@@ -24,14 +24,9 @@
     </div>
 
     {{ $authorsData := .Site.Data.authors }}
-    {{ $taxonomies := .Site.Taxonomies.authors }}
-    {{ $baseURL := .Site.BaseURL }}
-    {{ $taxonomyLink := 0 }}
+    {{ $about := (index .Sites 0).GetPage "/about" }}
+    {{ $hasAuthorCard := false }}
     {{ $showAuthor := 0 }}
-
-    {{ if not (strings.HasSuffix $baseURL "/") }}
-    {{ $baseURL = delimit (slice $baseURL "/") "" }}
-    {{ end }}
 
     {{ if not (.Params.showAuthorBottom | default ( .Site.Params.article.showAuthorBottom | default false)) }}
       
@@ -43,16 +38,13 @@
       {{ range $author := .Page.Params.authors }}
         {{ $authorData := index $authorsData $author }}
         {{- if $authorData -}}
-          {{ range $taxonomyname, $taxonomy := $taxonomies }}
-            {{ if (eq $taxonomyname $author) }}
-              {{ $taxonomyLink = delimit (slice $baseURL "/authors/" $author) "" }}
-            {{ end }}
-          {{ end }}
-          {{ partial "author-extra.html" (dict "context" . "data" $authorData "link" $taxonomyLink) }}
+          {{ $hasAuthorCard = true }}
+          {{ $authorLink := printf "%s#passport-%s" $about.RelPermalink ($author | urlize) }}
+          {{ partial "author-extra.html" (dict "context" . "data" $authorData "link" $authorLink) }}
         {{- end -}}
       {{ end }}
 
-      {{ if or $taxonomyLink $showAuthor }}
+      {{ if or $hasAuthorCard $showAuthor }}
       <div class="mb-5"></div>
       {{ end }}
 
@@ -91,16 +83,13 @@
           {{ range $author := .Page.Params.authors }}
             {{ $authorData := index $authorsData $author }}
             {{- if $authorData -}}
-              {{ range $taxonomyname, $taxonomy := $taxonomies }}
-                {{ if (eq $taxonomyname $author) }}
-                  {{ $taxonomyLink = delimit (slice $baseURL "/authors/" $author) "" }}
-                {{ end }}
-              {{ end }}
-              {{ partial "author-extra.html" (dict "context" . "data" $authorData "link" $taxonomyLink) }}
+              {{ $hasAuthorCard = true }}
+              {{ $authorLink := printf "%s#passport-%s" $about.RelPermalink ($author | urlize) }}
+              {{ partial "author-extra.html" (dict "context" . "data" $authorData "link" $authorLink) }}
             {{- end -}}
           {{ end }}
 
-          {{ if or $taxonomyLink $showAuthor }}
+          {{ if or $hasAuthorCard $showAuthor }}
           <div class="mb-10"></div>
           {{ end }}
 
