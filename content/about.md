@@ -45,7 +45,7 @@ showTableOfContents: false
 
 喜歡樹、海、鳥，綠色和秋色。
 
-篤信真實自有萬鈞之力。
+篤信**真實自有萬鈞之力**。
 ## 關於 Sloth
 又稱Raymond，容易一頭扎進自己的project出不來，欠了很多篇blog至今未面世。
 ## 製作資訊 Credit

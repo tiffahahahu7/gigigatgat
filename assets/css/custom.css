@@ -156,6 +156,19 @@ mark {
   -webkit-box-decoration-break: clone;
 }
 
+.article-content strong:not(a *, :has(a), .not-prose *) {
+  padding-inline: 0.15em;
+  background:
+    radial-gradient(ellipse closest-side, var(--island-highlight) 96%, transparent)
+      left bottom / 0.6em 55% no-repeat,
+    radial-gradient(ellipse closest-side, var(--island-highlight) 96%, transparent)
+      right bottom / 0.6em 55% no-repeat,
+    linear-gradient(var(--island-highlight), var(--island-highlight))
+      center bottom / calc(100% - 0.6em) 55% no-repeat;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 .prose {
   --tw-prose-links: var(--island-link-ink);
   --tw-prose-quote-borders: var(--island-green);
