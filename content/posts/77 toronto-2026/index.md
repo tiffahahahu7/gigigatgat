@@ -1,12 +1,11 @@
 ---
-title: "逛吃多倫多"
+title: "🍽️ 逛吃多倫多"
 date: 2026-10-30
 draft: false
 description: "吃吃喝喝走走停停的多倫多遊記"
 slug: "toronto-2026"
 featureimage: "https://images.gigigatgat.ca/20261030-cover.jpg"
-tags: ["trip", "加拿大"]
-categories: ["Review"]
+tags: ["trip"]
 showComments: true
 showAuthor: false
 authors:

@@ -1,12 +1,11 @@
 ---
-title: "居家水吧凍飲菜單"
+title: "🧊 居家水吧凍飲菜單"
 date: 2025-02-16
 draft: false
 description: "居家自製凍飲recipes（部分港式）"
 slug: "homemade-iced-drinks"
 featureimage: "https://images.gigigatgat.ca/20250216-cover.jpg"
-tags: ["吃吃喝喝"]
-categories: ["kitchen"]
+tags: ["recipe"]
 showComments: true
 showAuthor: false
 authors:

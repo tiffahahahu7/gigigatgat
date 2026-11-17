@@ -1,12 +1,11 @@
 ---
-title: "Polaroid Emulsion Lift：把一張相的色彩轉移到另一張的空間"
+title: "📸 Polaroid Emulsion Lift：把一張相的色彩轉移到另一張的空間"
 date: 2026-07-27
 draft: false
 description: "首次嘗試寶麗來移膜技術"
 slug: "polaroid-emulsion-lift"
 featureimage: "https://images.gigigatgat.ca/20260727-cover.jpg"
-tags: ["tutorial","經驗帖", "返工"]
-categories: ["life"]
+tags: ["tutorial"]
 showComments: true
 showAuthor: false
 authors:

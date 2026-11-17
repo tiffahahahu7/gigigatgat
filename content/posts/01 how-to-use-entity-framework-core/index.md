@@ -1,12 +1,11 @@
 ---
-title: "Getting Started with Entity Framework Core in Visual Studio"
+title: "💻 Getting Started with Entity Framework Core in Visual Studio"
 date: 2023-10-24
 draft: false
 description: "How to use Entity Framework Core to connect databases and web pages"
 slug: "how to use Entity Framework Core"
 featureimage: "https://images.gigigatgat.ca/20231024-cover.jpg"
-tags: ["tutorial", "coding"]
-categories: ["Tech"]
+tags: ["tutorial"]
 aliases:
 - /zh-tw/posts/how-to-use-Entity-Framework-Core/
 showComments: true

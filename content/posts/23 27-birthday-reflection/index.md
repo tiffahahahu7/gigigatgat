@@ -1,12 +1,11 @@
 ---
-title: "勇悍·27——看向鏡中的自己"
+title: "🪞 勇悍·27——看向鏡中的自己"
 date: 2024-06-18
 draft: false
 description: "生日記錄"
 slug: "27-birthday-reflection"
 featureimage: "https://images.gigigatgat.ca/20240618-cover.jpg"
-tags: ["reflection"]
-categories: ["Life"]
+tags: ["other"]
 showComments: true
 showAuthor: false
 authors:

@@ -1,12 +1,11 @@
 ---
-title: "年終總結之歲末的豐收喜悅"
+title: "🌾 年終總結之歲末的豐收喜悅"
 date: 2025-12-30
 draft: false
 description: "過得很幸福的一年"
 slug: "2025 annual review"
 featureimage: "https://images.gigigatgat.ca/20251230-cover.jpg"
-tags: ["新年", "reflection", "memory"]
-categories: ["recap"]
+tags: ["yearly"]
 showComments: true
 showAuthor: false
 authors:

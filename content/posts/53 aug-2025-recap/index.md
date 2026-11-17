@@ -1,12 +1,11 @@
 ---
-title: "八月｜忙著玩，寫不完根本寫不完"
+title: "🏖️ 八月｜忙著玩，寫不完根本寫不完"
 date: 2025-08-31
 draft: false
 description: "avocado的八月小結"
 slug: "aug 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20250831-cover.jpg"
-tags: ["trip", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

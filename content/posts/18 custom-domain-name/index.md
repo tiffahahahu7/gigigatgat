@@ -1,12 +1,11 @@
 ---
-title: "Simplified Guide: Configuring a Custom Domain Name for GitHub Pages Site"
+title: "🌐 Simplified Guide: Configuring a Custom Domain Name for GitHub Pages Site"
 date: 2024-04-20
 draft: false
 description: "How to Configure a Custom Domain Name for a GitHub Pages Site"
 slug: "custom-domain-name"
 featureimage: "https://images.gigigatgat.ca/20240420-cover.jpg"
 tags: ["tutorial"]
-categories: ["Tech"]
 showReadingTime: true
 showComments: true
 authors:

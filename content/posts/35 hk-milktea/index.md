@@ -1,12 +1,11 @@
 ---
-title: "隨手整一杯港奶"
+title: "🧋 隨手整一杯港奶"
 date: 2024-11-21
 draft: false
 description: "家庭自製港式奶茶（加拿大版）"
 slug: "hk-milktea"
 featureimage: "https://images.gigigatgat.ca/20241121-cover.jpg"
-tags: ["吃吃喝喝", "香港"]
-categories: ["Kitchen"]
+tags: ["recipe"]
 showComments: true
 showAuthor: false
 authors:

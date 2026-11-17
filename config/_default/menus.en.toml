@@ -16,28 +16,10 @@
   weight = 10
 
 [[main]]
-  name = "Tech"
+  name = "recipe"
   parent = "Posts"
-  pageRef = "categories/tech"
-  weight = 20
-
-[[main]]
-  name = "Kitchen"
-  parent = "Posts"
-  pageRef = "categories/kitchen"
+  url = "/tags/recipe/"
   weight = 30
-
-[[main]]
-  name = "Life"
-  parent = "Posts"
-  pageRef = "categories/life"
-  weight = 40
-
-[[main]]
-  name = "Review"
-  parent = "Posts"
-  pageRef = "categories/review"
-  weight = 50
 
 #[[main]]
 #  name = "Merch"
@@ -64,8 +46,3 @@
    name = "Tags"
    pageRef = "tags"
    weight = 10
-
- [[footer]]
-   name = "Categories"
-   pageRef = "categories"
-   weight = 20

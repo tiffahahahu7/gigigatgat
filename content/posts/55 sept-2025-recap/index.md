@@ -1,12 +1,11 @@
 ---
-title: "九月｜往返三千公里，我的第一個長途road trip"
+title: "🚗 九月｜往返三千公里，我的第一個長途road trip"
 date: 2025-09-30
 draft: false
 description: "avocado的九月小結"
 slug: "sept 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20250930-cover.jpg"
-tags: ["trip", "加拿大", "吃吃喝喝", "書影音遊", "香港"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

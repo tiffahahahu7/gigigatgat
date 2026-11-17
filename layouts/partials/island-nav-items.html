@@ -1,7 +1,7 @@
 {{ $about := (index .Sites 0).GetPage "/about" }}
 {{ $journal := .Site.GetPage "/posts" }}
 {{ $inventory := .Site.GetPage "/tags" }}
-{{ $recipe := .Site.GetPage "/categories/kitchen" }}
+{{ $recipe := (index .Sites 0).GetPage "/tags/recipe" }}
 {{ $trip := .Site.GetPage "/tags/trip" }}
 {{ if not $trip }}
   {{ $trip = (index .Sites 0).GetPage "/tags/trip" }}

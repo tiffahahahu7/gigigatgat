@@ -1,12 +1,11 @@
 ---
-title: "當一個忘性很大的人嘗試寫十一月小結"
+title: "📝 當一個忘性很大的人嘗試寫十一月小結"
 date: 2023-11-30
 draft: false
 description: "十一月小結"
 slug: "nov 2023 recap"
 featureimage: "https://images.gigigatgat.ca/20231130-cover.jpg"
-tags: ["加拿大", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 aliases:
 - /zh-tw/posts/dec-2023-recap/
 showComments: true

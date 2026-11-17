@@ -1,12 +1,11 @@
 ---
-title: "我為什麼開始寫博客"
+title: "✍️ 我為什麼開始寫博客"
 date: 2023-10-30
 draft: false
 description: "我為什麼開始寫博客"
 slug: "why blogging"
 featureimage: "https://images.gigigatgat.ca/20231030-cover.jpg"
-tags: ["blog"]
-categories: ["Life"]
+tags: ["other"]
 aliases:
 - /zh-tw/posts/why-blogging/
 showComments: true

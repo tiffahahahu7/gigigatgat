@@ -1,12 +1,11 @@
 ---
-title: "Happy Gooday! 一起來聽何韻詩吧"
+title: "🎧 Happy Gooday! 一起來聽何韻詩吧"
 date: 2025-05-10
 draft: false
 description: "何韻詩HOCC歌單及舞台整理"
 slug: "hocc-collections"
 featureimage: "https://images.gigigatgat.ca/20250510-cover.jpg"
-tags: ["廣東歌", "香港", "memory"]
-categories: ["review"]
+tags: ["review"]
 showComments: true
 showAuthor: false
 authors:

@@ -1,12 +1,11 @@
 ---
-title: "十二月｜東奔西跑 小病鎖喉"
+title: "🤧 十二月｜東奔西跑 小病鎖喉"
 date: 2024-12-29
 draft: false
 description: "十二月小結"
 slug: "dec 2024 recap"
 featureimage: "https://images.gigigatgat.ca/20241229-cover.jpg"
-tags: ["trip", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

@@ -1,12 +1,11 @@
 ---
-title: "夏日小甜品合輯｜消耗綠豆，抹茶粉，白涼粉和木薯粉"
+title: "🍧 夏日小甜品合輯｜消耗綠豆，抹茶粉，白涼粉和木薯粉"
 date: 2026-06-22
 draft: false
 description: "以消耗綠豆，抹茶粉，白涼粉和木薯粉為核心思想的甜品菜譜"
 slug: "summer-desserts"
 featureimage: "https://images.gigigatgat.ca/20260622-cover.jpg"
-tags: ["吃吃喝喝"]
-categories: ["kitchen"]
+tags: ["recipe"]
 showComments: true
 showAuthor: false
 authors:

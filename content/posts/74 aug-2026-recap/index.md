@@ -1,12 +1,11 @@
 ---
-title: "八月｜雷暴，露營地和流星雨"
+title: "🌠 八月｜雷暴，露營地和流星雨"
 date: 2026-09-15
 draft: false
 description: "avocado的八月小結"
 slug: "aug 2026 recap"
 featureimage: "https://images.gigigatgat.ca/20260915-cover.jpg"
-tags: ["trip","gaming", "加拿大", "吃吃喝喝","書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

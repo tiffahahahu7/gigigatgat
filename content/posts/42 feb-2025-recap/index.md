@@ -1,12 +1,11 @@
 ---
-title: "二月｜兩條takeaway"
+title: "💡 二月｜兩條takeaway"
 date: 2025-02-28
 draft: false
 description: "二月小結"
 slug: "feb 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20250228-cover.jpg"
-tags: ["reflection", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

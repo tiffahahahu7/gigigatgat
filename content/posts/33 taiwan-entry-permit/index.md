@@ -1,12 +1,11 @@
 ---
-title: "申請入台證的微末經驗和見聞"
+title: "🛂 申請入台證的微末經驗和見聞"
 date: 2024-10-11
 draft: false
 description: "海外申請入台證"
 slug: "taiwan-entry-permit"
 featureimage: "https://images.gigigatgat.ca/20241011-cover.jpg"
-tags: ["經驗帖", "台灣"]
-categories: ["life"]
+tags: ["tutorial"]
 showComments: true
 showAuthor: false
 authors:

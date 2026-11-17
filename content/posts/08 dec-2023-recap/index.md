@@ -1,12 +1,11 @@
 ---
-title: "寫在最後一天匆匆忙忙的十二月小結"
+title: "🎄 寫在最後一天匆匆忙忙的十二月小結"
 date: 2023-12-31
 draft: false
 description: "十二月小結"
 slug: "dec 2023 recap"
 featureimage: "https://images.gigigatgat.ca/20231231-cover.jpg"
-tags: ["新年"]
-categories: ["recap"]
+tags: ["monthly"]
 aliases:
 - /zh-tw/posts/dec-2023-recap/
 showComments: true

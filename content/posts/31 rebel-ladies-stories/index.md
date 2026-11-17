@@ -1,12 +1,11 @@
 ---
-title: "讀書筆記｜Brazen: Rebel Ladies Who Rocked the World"
+title: "📖 讀書筆記｜Brazen: Rebel Ladies Who Rocked the World"
 date: 2024-09-17
 draft: false
 description: "讀書筆記：Brazen/Les Culottées: Rebel Ladies Who Rocked the World"
 slug: "rebel-ladies-stories"
 featureimage: "https://images.gigigatgat.ca/20240917-cover.jpg"
-tags: ["讀書筆記", "feminism"]
-categories: ["review"]
+tags: ["review"]
 showComments: true
 showAuthor: false
 authors:

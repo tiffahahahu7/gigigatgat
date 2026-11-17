@@ -1,12 +1,11 @@
 ---
-title: "九月｜被壓縮的時間和有盼頭的明天"
+title: "⏳ 九月｜被壓縮的時間和有盼頭的明天"
 date: 2026-09-28
 draft: false
 description: "avocado的九月小結"
 slug: "sept-2026-recap"
 featureimage: "https://images.gigigatgat.ca/20260928-cover.jpg"
-tags: ["加拿大", "吃吃喝喝","書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

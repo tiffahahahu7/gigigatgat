@@ -1,12 +1,11 @@
 ---
-title: "2024 New Year‘s Resolutions"
+title: "🎯 2024 New Year‘s Resolutions"
 date: 2024-01-02
 draft: false
 description: "2024 New Year‘s Resolutions"
 slug: "2024 new year resolutions"
 featureimage: "https://images.gigigatgat.ca/20240102-cover.jpg"
-tags: ["新年"]
-categories: ["Life"]
+tags: ["yearly"]
 aliases:
 - /zh-tw/posts/2024-new-year-resolution/
 showComments: true

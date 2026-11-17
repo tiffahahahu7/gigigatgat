@@ -1,12 +1,11 @@
 ---
-title: "站在2024和2025的中點（農曆版）"
+title: "🌓 站在2024和2025的中點（農曆版）"
 date: 2025-01-25
 draft: false
 description: "2024年終總結"
 slug: "2024-annual-review"
 featureimage: "https://images.gigigatgat.ca/20250125-cover.jpg"
-tags: ["新年", "reflection"]
-categories: ["life"]
+tags: ["yearly"]
 showComments: true
 showAuthor: false
 authors:

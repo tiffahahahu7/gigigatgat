@@ -1,0 +1,22 @@
+{{ $yearLabel := resources.Get "icons/label-bg.svg" }}
+<div class="island-journal" style="--journal-year-background: url('{{ $yearLabel.RelPermalink }}')">
+  <h1 class="sr-only">{{ .Title }}</h1>
+  {{ range .RegularPages.GroupByDate "2006" "desc" }}
+  <section class="island-journal-year">
+    <h2>{{ .Key }}</h2>
+    <ul>
+      {{ range .Pages.ByDate.Reverse }}
+      <li class="island-journal-row">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
+        <div class="island-journal-entry">
+          <a class="island-journal-title" href="{{ .RelPermalink }}">{{ .LinkTitle | emojify }}</a>
+          {{ range .GetTerms "tags" }}
+          <a class="island-journal-tag" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+          {{ end }}
+        </div>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+</div>

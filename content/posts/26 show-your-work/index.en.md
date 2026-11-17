@@ -1,12 +1,11 @@
 ---
-title: "Book Notes｜Show Your Work"
+title: "📚 Book Notes｜Show Your Work"
 date: 2024-07-19
 draft: false
 description: "Book Notes：Show Your Work"
 slug: "show-your-work"
 featureimage: "https://images.gigigatgat.ca/20240719-cover.jpg"
-tags: ["book"]
-categories: ["review"]
+tags: ["review"]
 showComments: true
 showAuthor: false
 authors:

@@ -1,12 +1,11 @@
 ---
-title: "讀書筆記｜Show Your Work"
+title: "📚 讀書筆記｜Show Your Work"
 date: 2024-07-19
 draft: false
 description: "讀書筆記：Show Your Work"
 slug: "show-your-work"
 featureimage: "https://images.gigigatgat.ca/20240719-cover.jpg"
-tags: ["讀書筆記"]
-categories: ["review"]
+tags: ["review"]
 showComments: true
 showAuthor: false
 authors:

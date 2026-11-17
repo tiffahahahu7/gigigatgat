@@ -1,12 +1,11 @@
 ---
-title: "加拿大Co-op經驗談"
+title: "💼 加拿大Co-op經驗談"
 date: 2024-03-29
 draft: false
 description: "co-op sharing in Canada"
 slug: "coop sharing"
 featureimage: "https://images.gigigatgat.ca/20240329-cover.jpg"
-tags: ["co-op", "經驗帖", "加拿大"]
-categories: ["Life"]
+tags: ["other"]
 aliases:
 - /zh-tw/posts/coop-sharing/
 showComments: true

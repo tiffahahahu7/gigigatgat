@@ -1,12 +1,11 @@
 ---
-title: "Book Notes｜Steal Like An Artist"
+title: "🎨 Book Notes｜Steal Like An Artist"
 date: 2024-07-07
 draft: false
 description: "Book Notes：Steal Like An Artist"
 slug: "steal-like-an-artist"
 featureimage: "https://images.gigigatgat.ca/20240707-cover.jpg"
-tags: ["book"]
-categories: ["review"]
+tags: ["review"]
 showComments: true
 showAuthor: false
 authors:

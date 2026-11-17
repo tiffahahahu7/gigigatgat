@@ -1,12 +1,11 @@
 ---
-title: "讀書筆記｜Steal Like An Artist"
+title: "🎨 讀書筆記｜Steal Like An Artist"
 date: 2024-07-07
 draft: false
 description: "讀書筆記：Steal Like An Artist"
 slug: "steal-like-an-artist"
 featureimage: "https://images.gigigatgat.ca/20240707-cover.jpg"
-tags: ["讀書筆記"]
-categories: ["review"]
+tags: ["review"]
 showComments: true
 showAuthor: false
 authors:

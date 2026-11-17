@@ -1,12 +1,11 @@
 ---
-title: "低消費慾人群的超市回購清單 - Grocery"
+title: "🛒 低消費慾人群的超市回購清單 - Grocery"
 date: 2024-02-11
 draft: false
 description: "低消費慾人群的超市回購清單 - Grocery"
 slug: "grocery shopping"
 featureimage: "https://images.gigigatgat.ca/20240211-cover.jpg"
-tags: [ "加拿大", "吃吃喝喝"]
-categories: ["review"]
+tags: ["review"]
 aliases:
 - /zh-tw/posts/grocery-shopping/
 showComments: true

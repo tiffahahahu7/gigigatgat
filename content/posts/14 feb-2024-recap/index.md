@@ -1,12 +1,11 @@
 ---
-title: "迷失了的二月"
+title: "🌫️ 迷失了的二月"
 date: 2024-02-29
 draft: false
 description: "二月小結"
 slug: "feb 2024 recap"
 featureimage: "https://images.gigigatgat.ca/20240229-cover.jpg"
-tags: ["書影音遊", "博客裝修", "co-op"]
-categories: ["recap"]
+tags: ["monthly"]
 aliases:
 - /zh-tw/posts/feb-2024-recap/
 showComments: true

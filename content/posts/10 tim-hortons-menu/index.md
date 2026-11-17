@@ -1,12 +1,11 @@
 ---
-title: "Tim Hortons菜單不完全點評"
+title: "☕ Tim Hortons菜單不完全點評"
 date: 2024-01-12
 draft: false
 description: "Tim Hortons菜單不完全點評"
 slug: "tim hortons menu"
 featureimage: "https://images.gigigatgat.ca/20240112-cover.jpg"
-tags: ["吃吃喝喝", "加拿大"]
-categories: ["review"]
+tags: ["review"]
 aliases:
 - /zh-tw/posts/tim-hortons-menu/
 showComments: true

@@ -6,6 +6,7 @@ theme = "blowfish"
 baseURL = "https://www.gigigatgat.ca/"
 defaultContentLanguage = "zh-tw"
 hasCJKLanguage = true
+capitalizeListTitles = false
 
 # pluralizeListTitles = "true" # hugo function useful for non-english languages, find out more in  https://gohugo.io/getting-started/configuration/#pluralizelisttitles
 
@@ -24,7 +25,6 @@ disqusShortname = 'gigigatgat'
 
 [taxonomies]
   tag = "tags"
-  category = "categories"
   series = "series"
 
 [sitemap]
@@ -43,10 +43,6 @@ disqusShortname = 'gigigatgat'
     [[related.indices]]
         name = "tags"
         weight = 5
-
-    [[related.indices]]
-        name = "categories"
-        weight = 15
 
     [[related.indices]]
         name = "series"

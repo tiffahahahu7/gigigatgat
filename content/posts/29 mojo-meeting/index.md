@@ -5,8 +5,7 @@ draft: false
 description: "神奇週會的一百種樣子"
 slug: "mojo-meeting"
 featureimage: "https://images.gigigatgat.ca/20240818-cover.jpg"
-tags: ["co-op", "返工"]
-categories: ["Life"]
+tags: ["other"]
 showComments: true
 showAuthor: false
 authors:

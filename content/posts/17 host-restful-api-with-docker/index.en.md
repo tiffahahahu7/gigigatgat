@@ -1,12 +1,11 @@
 ---
-title: "How to host Restful API with MariaDB on Raspberry Pi using docker image, express.js and Ngrok"
+title: "🖥️ How to host Restful API with MariaDB on Raspberry Pi using docker image, express.js and Ngrok"
 date: 2024-04-18
 draft: false
 description: "How to host Restful API with MariaDB on Raspberry Pi using docker image, express.js and Ngrok"
 slug: "host-restful-api-with-docker"
 featureimage: "https://images.gigigatgat.ca/20240418-cover.jpg"
-tags: ["tutorial", "coding"]
-categories: ["Tech"]
+tags: ["tutorial"]
 showReadingTime: true
 showComments: true
 authors:

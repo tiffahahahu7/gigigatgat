@@ -1,12 +1,11 @@
 ---
-title: "十一月｜長吁短嘆 言語無法傳遞"
+title: "💭 十一月｜長吁短嘆 言語無法傳遞"
 date: 2025-12-02
 draft: false
 description: "avocado的十一月小結"
 slug: "nov 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20251130-cover.JPG"
-tags: ["trip", "香港", "五星推薦", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

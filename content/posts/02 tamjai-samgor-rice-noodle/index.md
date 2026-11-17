@@ -1,12 +1,11 @@
 ---
-title: "在加國，復刻一碗香港經典譚仔三哥米線"
+title: "🍜 在加國，復刻一碗香港經典譚仔三哥米線"
 date: 2023-10-27
 draft: false
 description: "譚仔三哥米線食譜"
 slug: "tamjai samgor rice noodle"
 featureimage: "https://images.gigigatgat.ca/20231027-cover.jpg"
-tags: ["吃吃喝喝", "香港"]
-categories: ["Kitchen"]
+tags: ["recipe"]
 aliases:
 - /zh-tw/posts/tamjai-samgor-rice-noodle/
 showComments: true

@@ -1,12 +1,11 @@
 ---
-title: "五月｜Reset"
+title: "🔄 五月｜Reset"
 date: 2026-06-05
 draft: false
 description: "avocado的五月小結"
 slug: "may 2026 recap"
 featureimage: "https://images.gigigatgat.ca/20260605-cover.jpg"
-tags: ["reflection","加拿大", "吃吃喝喝", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

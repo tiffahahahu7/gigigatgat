@@ -1,12 +1,11 @@
 ---
-title: "A Beginner-Friendly Tutorial for Building a Blog with Hugo, the Blowfish Theme, and GitHub Pages"
+title: "🛠️ A Beginner-Friendly Tutorial for Building a Blog with Hugo, the Blowfish Theme, and GitHub Pages"
 date: 2023-11-03
 draft: false
 description: "How to create a blog using Hugo, the Blowfish Theme, and GitHub Pages"
 slug: "how to create a blog"
 featureimage: "https://images.gigigatgat.ca/20231103-cover.jpg"
-tags: ["tutorial", "coding", "hugo", "blog"]
-categories: ["Tech"]
+tags: ["tutorial"]
 showReadingTime: true
 showComments: true
 authors:

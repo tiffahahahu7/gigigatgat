@@ -1,12 +1,11 @@
 ---
-title: "（試圖）一勞永逸的博客圖片管理解決方案"
+title: "🖼️ （試圖）一勞永逸的博客圖片管理解決方案"
 date: 2025-03-07
 draft: false
 description: "利用Cloudflare R2設置博客圖床的教程，通過自定義腳本、sharp和wrangler工具進行本地圖片優化和自動上傳"
 slug: "cloudflare-r2-image-hosting"
 featureimage: "https://images.gigigatgat.ca/20250307-cover.jpg"
-tags: ["blog", "coding", "tutorial"]
-categories: ["tech"]
+tags: ["tutorial"]
 showComments: true
 showAuthor: false
 authors:

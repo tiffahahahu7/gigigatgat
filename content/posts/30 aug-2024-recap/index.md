@@ -1,12 +1,11 @@
 ---
-title: "八月｜夏天結束了嗎"
+title: "🌻 八月｜夏天結束了嗎"
 date: 2024-08-31
 draft: false
 description: "Avocado的八月小結"
 slug: "aug 2024 recap"
 featureimage: "https://images.gigigatgat.ca/20240831-cover.jpg"
-tags: ["co-op", "吃吃喝喝", "博客裝修", "書影音遊", "五星推薦"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

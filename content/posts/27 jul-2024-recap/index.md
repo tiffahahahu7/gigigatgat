@@ -1,12 +1,11 @@
 ---
-title: "七月｜經驗值進度條逐格前進"
+title: "📈 七月｜經驗值進度條逐格前進"
 date: 2024-07-27
 draft: false
 description: "七月小結"
 slug: "jul 2024 recap"
 featureimage: "https://images.gigigatgat.ca/20240727-cover.jpg"
-tags: ["經驗帖", "博客裝修", "書影音遊", "五星推薦"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

@@ -1,12 +1,11 @@
 ---
-title: "十月｜像一片風裡打轉的落葉"
+title: "🍂 十月｜像一片風裡打轉的落葉"
 date: 2026-11-08
 draft: false
 description: "avocado的十月小結"
 slug: "oct-2026-recap"
 featureimage: "https://images.gigigatgat.ca/20261108-cover.jpg"
-tags: ["加拿大", "memory","書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

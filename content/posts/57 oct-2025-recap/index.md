@@ -1,12 +1,11 @@
 ---
-title: "十月｜葉子落下 生活如新"
+title: "🍁 十月｜葉子落下 生活如新"
 date: 2025-10-31
 draft: false
 description: "avocado的十月小結"
 slug: "oct 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20251031-cover.jpg"
-tags: ["加拿大", "書影音遊", "廣東歌", "香港"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

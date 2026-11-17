@@ -1,12 +1,11 @@
 ---
-title: "廣東歌 你為什麼那麼愛callback（上）"
+title: "🎵 廣東歌 你為什麼那麼愛callback（上）"
 date: 2025-10-15
 draft: false
 description: "廣東歌彩蛋揭秘時間"
 slug: "callback-in-cantonese-songs"
 featureimage: "https://images.gigigatgat.ca/20251015-cover.jpg"
-tags: ["廣東歌", "香港"]
-categories: ["Review"]
+tags: ["review"]
 series: ["人生廣東歌"]
 series_order: 3
 seriesOpened: false

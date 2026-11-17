@@ -1,12 +1,11 @@
 ---
-title: "四月｜物理掃除，賽博裝修"
+title: "🧹 四月｜物理掃除，賽博裝修"
 date: 2025-04-29
 draft: false
 description: "四月小結"
 slug: "apr 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20250429-cover.jpg"
-tags: ["trip", "博客裝修", "吃吃喝喝", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

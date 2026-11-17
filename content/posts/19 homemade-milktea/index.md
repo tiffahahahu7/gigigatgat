@@ -1,12 +1,11 @@
 ---
-title: "附懶人型小份糖漿製作法的奶茶配方"
+title: "🧋 附懶人型小份糖漿製作法的奶茶配方"
 date: 2024-04-27
 draft: false
 description: "簡單易做的家庭自製奶茶配方"
 slug: "homemade-milktea"
 featureimage: "https://images.gigigatgat.ca/20240427-cover.jpg"
-tags: ["吃吃喝喝"]
-categories: ["Kitchen"]
+tags: ["recipe"]
 showComments: true
 showAuthor: false
 authors:

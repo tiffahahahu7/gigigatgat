@@ -1,12 +1,11 @@
 ---
-title: "六月｜一個新博客的誕生"
+title: "✍️ 六月｜一個新博客的誕生"
 date: 2024-06-28
 draft: false
 description: "六月小結"
 slug: "jun 2024 recap"
 featureimage: "https://images.gigigatgat.ca/20240628-cover.jpg"
-tags: ["blog", "吃吃喝喝", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

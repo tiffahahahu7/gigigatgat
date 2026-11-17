@@ -1,12 +1,11 @@
 ---
-title: "十一月｜跟著生活流（暈頭轉向ver）"
+title: "🌀 十一月｜跟著生活流（暈頭轉向ver）"
 date: 2024-11-28
 draft: false
 description: "十一月小結"
 slug: "nov 2024 recap"
 featureimage: "https://images.gigigatgat.ca/20241128-cover.jpg"
-tags: ["auto","經驗帖","加拿大","書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

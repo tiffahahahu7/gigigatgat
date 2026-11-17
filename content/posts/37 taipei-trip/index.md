@@ -1,12 +1,11 @@
 ---
-title: "絮絮叨叨的台北單人遊記"
+title: "🧳 絮絮叨叨的台北單人遊記"
 date: 2024-12-26
 draft: false
 description: "台北三日solotrip"
 slug: "taipei-trip"
 featureimage: "https://images.gigigatgat.ca/20241226-cover.jpg"
-tags: ["台灣", "trip"]
-categories: ["life"]
+tags: ["trip"]
 showComments: true
 showAuthor: false
 authors:

@@ -1,11 +1,10 @@
 ---
-title: "動森島建日誌（夏）"
+title: "🎮 動森島建日誌（夏）"
 date: 2026-08-22
 draft: false
 description: "大興土木的夏天，流光溢彩的日子"
 slug: "acnh-journal-summer"
-tags: ["gaming", "nintendo"]
-categories: ["life"]
+tags: ["other"]
 series: ["動森島建日誌"]
 series_order: 2
 seriesOpened: false

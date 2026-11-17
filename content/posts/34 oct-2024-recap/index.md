@@ -1,12 +1,11 @@
 ---
-title: "十月｜博客一週年"
+title: "🎂 十月｜博客一週年"
 date: 2024-10-31
 draft: false
 description: "十月小結"
 slug: "oct 2024 recap"
 featureimage: "https://images.gigigatgat.ca/20241031-cover.jpg"
-tags: ["blog", "經驗帖", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

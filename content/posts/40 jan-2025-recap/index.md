@@ -1,12 +1,11 @@
 ---
-title: "一月｜遊走在躺平和支棱起來幹大事之間"
+title: "🛋️ 一月｜遊走在躺平和支棱起來幹大事之間"
 date: 2025-01-30
 draft: false
 description: "一月小結"
 slug: "jan 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20250130-cover.jpg"
-tags: ["新年", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

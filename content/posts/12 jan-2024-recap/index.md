@@ -1,12 +1,11 @@
 ---
-title: "成就滿滿的一月小结"
+title: "✅ 成就滿滿的一月小结"
 date: 2024-01-31
 draft: false
 description: "一月小結"
 slug: "jan 2024 recap"
 featureimage: "https://images.gigigatgat.ca/20240131-cover.jpg"
-tags: ["co-op", "博客裝修", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 aliases:
 - /zh-tw/posts/jan-2024-recap/
 showComments: true

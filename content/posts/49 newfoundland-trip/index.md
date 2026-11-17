@@ -1,12 +1,11 @@
 ---
-title: "從世界的盡頭歸來之Newfoundland遊記"
+title: "🌊 從世界的盡頭歸來之Newfoundland遊記"
 date: 2025-06-28
 draft: false
 description: "紐芬蘭五天四夜自駕遊流水帳"
 slug: "newfoundland-trip"
 featureimage: "https://images.gigigatgat.ca/20250628-cover.jpg"
-tags: ["加拿大", "trip", "觀鳥"]
-categories: ["life"]
+tags: ["trip"]
 showComments: true
 showAuthor: false
 authors:

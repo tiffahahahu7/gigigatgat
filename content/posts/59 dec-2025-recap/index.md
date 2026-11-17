@@ -1,12 +1,11 @@
 ---
-title: "十二月｜今天應該很高興"
+title: "🎉 十二月｜今天應該很高興"
 date: 2025-12-26
 draft: false
 description: "avocado的十二月小結"
 slug: "dec 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20251226-cover.jpg"
-tags: ["trip", "五星推薦", "書影音遊", "吃吃喝喝"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

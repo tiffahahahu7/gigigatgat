@@ -1,12 +1,11 @@
 ---
-title: "三月｜充滿盼頭的日子"
+title: "🌷 三月｜充滿盼頭的日子"
 date: 2025-03-30
 draft: false
 description: "三月小結"
 slug: "mar 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20250330-cover.jpg"
-tags: ["reflection", "finance", "書影音遊", "吃吃喝喝"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

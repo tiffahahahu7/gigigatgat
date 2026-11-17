@@ -1,12 +1,11 @@
 ---
-title: "七月｜夏天的風我永遠記得"
+title: "🍃 七月｜夏天的風我永遠記得"
 date: 2026-08-01
 draft: false
 description: "avocado的七月小結"
 slug: "jul 2026 recap"
 featureimage: "https://images.gigigatgat.ca/20260801-cover.jpg"
-tags: ["health","經驗帖", "加拿大", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

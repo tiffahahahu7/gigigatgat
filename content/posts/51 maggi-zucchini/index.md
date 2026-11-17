@@ -1,12 +1,11 @@
 ---
-title: "胡鬧廚房之美極西葫蘆"
+title: "🥒 胡鬧廚房之美極西葫蘆"
 date: 2025-07-26
 draft: false
 description: "美極炒西葫蘆的懶人菜譜"
 slug: "maggi-zucchini"
 featureimage: "https://images.gigigatgat.ca/20250726-cover.jpg"
-tags: ["吃吃喝喝", "家常小菜"]
-categories: ["kitchen"]
+tags: ["recipe"]
 showComments: true
 showAuthor: false
 authors:

@@ -1,12 +1,11 @@
 ---
-title: "七月｜跟自己的感覺相處"
+title: "🌿 七月｜跟自己的感覺相處"
 date: 2025-07-31
 draft: false
 description: "avocado的七月小結"
 slug: "jul 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20250731-cover.jpg"
-tags: ["health", "五星推薦", "書影音遊", "吃吃喝喝"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

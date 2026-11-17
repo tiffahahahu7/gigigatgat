@@ -1,12 +1,11 @@
 ---
-title: "一月｜萬事開頭易"
+title: "🐣 一月｜萬事開頭易"
 date: 2026-01-31
 draft: false
 description: "avocado的一月小結"
 slug: "jan 2026 recap"
 featureimage: "https://images.gigigatgat.ca/20260131-cover.jpg"
-tags: ["返工","書影音遊", "吃吃喝喝"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

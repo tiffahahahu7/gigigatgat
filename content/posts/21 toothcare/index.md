@@ -1,12 +1,11 @@
 ---
-title: "牙齒當金洗——口腔護理那些事"
+title: "🦷 牙齒當金洗——口腔護理那些事"
 date: 2024-05-12
 draft: false
 description: "牙齒護理心得"
 slug: "toothcare"
 featureimage: "https://images.gigigatgat.ca/20240512-cover.jpg"
-tags: ["經驗帖"]
-categories: ["Life"]
+tags: ["other"]
 showComments: true
 showAuthor: false
 authors:

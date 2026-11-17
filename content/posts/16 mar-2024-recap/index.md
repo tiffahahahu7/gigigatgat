@@ -1,12 +1,11 @@
 ---
-title: "除舊佈新，三月也可以像新年"
+title: "🧹 除舊佈新，三月也可以像新年"
 date: 2024-03-31
 draft: false
 description: "三月小結"
 slug: "mar 2024 recap"
 featureimage: "https://images.gigigatgat.ca/20240331-cover.jpg"
-tags: ["co-op", "加拿大"]
-categories: ["recap"]
+tags: ["monthly"]
 aliases:
 - /zh-tw/posts/mar-2024-recap/
 showComments: true

@@ -646,6 +646,80 @@ mark {
   }
 }
 
+.island-journal {
+  --journal-padding: clamp(0.75rem, 4vw, 2rem);
+  max-width: 46rem;
+  margin: clamp(1.5rem, 5vw, 3.5rem) auto;
+  padding: var(--journal-padding);
+  border-radius: 1.75rem;
+  background: var(--island-cream);
+  color: var(--island-ink);
+}
+
+.island-journal-year + .island-journal-year {
+  margin-top: 2rem;
+}
+
+.island-journal-year h2 {
+  width: fit-content;
+  min-width: 4.75rem;
+  margin-inline-start: calc(-1 * var(--journal-padding));
+  margin-bottom: 0.45rem;
+  padding: 0.1rem 1rem 0.1rem 0.65rem;
+  background: var(--journal-year-background) no-repeat left center / 100% 100%;
+  color: var(--island-cream);
+  font: 800 0.95rem/1.6 "Nunito", var(--island-sans);
+}
+
+.island-journal-row {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  gap: clamp(0.35rem, 2vw, 0.85rem);
+  align-items: start;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.island-journal-row time,
+.island-journal-entry {
+  padding-block: 0.4rem;
+}
+
+.island-journal-row time {
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.island-journal-entry {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 0.6rem;
+  background: repeating-linear-gradient(
+    to right,
+    color-mix(in srgb, var(--island-border) 65%, transparent) 0 7px,
+    transparent 7px 14px
+  ) left bottom / 100% 1px no-repeat;
+}
+
+.island-journal-title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.island-journal-entry a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.island-journal-tag {
+  flex-shrink: 0;
+  padding: 0.05rem 0.5rem;
+  border-radius: 0.35rem;
+  background: var(--island-surface);
+  font: 700 0.72rem/1.45 "Nunito", var(--island-sans);
+}
+
 .island-about {
   max-width: 48rem;
   margin: 3.5rem auto 0;
@@ -664,7 +738,7 @@ mark {
   border: 1px solid var(--island-border);
   border-radius: 1.5rem;
   color: var(--island-ink);
-  background: var(--island-paper);
+  background: var(--island-cream);
   box-shadow: 0 0.25rem 0 var(--island-border);
 }
 

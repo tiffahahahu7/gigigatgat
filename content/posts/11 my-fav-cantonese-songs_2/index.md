@@ -1,12 +1,11 @@
 ---
-title: "我的人生廣東歌（二）"
+title: "🎶 我的人生廣東歌（二）"
 date: 2024-01-22
 draft: false
 description: "我的人生廣東歌"
 slug: "my fav cantonese songs_2"
 featureimage: "https://images.gigigatgat.ca/20240122-cover.jpg"
-tags: ["廣東歌", "香港"]
-categories: ["Life"]
+tags: ["other"]
 aliases:
 - /zh-tw/posts/my-fav-cantonese-songs_2/
 series: ["人生廣東歌"]

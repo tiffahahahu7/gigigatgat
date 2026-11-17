@@ -1,12 +1,11 @@
 ---
-title: "九月｜秩序的建立與崩塌"
+title: "🧩 九月｜秩序的建立與崩塌"
 date: 2024-09-28
 draft: false
 description: "九月小結"
 slug: "sept 2024 recap"
 featureimage: "https://images.gigigatgat.ca/20240928-cover.jpg"
-tags: ["加拿大", "productivity", "五星推薦"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

@@ -1,12 +1,11 @@
 ---
-title: "六月｜斷網 重啟 和解"
+title: "🔌 六月｜斷網 重啟 和解"
 date: 2025-06-30
 draft: false
 description: "avocado的六月小結"
 slug: "jun 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20250630-cover.jpg"
-tags: ["reflection", "feminism", "五星推薦", "書影音遊", "博客裝修"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

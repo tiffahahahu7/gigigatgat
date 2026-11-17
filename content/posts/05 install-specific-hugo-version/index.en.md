@@ -1,12 +1,11 @@
 ---
-title: "How to Install a Specific Version of Hugo on macOS"
+title: "💻 How to Install a Specific Version of Hugo on macOS"
 date: 2023-11-04
 draft: false
 description: "How to Install a Specific Version of Hugo on macOS"
 slug: "install specific hugo version"
 featureimage: "https://images.gigigatgat.ca/20231104-cover.jpg"
-tags: ["tutorial", "hugo", "blog"]
-categories: ["Tech"]
+tags: ["tutorial"]
 showReadingTime: true
 showComments: true
 authors:

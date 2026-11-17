@@ -1,12 +1,11 @@
 ---
-title: "舊地重遊之再見Québec City"
+title: "🏰 舊地重遊之再見Québec City"
 date: 2025-09-13
 draft: false
 description: "魁北克城semi solo trip遊記"
 slug: "revisit-quebec-city"
 featureimage: "https://images.gigigatgat.ca/20250913-cover.jpg"
-tags: ["加拿大", "trip", "feminism"]
-categories: ["life"]
+tags: ["trip"]
 showComments: true
 showAuthor: false
 authors:

@@ -1,12 +1,11 @@
 ---
-title: "【2/6-2/8補更】延遲發送之一個人在日本的週末"
+title: "✈️ 一個人在日本的週末"
 date: 2026-03-08
 draft: false
 description: "事無巨細的東京周邊出行分享和暖心記憶記錄"
 slug: "japan-weekend-2026"
 featureimage: "https://images.gigigatgat.ca/20260308-cover.jpg"
-tags: ["trip", "memory","日本"]
-categories: ["life"]
+tags: ["trip"]
 showComments: true
 showAuthor: false
 authors:

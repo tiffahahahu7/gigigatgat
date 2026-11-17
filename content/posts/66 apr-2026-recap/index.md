@@ -1,12 +1,11 @@
 ---
-title: "四月｜多一點廢話和廢時間也沒關係"
+title: "☁️ 四月｜多一點廢話和廢時間也沒關係"
 date: 2026-05-02
 draft: false
 description: "avocado的四月小結"
 slug: "apr 2026 recap"
 featureimage: "https://images.gigigatgat.ca/20260502-cover.jpg"
-tags: ["廣東歌", "觀鳥", "返工", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

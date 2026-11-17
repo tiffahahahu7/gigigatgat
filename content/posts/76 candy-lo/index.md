@@ -1,12 +1,11 @@
 ---
-title: "我了解的盧巧音"
+title: "🎤 我了解的盧巧音"
 date: 2026-10-11
 draft: false
 description: "關於盧巧音Candy Lo的大小事記錄兼個人歌單大放送"
 slug: "candy-lo"
 featureimage: "https://images.gigigatgat.ca/20261011-cover.jpg"
-tags: ["廣東歌", "香港"]
-categories: ["Review"]
+tags: ["review"]
 showComments: true
 showAuthor: false
 authors:

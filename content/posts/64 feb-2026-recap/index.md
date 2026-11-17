@@ -1,12 +1,11 @@
 ---
-title: "匆匆二月｜吃一些甘願的苦"
+title: "☕ 匆匆二月｜吃一些甘願的苦"
 date: 2026-03-10
 draft: false
 description: "avocado的二月小結"
 slug: "feb 2026 recap"
 featureimage: "https://images.gigigatgat.ca/20260310-cover.jpg"
-tags: ["新年", "書影音遊", "五星推薦"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

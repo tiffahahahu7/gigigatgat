@@ -1,12 +1,11 @@
 ---
-title: "漿糊般的三月｜Escapism大發作"
+title: "🫥 漿糊般的三月｜Escapism大發作"
 date: 2026-04-04
 draft: false
 description: "avocado的三月小結"
 slug: "mar 2026 recap"
 featureimage: "https://images.gigigatgat.ca/20260404-cover.jpg"
-tags: ["trip", "memory", "觀鳥", "日本", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

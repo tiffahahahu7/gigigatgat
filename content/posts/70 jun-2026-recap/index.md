@@ -1,12 +1,11 @@
 ---
-title: "六月｜2026的一半"
+title: "🗓️ 六月｜2026的一半"
 date: 2026-07-03
 draft: false
 description: "avocado的六月小結"
 slug: "jun 2026 recap"
 featureimage: "https://images.gigigatgat.ca/20260703-cover.jpg"
-tags: ["reflection","nintendo", "書影音遊"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:

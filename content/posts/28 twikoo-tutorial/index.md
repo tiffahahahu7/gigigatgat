@@ -1,12 +1,11 @@
 ---
-title: "Twikoo評論系統的個性化設置"
+title: "💬 Twikoo評論系統的個性化設置"
 date: 2024-08-03
 draft: false
 description: "如何修改wikoo評論區頭像及添加自定義表情包"
 slug: "twikoo-tutorial"
 featureimage: "https://images.gigigatgat.ca/20240803-cover.jpg"
-tags: ["博客裝修", "tutorial"]
-categories: ["tech"]
+tags: ["tutorial"]
 showComments: true
 showAuthor: false
 authors:

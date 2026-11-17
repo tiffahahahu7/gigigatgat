@@ -16,34 +16,10 @@
   weight = 10
 
 [[main]]
-  name = "寫碼日常"
+  name = "食譜"
   parent = "主頁"
-  pageRef = "categories/tech"
-  weight = 20
-
-[[main]]
-  name = "月度小結"
-  parent = "主頁"
-  pageRef = "categories/recap"
-  weight = 30
-
-[[main]]
-  name = "人生札記"
-  parent = "主頁"
-  pageRef = "categories/life"
-  weight = 40
-
-[[main]]
-  name = "偶爾下廚"
-  parent = "主頁"
-  pageRef = "categories/kitchen"
+  pageRef = "tags/recipe"
   weight = 50
-
-[[main]]
-  name = "溫故知新"
-  parent = "主頁"
-  pageRef = "categories/review"
-  weight = 60
 
 [[main]]
   name = "友情鏈接"
@@ -74,8 +50,3 @@
    name = "Tags"
    pageRef = "tags"
    weight = 10
-
- [[footer]]
-   name = "Categories"
-   pageRef = "categories"
-   weight = 20

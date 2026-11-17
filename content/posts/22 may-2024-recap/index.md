@@ -1,12 +1,11 @@
 ---
-title: "五月｜塵埃落定 宜碎碎念"
+title: "🗒️ 五月｜塵埃落定 宜碎碎念"
 date: 2024-05-26
 draft: false
 description: "五月小結"
 slug: "may 2024 recap"
 featureimage: "https://images.gigigatgat.ca/20240526-cover.jpg"
-tags: ["書影音遊", "加拿大"]
-categories: ["recap"]
+tags: ["monthly"]
 showComments: true
 showAuthor: false
 authors:
