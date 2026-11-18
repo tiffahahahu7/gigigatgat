@@ -1,0 +1,28 @@
+{{ $dodo := resources.Get "img/dodo.png" }}
+{{ $leaf := resources.Get "icons/leaf.svg" }}
+{{ $logo := resources.Get "img/logo.png" }}
+{{ $stamp := resources.Get "img/leaf.png" }}
+<section class="island-special-pass not-prose" aria-label="嘰嘰乞乞島嶼資訊" style="--ticket-leaf: url('{{ $leaf.RelPermalink }}')">
+  <div class="island-special-main">
+    <div class="friend-ticket-airline">
+      <img src="{{ $dodo.RelPermalink }}" alt="Dodo Airlines" width="150" height="150" class="nozoom">
+      <span>BOARDING PASS</span>
+    </div>
+    <div class="island-special-body">
+      <img class="island-special-stamp nozoom" src="{{ $stamp.RelPermalink }}" alt="" aria-hidden="true" width="150" height="150">
+      <div class="island-special-title">
+        <img class="island-special-logo nozoom" src="{{ $logo.RelPermalink }}" alt="" width="48" height="48">
+        <div class="island-special-description"><h3>嘰嘰乞乞</h3><p>但願我靈魂沒有生鏽</p></div>
+      </div>
+      <dl class="island-special-fields">
+        <div><dt>博客鏈接</dt><dd><a href="https://www.gigigatgat.ca/">https://www.gigigatgat.ca/</a></dd></div>
+        <div><dt>頭像地址</dt><dd><a href="https://www.gigigatgat.ca/img/logo.png">https://www.gigigatgat.ca/img/logo.png</a></dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="island-special-stub" aria-hidden="true">
+    <span class="friend-ticket-number">GIGIGATGAT</span>
+    {{ partial "icon.html" "green-island" }}
+    <span class="friend-ticket-barcode"></span>
+  </div>
+</section>

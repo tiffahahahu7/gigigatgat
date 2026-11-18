@@ -1379,3 +1379,186 @@ mark {
   .friends { grid-template-columns: minmax(0, 1fr); }
   .friend-ticket-body { padding: 0.85rem; }
 }
+
+/* A distinct green pass for the home island. */
+.island-special-pass {
+  --ticket-accent: var(--island-green);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 6rem;
+  max-width: 42rem;
+  margin-block: 1.5rem 2rem;
+  border: 1px solid var(--island-border);
+  border-radius: 1.6rem;
+  background: var(--island-cream);
+  color: var(--island-ink);
+  box-shadow: 0 4px 0 var(--island-surface);
+}
+
+.island-special-main {
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 1.6rem 0 0 1.6rem;
+}
+
+.island-special-pass .friend-ticket-airline {
+  height: 2.75rem;
+  padding-inline: 1rem;
+  font-size: 0.7rem;
+  color: var(--island-cream);
+}
+
+.island-special-pass .friend-ticket-airline img {
+  width: 4rem;
+  height: 2.75rem;
+}
+
+.island-special-body {
+  position: relative;
+  isolation: isolate;
+  padding: 1rem 1.2rem;
+}
+
+.island-special-body::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: var(--ticket-leaf) repeat center / 4.5rem;
+  opacity: 0.07;
+}
+
+.island-special-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
+}
+
+.island-special-title :is(.icon, svg) {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.island-special-title h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+.island-special-logo {
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  margin: 0;
+  object-fit: contain;
+}
+
+.island-special-description {
+  flex: 1;
+  min-width: 0;
+}
+
+.island-special-description p {
+  margin: 0.35rem 0 0;
+  font-size: 0.85rem;
+}
+
+.island-special-fields {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.island-special-fields > div {
+  padding-bottom: 0.4rem;
+  border-bottom: 1px dashed var(--island-border);
+}
+
+.island-special-fields dt {
+  font-size: 0.75rem;
+  color: var(--island-link-ink);
+}
+
+.island-special-fields dd {
+  margin: 0.35rem 0 0;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.island-special-fields a {
+  color: var(--island-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--island-green);
+  text-underline-offset: 0.2em;
+}
+
+.island-special-fields a:is(:hover, :focus-visible) {
+  color: var(--island-link-ink);
+}
+
+.island-special-stub {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-left: 2px dashed var(--island-border);
+  border-radius: 0 1.6rem 1.6rem 0;
+  background: rgb(var(--island-green-rgb), 0.18);
+  font-size: 0.8rem;
+}
+
+.island-special-stub :is(.icon, svg) {
+  width: 3rem;
+  height: 3rem;
+}
+
+.island-special-stub .friend-ticket-barcode {
+  width: 3.5rem;
+  height: 1rem;
+}
+
+@media (width < 40rem) {
+  .island-special-pass { grid-template-columns: minmax(0, 1fr); }
+  .island-special-main { border-radius: 1.6rem 1.6rem 0 0; }
+  .island-special-pass .friend-ticket-airline { padding-inline: 1rem; font-size: 0.6rem; }
+  .island-special-body { padding: 1.25rem; }
+  .island-special-stub {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    border-left: 0;
+    border-top: 2px dashed var(--island-border);
+    border-radius: 0 0 1.6rem 1.6rem;
+  }
+  .island-special-stub :is(.icon, svg) { width: 2rem; height: 2rem; }
+  .island-special-stub .friend-ticket-number { display: none; }
+  .island-special-stub .friend-ticket-barcode { width: 3.5rem; height: 1rem; }
+}
+
+.island-special-stamp {
+  display: none;
+}
+
+@media (min-width: 40rem) {
+  .island-special-stamp {
+    display: block;
+    position: absolute;
+    bottom: 4rem;
+    right: 3rem;
+    width: 4.5rem;
+    height: 4.5rem;
+    margin: 0;
+    object-fit: contain;
+    opacity: 0.8;
+    transform: rotate(12deg);
+    pointer-events: none;
+  }
+
+  .island-special-title {
+    min-height: 4.5rem;
+    padding-right: 5.5rem;
+  }
+}

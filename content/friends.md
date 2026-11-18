@@ -25,7 +25,7 @@ switchLang: false
 - <a href="https://harper-dang.format.com/">D同學</a>：人類社會的忠實觀察員與執筆者
 - <a href="https://express.adobe.com/page/Sfo9MPU1r9jSk/">Meiyue</a>：東京風物記事兼攝影
 
-{{< details summary="失效鏈結" >}}
+{{< details summary="無法抵達的島嶼" >}}
     {
       "title": "Sleepingcat",
       "website": "https://sleepingcat.me/",
@@ -51,15 +51,4 @@ switchLang: false
 
 ## 居民服務處 · 交換友鏈
 
-{{< alert icon="green-island" >}}
-如果你碰巧有自己的博客，歡迎在下方留言和我交換鏈接！示例如下：
-
-
-`博客名稱：嘰嘰乞乞` 
-
-`博客簡介：但願我靈魂沒有生鏽`
-
-`博客鏈接：https://www.gigigatgat.ca/`
-
-`頭像地址：https://www.gigigatgat.ca/img/logo.png`
-{{< /alert >}}
+{{< islandPass >}}
