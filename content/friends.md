@@ -49,7 +49,9 @@ switchLang: false
     },
 {{< /details >}}
 
-<hr>
+## 居民服務處 · 交換友鏈
+
+{{< alert icon="green-island" >}}
 如果你碰巧有自己的博客，歡迎在下方留言和我交換鏈接！示例如下：
 
 
@@ -60,3 +62,4 @@ switchLang: false
 `博客鏈接：https://www.gigigatgat.ca/`
 
 `頭像地址：https://www.gigigatgat.ca/img/logo.png`
+{{< /alert >}}

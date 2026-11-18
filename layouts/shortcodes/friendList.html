@@ -1,30 +1,40 @@
-<div class="friends">
-{{ $siteResources := resources }}
-{{ range $i, $link :=  $.Site.Data.friends }}
-    <a href="{{ $link.website }}" target="_blank" rel="noopener" class="friend-card block rounded-md hover:no-underline bg-neutral-100 dark:bg-neutral-700">
-            <div class="card-details">
-                <div class="card-title font-bold text-lg text-neutral-800 dark:text-neutral">
-                    {{- $link.title -}}
-                </div>
-
-                {{ with $link.description }}
-                <div class="mt-1 text-xs text-neutral-500 dark:text-neutral-300">
-                    {{ . }}
-                </div>
-                {{ end }}
-
-                {{ with $link.notes }}
-                <div class="mt-1 py-[1px] text-xs font-normal text-primary-700 dark:border-primary-600 dark:text-primary-400">
-                    {{ . }}
-                </div>
-                {{ end }}
-            </div>
-
+{{ $dodo := resources.Get "img/dodo.png" }}
+{{ $leaf := resources.Get "icons/leaf.svg" }}
+{{ $stamps := slice "visa.png" "depart.png" "arrival.png" "immigration.png" }}
+<section class="island-friends-directory not-prose" aria-label="友鄰通訊錄" style="--ticket-leaf: url('{{ $leaf.RelPermalink }}'); --ticket-dodo: url('{{ $dodo.RelPermalink }}')">
+  <div class="friends">
+    {{ range $i, $link := .Site.Data.friends }}
+    <a href="{{ $link.website }}" target="_blank" rel="noopener" class="friend-ticket">
+      <div class="friend-ticket-main">
+        <div class="friend-ticket-airline" aria-hidden="true">
+          <img src="{{ $dodo.RelPermalink }}" alt="" width="150" height="150" class="nozoom">
+          <span>BOARDING PASS</span>
+        </div>
+        <div class="friend-ticket-body">
+        <div class="friend-ticket-profile">
+          <div class="friend-ticket-avatar">
             {{ with $link.image }}
-            <div class="card-image">
-                <img src="{{ . }}" loading="lazy" class="nozoom">
-            </div>
+            <img src="{{ . }}" loading="lazy" alt="" class="nozoom" width="64" height="64">
+            {{ else }}
+            {{ partial "icon.html" "green-island" }}
             {{ end }}
+          </div>
+          <div class="friend-ticket-details">
+            <h2>{{ $link.title }}</h2>
+            {{ with $link.description }}<p>{{ . }}</p>{{ end }}
+          </div>
+        </div>
+        {{ with $link.notes }}<p class="friend-ticket-note">{{ . }}</p>{{ end }}
+        </div>
+      </div>
+      <div class="friend-ticket-stub" aria-hidden="true">
+        <span class="friend-ticket-number">NO. {{ printf "%02d" (add $i 1) }}</span>
+        {{ $stamp := resources.Get (printf "img/%s" (index $stamps (mod $i (len $stamps)))) }}
+        <img class="friend-ticket-stamp nozoom" src="{{ $stamp.RelPermalink }}" alt="" width="150" height="150" loading="lazy">
+        <span class="friend-ticket-barcode"></span>
+      </div>
+      <span class="sr-only">（在新分頁開啟）</span>
     </a>
-{{ end }}
-</div>
+    {{ end }}
+  </div>
+</section>

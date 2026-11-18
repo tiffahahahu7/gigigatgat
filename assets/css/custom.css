@@ -43,53 +43,11 @@ code, kbd, samp, pre, .font-mono {
     background-color: transparent !important;
 }
 
-/*friends*/
-.friends{
-    display: flex;
-    /* justify-content: space-between; */
-    gap: 8px;
-    flex-wrap: wrap;
-    @media (min-width: 768px) {
-        gap: 12px;
-    }
-}
-.friend-card{
-    display: flex;
-    justify-content: space-between;
-    align-items:center;
-    width: 100%;
-    padding: 0 12px;
-    @media (min-width: 768px) {
-        width: calc( 50% - 12px);
-    }
-    @media (min-width: 1280px) {
-        width: calc( 33.33% - 12px);
-    }
-}
-
-.friend-card {
-    border: 1px solid var(--island-border);
-    border-radius: 0.75rem;
-}
-
 .min-h-full.overflow-hidden.shadow-2xl {
   border: 1px solid var(--island-border);
   border-radius: 0.85rem;
   background-color: var(--island-surface);
   box-shadow: 0 0.2rem 0 var(--island-border);
-}
-
-.friend-card:hover .card-title{
-    text-decoration: underline;
-}
-
-.friend-card .card-image{
-    width: 48px;
-}
-
-.friend-card .card-image img{
-    height: 48px;
-    object-fit: cover;
 }
 
 .tk-content img, .tk-preview-container img {
@@ -1165,4 +1123,259 @@ mark {
 
 .island-alert p:last-child {
   margin-bottom: 0;
+}
+
+/* Friends: a little island-hopping ticket office. */
+.island-friends-page {
+  max-width: 64rem;
+  margin-inline: auto;
+}
+
+.island-friends-page #single_header {
+  position: relative;
+  max-width: none;
+  padding: 1.5rem 5.5rem 0 0;
+}
+
+.island-friends-eyebrow,
+.friend-ticket-number {
+  font-family: "Nunito Variable", var(--island-sans);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--island-link-ink);
+}
+
+.island-friends-eyebrow {
+  margin-bottom: 0.65rem;
+}
+
+.island-friends-title-icon {
+  position: absolute;
+  right: 0;
+  top: 1.5rem;
+  transform: rotate(8deg);
+}
+
+.island-friends-title-icon :is(.icon, svg) {
+  width: 4.5rem;
+  height: 4.5rem;
+}
+
+.island-friends-page .article-content {
+  width: 100%;
+}
+
+.island-friends-page section > div {
+  width: 100%;
+  max-width: none;
+}
+
+.island-friends-directory {
+  margin-block: 2rem 3rem;
+}
+
+.friends {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.friend-ticket {
+  display: flex;
+  min-width: 0;
+  border: 1px solid var(--island-border);
+  border-radius: 1.25rem;
+  --ticket-accent: #70b99a;
+  background: var(--island-cream);
+  color: var(--island-ink);
+  text-decoration: none;
+  box-shadow: 0 3px 0 var(--island-surface);
+  cursor: pointer;
+}
+
+.friend-ticket-main {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 1.25rem 0 0 1.25rem;
+}
+
+.friend-ticket-body {
+  position: relative;
+  isolation: isolate;
+  padding: 0.9rem 1.1rem 1rem;
+}
+
+.friend-ticket-body::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: var(--ticket-leaf) repeat center / 3.5rem;
+  opacity: 0.07;
+  pointer-events: none;
+}
+
+.friend-ticket-airline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  height: 3.5rem;
+  padding-inline: 0.85rem;
+  background: var(--ticket-accent);
+  color: var(--island-cream);
+  font-family: "Nunito Variable", var(--island-sans);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.friend-ticket-airline img {
+  width: 5rem;
+  height: 3.5rem;
+  margin: 0;
+  object-fit: cover;
+}
+
+.friend-ticket:nth-child(3n + 2) { --ticket-accent: #c78270; }
+.friend-ticket:nth-child(3n) { --ticket-accent: #6daab5; }
+
+.friend-ticket-profile {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-top: 0.75rem;
+}
+
+.friend-ticket-avatar {
+  flex: 0 0 3.5rem;
+  width: 3.5rem;
+  height: 3.5rem;
+  overflow: hidden;
+  border: 3px solid var(--island-paper);
+  border-radius: 50%;
+  background: var(--island-surface);
+}
+
+.friend-ticket-avatar img,
+.friend-ticket-avatar :is(.icon, svg) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+}
+
+.friend-ticket-details {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.friend-ticket-details h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.friend-ticket-details p,
+.friend-ticket-note {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.65;
+}
+
+.friend-ticket-note {
+  margin-top: 0.85rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--island-surface);
+  overflow-wrap: anywhere;
+}
+
+.friend-ticket-stub {
+  position: relative;
+  display: flex;
+  flex: 0 0 5rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-left: 2px dashed var(--island-border);
+  border-radius: 0 1.25rem 1.25rem 0;
+  background: rgb(var(--island-green-rgb), 0.2);
+  font-size: 0.7rem;
+}
+
+.friend-ticket-stub {
+  background: color-mix(in srgb, var(--ticket-accent) 20%, var(--island-cream));
+}
+
+.friend-ticket-stub .friend-ticket-number {
+  font-size: 0.6rem;
+  letter-spacing: 0.06em;
+}
+
+.friend-ticket-stub::before,
+.friend-ticket-stub::after {
+  content: "";
+  position: absolute;
+  left: -0.4rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--island-paper);
+}
+
+.friend-ticket-stub::before { top: -0.35rem; }
+.friend-ticket-stub::after { bottom: -0.35rem; }
+
+.friend-ticket-stamp {
+  width: 3.5rem;
+  height: 3.5rem;
+  margin: 0;
+  object-fit: contain;
+  opacity: 0.65;
+  transform: rotate(-9deg);
+}
+
+.friend-ticket-barcode {
+  width: 2.8rem;
+  height: 1.2rem;
+  margin-top: 0.3rem;
+  opacity: 0.5;
+  background: repeating-linear-gradient(to right,
+    var(--island-ink) 0 1px, transparent 1px 3px,
+    var(--island-ink) 3px 5px, transparent 5px 6px,
+    var(--island-ink) 6px 7px, transparent 7px 10px);
+}
+
+.friend-ticket:nth-child(even) .friend-ticket-stamp {
+  transform: rotate(8deg);
+}
+
+.friend-ticket:is(:hover, :focus-visible) {
+  border-color: var(--island-green);
+  outline: 2px solid var(--island-green);
+  outline-offset: 3px;
+}
+
+.friend-ticket:is(:hover, :focus-visible) h2 {
+  color: var(--island-link-ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .friend-ticket {
+    transition: transform 180ms ease, box-shadow 180ms ease;
+  }
+  .friend-ticket:is(:hover, :focus-visible) {
+    transform: translateY(-3px) rotate(-0.4deg);
+    box-shadow: 0 6px 0 var(--island-surface);
+  }
+}
+
+@media (width < 40rem) {
+  .friends { grid-template-columns: minmax(0, 1fr); }
+  .friend-ticket-body { padding: 0.85rem; }
 }
