@@ -10,17 +10,17 @@
 
 <div
   {{ if not ($.Scratch.Get "cardColor") }}
-    class="flex px-4 py-3 rounded-md bg-primary-300 dark:bg-primary-500"
+    class="island-alert island-alert-default"
   {{ else }}
-    class="flex px-4 py-3 rounded-md"
+    class="island-alert"
     style="background-color: {{ $.Scratch.Get "cardColor" }}"
   {{ end }}>
 
   <span
     {{ if not ($.Scratch.Get "iconColor") }}
-      class="text-primary-500 dark:text-neutral-100 ltr:pr-3 rtl:pl-3 flex items-center"
+      class="island-alert-icon"
     {{ else }}
-      class="ltr:pr-3 rtl:pl-3 flex items-center"
+      class="island-alert-icon"
       style="color: {{ $.Scratch.Get "iconColor" }}"
     {{ end }}>
 
@@ -29,7 +29,7 @@
 
   <span
     {{ if not ($.Scratch.Get "textColor") }}
-      class="dark:text-neutral-100"
+      class="island-alert-text"
     {{ else }}
       style="color: {{ $.Scratch.Get "textColor" }}"
     {{ end }}>
