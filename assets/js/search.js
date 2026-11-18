@@ -147,6 +147,12 @@ function buildIndex() {
   });
 }
 
+function escapeSearchText(text) {
+  const element = document.createElement("span");
+  element.textContent = text || "";
+  return element.innerHTML;
+}
+
 function executeQuery(term) {
   let results = fuse.search(term);
   let resultsHTML = "";
@@ -160,12 +166,12 @@ function executeQuery(term) {
         `<li class="mb-2">
           <a class="flex items-center px-3 py-2 rounded-md appearance-none bg-neutral-100 dark:bg-neutral-700 focus:bg-primary-100 hover:bg-primary-100 dark:hover:bg-primary-900 dark:focus:bg-primary-900 focus:outline-dotted focus:outline-transparent focus:outline-2" 
           ${linkconfig} tabindex="0">
-            <div class="grow">
+            <div class="grow min-w-0">
               <div class="-mb-1 text-lg font-bold">
                 ${title}
               </div>
               <div class="text-sm text-neutral-500 dark:text-neutral-400">${value.item.section}<span class="px-2 text-primary-500">&middot;</span>${value.item.date}</span></div>
-              <div class="text-sm italic">${value.item.summary}</div>
+              <div class="search-result-summary text-sm">${escapeSearchText(value.item.summary)}</div>
             </div>
             <div class="ml-2 ltr:block rtl:hidden text-neutral-500">&rarr;</div>
             <div class="mr-2 ltr:hidden rtl:block text-neutral-500">&larr;</div>

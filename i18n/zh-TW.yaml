@@ -47,7 +47,7 @@ nav:
 search:
   open_button_title: "搜尋 (/)"
   close_button_title: "關閉 (Esc)"
-  input_placeholder: "搜尋"
+  input_placeholder: "Search..."
 
 sharing:
   email: "以電子郵件發送"

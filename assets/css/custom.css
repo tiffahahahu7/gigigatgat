@@ -611,7 +611,20 @@ mark {
 }
 
 @media (width < 48rem) {
+  .island-header-bar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .island-header-bar nav {
+    grid-column: 1;
+  }
+
+  .island-header-bar ul {
+    flex-wrap: nowrap;
+    gap: clamp(0.4rem, 2vw, 0.9rem);
+  }
+
+  .island-header-bar .island-nav-desktop {
     display: none;
   }
 
@@ -899,4 +912,88 @@ mark {
   .island-passport-panel {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+/* A soft, cream search panel with NookPhone-like controls. */
+#search-modal {
+  overflow: hidden;
+  border: 2px solid var(--island-border);
+  border-radius: 2rem 2.4rem 2rem 2.5rem;
+  background: var(--island-paper);
+  color: var(--island-ink);
+  box-shadow: 0 1rem 3rem rgb(86 70 50 / 18%);
+}
+
+#search-modal > header {
+  gap: 0.5rem;
+  padding: 0.65rem 1rem;
+  background: var(--island-green);
+}
+
+#search-modal form > div {
+  flex: 0 0 3rem;
+  width: 3rem;
+  height: 3rem;
+}
+
+#search-modal form .icon,
+#search-modal form svg {
+  width: 3rem;
+  height: 3rem;
+}
+
+#search-query,
+#search-query:focus,
+#search-query:focus-visible {
+  min-width: 0;
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  border-radius: 1.25rem;
+  padding-inline: 0.75rem;
+  background: var(--island-cream);
+  color: var(--island-ink);
+  font-family: inherit;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+#close-search-button {
+  flex-shrink: 0;
+  border-radius: 50%;
+  color: var(--island-ink);
+  cursor: pointer;
+}
+
+#close-search-button:focus-visible {
+  outline: 2px solid var(--island-ink);
+  outline-offset: 2px;
+}
+
+#search-modal > section {
+  padding: 0.75rem;
+  scrollbar-color: var(--island-border) var(--island-paper);
+  scrollbar-width: thin;
+}
+
+#search-results a {
+  gap: 0.75rem;
+  border-radius: 1.25rem;
+  padding: 0.85rem 1rem;
+  background: var(--island-surface);
+  color: var(--island-ink);
+}
+
+#search-results a:is(:hover, :focus-visible) {
+  background: var(--island-green);
+}
+
+#search-results .search-result-summary {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  margin-top: 0.3rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
 }
