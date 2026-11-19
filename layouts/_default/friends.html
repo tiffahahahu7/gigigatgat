@@ -2,6 +2,8 @@
 {{ .Scratch.Set "scope" "single" }}
 
 <article class="island-friends-page">
+  {{ $sky := resources.Get "icons/friends-sky.svg" }}
+  <div class="island-friends-sky" aria-hidden="true" style="background-image: url('{{ $sky.RelPermalink }}')"></div>
   {{ if .Params.showHero | default (.Site.Params.article.showHero | default false) }}
   {{ $heroStyle := .Params.heroStyle }}
   {{ if not $heroStyle }}{{ $heroStyle = .Site.Params.article.heroStyle }}{{ end }}

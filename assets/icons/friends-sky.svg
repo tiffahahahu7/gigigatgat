@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="800" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dcece9"/>
+      <stop offset=".6" stop-color="#edf1e7"/>
+      <stop offset="1" stop-color="#f7f3e7"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="100" x2="1600" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffbe7" stop-opacity=".05"/>
+      <stop offset=".35" stop-color="#fffbe7" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fffbe7" stop-opacity=".2"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <path id="cloud" d="M0 38C20 24 35 30 51 26C68 5 105 12 126 10C151-8 190 3 209 12C236 9 259 20 278 25C251 39 232 37 209 41C180 53 148 46 125 49C94 57 60 43 41 45C25 48 14 43 0 38Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v1000H0z"/>
+  <g stroke="url(#trail)" stroke-linecap="round" filter="url(#soft)">
+    <path d="M-120 58C360 114 1020 300 1710 740" stroke-width="7"/>
+    <path d="M-120 75C360 131 1020 317 1710 757" stroke-width="4"/>
+  </g>
+  <g fill="#fffbe7" opacity=".65" filter="url(#soft)">
+    <use href="#cloud" transform="translate(-60 260) scale(1.3 .8)"/>
+    <use href="#cloud" transform="translate(1140 140) rotate(-8) scale(1.5 1)"/>
+    <use href="#cloud" transform="translate(1260 650) scale(1.2 .7)"/>
+    <use href="#cloud" transform="translate(30 780) scale(.8 .6)"/>
+    <use href="#cloud" transform="translate(620 65) scale(.7 .5)"/>
+  </g>
+</svg>

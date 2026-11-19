@@ -1562,3 +1562,26 @@ mark {
     padding-right: 5.5rem;
   }
 }
+
+.island-friends-page {
+  position: relative;
+  isolation: isolate;
+}
+
+.island-friends-sky {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background-color: var(--island-paper);
+  background-position: center top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+@media (width < 40rem) {
+  .island-friends-sky {
+    background-position: 65% top;
+    opacity: 0.7;
+  }
+}
