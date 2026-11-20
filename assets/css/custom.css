@@ -250,7 +250,7 @@ mark {
   display: grid;
   justify-items: center;
   width: min(100%, 61rem);
-  padding-top: clamp(1.5rem, 6svh, 4rem);
+  padding-top: clamp(1.5rem, 2svh, 4rem);
   padding-bottom: 1.5rem;
   gap: clamp(1rem, 3vw, 2rem);
 }
@@ -1131,10 +1131,16 @@ mark {
   margin-inline: auto;
 }
 
-.island-friends-page #single_header {
+.island-friends-page #single_header,
+.island-page-heading {
   position: relative;
   max-width: none;
   padding: 1.5rem 5.5rem 0 0;
+}
+
+.island-journal-heading {
+  max-width: 46rem;
+  margin: 1.25rem auto 0;
 }
 
 .island-friends-eyebrow,

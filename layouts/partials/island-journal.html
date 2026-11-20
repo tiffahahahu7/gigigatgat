@@ -1,6 +1,17 @@
 {{ $yearLabel := resources.Get "icons/label-bg.svg" }}
+{{ $heading := false }}
+{{ if and (eq .Kind "section") (eq .Section "posts") }}
+  {{ $heading = dict "eyebrow" "ISLAND JOURNAL" "title" "島嶼日誌" "icon" "posts" }}
+{{ else if and (eq .Kind "term") (eq .Data.Term "recipe") }}
+  {{ $heading = dict "eyebrow" "RECIPE COLLECTION" "title" "料理圖鑑" "icon" "recipe" }}
+{{ else if and (eq .Kind "term") (eq .Data.Term "trip") }}
+  {{ $heading = dict "eyebrow" "ISLAND JOURNEYS" "title" "旅行日誌" "icon" "trip" }}
+{{ end }}
+{{ with $heading }}
+<div class="island-journal-heading">{{ partial "island-page-heading.html" . }}</div>
+{{ end }}
 <div class="island-journal" style="--journal-year-background: url('{{ $yearLabel.RelPermalink }}')">
-  <h1 class="sr-only">{{ .Title }}</h1>
+  {{ if not $heading }}<h1 class="sr-only">{{ .Title }}</h1>{{ end }}
   {{ range .RegularPages.GroupByDate "2006" "desc" }}
   <section class="island-journal-year">
     <h2>{{ .Key }}</h2>
