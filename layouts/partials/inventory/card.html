@@ -17,10 +17,11 @@
 <li class="museum-card{{ if .placeholder }} museum-placeholder{{ end }}">
   {{ if and $url (not .placeholder) }}<a href="{{ $url }}" target="_blank" rel="noopener noreferrer">{{ else }}<div>{{ end }}
     <div class="museum-cover">
-      {{ if $cover }}<img src="{{ $cover }}" alt="" loading="lazy" referrerpolicy="no-referrer" width="180" height="260">{{ else }}
+      {{ if $cover }}<img class="nozoom" src="{{ $cover }}" alt="" loading="lazy" referrerpolicy="no-referrer" width="180" height="260">{{ else }}
       <span aria-hidden="true">{{ partial "icon.html" "leaf" }}</span>
       <span class="museum-cover-caption">{{ if .placeholder }}等待入藏{{ else }}暫無封面{{ end }}</span>
       {{ end }}
+      {{ if and $url (not .placeholder) }}<span class="museum-cover-link" aria-hidden="true">↗</span>{{ end }}
     </div>
     <h4>{{ $title }}</h4>
   {{ if and $url (not .placeholder) }}</a>{{ else }}</div>{{ end }}
