@@ -53,4 +53,5 @@ showTableOfContents: false
 - Animal Crossing: New Horizons UI Kit by [Kat Manalo](https://manaloka.com/)
 - Homepage wallpaper from [peach](https://www.pinterest.com/bowsersfav/) and [Zoe Ding](https://www.pinterest.com/zotintin/) on Pinterest
 - Homepage app icons一部分來自Figma UI Kit和Pinterest素材，一部分自己手搓的
+- Friends page no-entry icon created by [Pop Vectors](https://www.flaticon.com/free-icons/no-entry) - Flaticon
 - Powered by [**Hugo**](https://gohugo.io/) & [**Blowfish**](https://blowfish.page/)

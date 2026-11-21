@@ -1816,3 +1816,20 @@ mark {
   .museum-card a:hover .museum-cover-link { transform: translateY(0); }
   .museum-links a { transition: background-color 180ms ease; }
 }
+
+.details-summary-image {
+  display: inline-block;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin: 0 0.5rem 0 0;
+  vertical-align: middle;
+  object-fit: contain;
+}
+.island-friends-page details:has(.details-summary-image) ul {
+  list-style: none;
+  padding-inline-start: 0;
+}
+.island-friends-page details:has(.details-summary-image) li {
+  margin-block: 0.4rem;
+  overflow-wrap: anywhere;
+}

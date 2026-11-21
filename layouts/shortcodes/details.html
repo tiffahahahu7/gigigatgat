@@ -1,4 +1,4 @@
 <details>
-    <summary>{{ .Get "summary" | default "Click to expand" | markdownify }}</summary>
+    <summary>{{ with .Get "image" }}{{ with resources.Get . }}<img class="details-summary-image nozoom" src="{{ .RelPermalink }}" alt="" width="28" height="28">{{ end }}{{ end }}{{ .Get "summary" | default "Click to expand" | markdownify }}</summary>
     <div>{{ .Inner | markdownify }}</div>
 </details>
