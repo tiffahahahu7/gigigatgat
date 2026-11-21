@@ -1,0 +1,47 @@
+{{ define "main" }}
+{{ $collection := .Site.Data.inventory }}
+<article class="island-museum" id="museum-top">
+  {{ partial "island-page-heading.html" (dict "eyebrow" "MUSEUM INVENTORY" "title" .Title "icon" "inventory" "description" $collection.intro) }}
+  <nav class="museum-nav" aria-label="館藏目錄">
+    <a href="#museum-top" class="museum-tab" aria-label="Everything" aria-current="location">{{ partial "icon.html" "museum/everything" }}<span>Everything</span></a>
+    {{ range $collection.sections }}
+    <a href="#museum-{{ .id }}" class="museum-tab">{{ partial "icon.html" (printf "museum/%s" .id) }}<span>{{ .title }}</span></a>
+    {{ end }}
+  </nav>
+  <div class="museum-galleries">
+    {{ range $collection.sections }}
+    {{ $section := . }}
+    <section class="museum-gallery" id="museum-{{ .id }}">
+      <header class="museum-section-heading"><h2>{{ partial "icon.html" (printf "museum/%s" .id) }}{{ .title }}</h2></header>
+      {{ $years := slice }}
+      {{ range .items }}{{ $years = $years | append (int .year) }}{{ end }}
+      {{ range sort (uniq $years) "value" "desc" }}
+      {{ $year := . }}
+      <div class="museum-year-group">
+        <h3>{{ $year }}</h3>
+        {{ if eq $section.layout "cards" }}
+        <ul class="museum-cards">
+          {{ range $section.items }}{{ if eq (int .year) $year }}{{ partial "inventory/card.html" . }}{{ end }}{{ end }}
+        </ul>
+        {{ else }}
+        <ul class="museum-links">
+          {{ range $section.items }}{{ if eq (int .year) $year }}
+          <li>
+            {{ if and .url (not .placeholder) }}<a class="museum-link-row" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ else }}<div class="museum-link-row">{{ end }}
+              <span class="museum-link-title">{{ .title }}</span>
+              <span class="museum-leader" aria-hidden="true"></span>
+              <span class="museum-link-author">{{ .author }}</span>
+            {{ if and .url (not .placeholder) }}</a>{{ else }}</div>{{ end }}
+          </li>
+          {{ end }}{{ end }}
+        </ul>
+        {{ end }}
+      </div>
+      {{ end }}
+    </section>
+    {{ end }}
+  </div>
+</article>
+{{ $navJS := resources.Get "js/island-museum.js" | minify | fingerprint }}
+<script defer src="{{ $navJS.RelPermalink }}" integrity="{{ $navJS.Data.Integrity }}"></script>
+{{ end }}

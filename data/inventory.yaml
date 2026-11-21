@@ -1,0 +1,200 @@
+intro: "只在這裡收藏那些能在我心裡留存痕跡，相信它值得繼續傳播的作品。"
+sections:
+  - id: books
+    title: Books
+    layout: cards
+    items:
+      - title: "大江大海：一九四九"
+        year: 2026
+        neodb: "https://neodb.social/book/7jTXITtB0wWZZ2u7WDugoh"
+      - title: "此生，你我皆短暫燦爛"
+        year: 2026
+        neodb: "https://neodb.social/book/19zy2JVnlsKzddlFR9kChL"
+      - title: "中國歷代政治得失"
+        year: 2026
+        neodb: "https://neodb.social/book/4aMWAk6TDj7n330qQCFz08"
+      - title: "鱼不存在"
+        year: 2026
+        neodb: "https://neodb.social/book/0kd8J0isHzvP6xNLFkYqaK"
+      - title: "家鎖"
+        year: 2025
+        neodb: "https://neodb.social/book/1mGpcwe7j4HUxvvxWctEsk"
+      - title: "你当像鸟飞往你的山"
+        year: 2025
+        neodb: "https://neodb.social/book/2mdEocABJPjYSzuEs2c5QC"
+      - title: "香港中區街道故事"
+        year: 2025
+        neodb: "https://neodb.social/book/0xaMlWirB8yAJIzNLmAnrQ"
+      - title: "大埔故事"
+        year: 2025
+        neodb: "https://neodb.social/book/7ZrjTb9V1NTgiKR8CtO3ja"
+      - title: "香港第一課"
+        year: 2025
+        neodb: "https://neodb.social/book/6efexgYEOpr1tH6bgyEXD4"
+      - title: "Hamilton: The Revolution"
+        year: 2025
+        neodb: "https://neodb.social/book/2bPM6OAKVdrVdW6V9Yos8v"
+      - title: "Migration: Incredible Animal Journeys"
+        year: 2025
+        neodb: "https://neodb.social/book/3OJmaTJgFkU12PKJRzJSX0"
+  - id: tv
+    title: TV
+    layout: cards
+    items:
+      - title: "The Rehearsal S1"
+        year: 2026
+        neodb: "https://neodb.social/tv/season/0FjyyV9pRCqaYJFoIULqiJ"
+      - title: "Hacks S1-S5"
+        year: 2026
+        neodb: "https://neodb.social/tv/season/05pjr4hSeUotsnirQz2kAj"
+      - title: "The Genius S1-S4"
+        year: 2026
+        neodb: "https://neodb.social/tv/season/0Gbo2Xzh8nDGpbiY92Yppm"
+      - title: "四個願望"
+        year: 2026
+        neodb: "https://neodb.social/tv/season/6MA6olQVRxm3Q2CCzmz9Xx"
+      - title: "间谍过家家 S1-S3"
+        year: 2026
+        neodb: "https://neodb.social/tv/season/6JJCYW5hC1MZ69tiHe2ptt"
+      - title: "The Pitt S1"
+        year: 2025
+        neodb: "https://neodb.social/tv/season/6TnqhHje7ksYwjnbSBz68Q"
+      - title: "All Her Fault"
+        year: 2025
+        neodb: "https://neodb.social/tv/4YwrtRi2Db3hxvFCPVlu1U"
+      - title: "Douglas Is Cancelled"
+        year: 2025
+        neodb: "https://neodb.social/tv/season/5Ca4ER5qHul92xmdiXmbuD"
+      - title: "Adolescence"
+        year: 2025
+        neodb: "https://neodb.social/tv/7gPZFm6ebEShUl1fClxbtH"
+      - title: "苦尽柑来遇见你"
+        year: 2025
+        neodb: "https://neodb.social/tv/season/6B98XswtcvOrScZd4AC5qt"
+  - id: movies
+    title: Movies
+    layout: cards
+    items:
+      - title: "You Can See Everything"
+        year: 2026
+        neodb: "https://neodb.social/movie/6rFLomKp9MIZkZGT8up9ff"
+      - title: "Train to Busan"
+        year: 2026
+        neodb: "https://neodb.social/movie/17LPNra5Jn5G1Kiu5tVuyy"
+      - title: "霸王别姬"
+        year: 2026
+        neodb: "https://neodb.social/movie/4RQwAeTa5E2DKPPbFt4UVJ"
+      - title: "海街日记"
+        year: 2026
+        neodb: "https://neodb.social/movie/3QL0rPVekXLldKtASMwxsy"
+      - title: "Les Misérables"
+        year: 2026
+        neodb: "https://neodb.social/movie/5mrFuIHomzK5bn3gFGy5uw"
+      - title: "The Tetris Murders"
+        year: 2026
+        neodb: "https://neodb.social/movie/43H0mFPl9rPJtrwzJb7HbM"
+      - title: "看我今天怎麼說"
+        year: 2025
+        neodb: "https://neodb.social/movie/0sN5gPrstaI7JLWkY0MlK2"
+      - title: "我爱你"
+        year: 2025
+        neodb: "https://neodb.social/movie/2ESUXMXHqglJsuIXZ4w0w2"
+      - title: "一部未完成的电影"
+        year: 2025
+        neodb: "https://neodb.social/movie/31Emt5g7KlZQd14XWHYXCh"
+      - title: "神探"
+        year: 2025
+        neodb: "https://neodb.social/movie/4Cacnb4utfLHyIAMYvpLuy"
+      - title: "倩女幽魂2：人间道"
+        year: 2025
+        neodb: "https://neodb.social/movie/4htf31dRTWLMXB4YjyJaQk"
+      - title: "英雄本色"
+        year: 2025
+        neodb: "https://neodb.social/movie/67oPq9FXwO9Qi75hnu6hK7"
+      - title: "英雄本色3"
+        year: 2025
+        neodb: "https://neodb.social/movie/7A4Jhy5iMkHCASkQ8lgB7S"
+      - title: "崖上的波妞"
+        year: 2025
+        neodb: "https://neodb.social/movie/6O7xHFAeXj8lmvsUJhpsIm"
+      - title: "幽灵公主"
+        year: 2025
+        neodb: "https://neodb.social/movie/3ErINWu9y8qqJzA3uSJxaK"
+      - title: "猫猫的奇幻漂流"
+        year: 2025
+        neodb: "https://neodb.social/movie/1UKRbng4exUWF9VlZlsxR4"
+  - id: performance
+    title: Performance
+    layout: cards
+    items:
+      - title: "The Invisible"
+        year: 2026
+        neodb: "https://neodb.social/performance/7dwtZTs9I5uBasqDjAUey7"
+      - title: "SIX"
+        year: 2026
+        neodb: "https://neodb.social/performance/5GOvHYT48f418q6tAuPa1x"
+      - title: "Suffs"
+        year: 2025
+        neodb: "https://neodb.social/movie/0yZZzKzJIfSGiZTsppBXzw"
+  - id: games
+    title: Games
+    layout: cards
+    items:
+      - title: "Pokopia"
+        year: 2026
+        neodb: "https://neodb.social/game/2bWGCgGf2pQyCNffN5PZAe"
+      - title: "Animal Crossing: New Horizons"
+        year: 2026
+        neodb: "https://neodb.social/game/7Vj6wdeXgXfeJssjAoW9VI"
+      - title: "Sneaky Sasquatch"
+        year: 2025
+        neodb: "https://neodb.social/game/3mEGSvlUMSmOpckIjTeYDC"
+      - title: "潜水员戴夫"
+        year: 2025
+        neodb: "https://neodb.social/game/5Eb8sXUedIofTyx1dG9NtK"
+      - title: "Balatro"
+        year: 2025
+        neodb: "https://neodb.social/game/3ptorNahFU4Dd11d8584ga"
+      - title: "The Legend of Zelda: Breath of the Wild"
+        year: 2024
+        neodb: "https://neodb.social/game/5rrQab2d2xhxGWrjJOZUs0"
+  - id: articles
+    title: Articles
+    layout: list
+    items:
+      - title: "尋找謝燁"
+        year: 2024
+        author: "馬欣宜"
+        url: "https://www.frontlinefellowship.io/blog/maxinyi-article"
+      - title: "三个福建女子，“出来”之后"
+        year: 2024
+        author: "池骋"
+        url: "https://chicheng.run/posts/fujian-women-immigration-stories/"
+      - title: "开拓中国女性研究的人，不想当女性主义者"
+        year: 2024
+        author: "张月"
+        url: "https://mp.weixin.qq.com/s/IRyKAxMD3FrB8cE-Bff1WA"
+      - title: "从家中偷走一个11岁女孩"
+        year: 2024
+        author: "洪蔚琳"
+        url: "https://mp.weixin.qq.com/s/Z8dn1VbW0bikAQLUXwoXNQ"
+  - id: videos
+    title: Videos
+    layout: list
+    items:
+      - title: "《两晋十六国》看懂后三国时代174年的乱世风雨"
+        year: 2026
+        author: "安州牧"
+        url: "https://www.bilibili.com/video/BV1N7411M7wA/"
+      - title: "The March"
+        year: 2025
+        author: "Suffs"
+        url: "https://www.bilibili.com/video/BV1rF4m1K7fq/"
+  - id: podcasts
+    title: Podcasts
+    layout: list
+    items:
+      - title: "古巴的至暗时刻：断油断电断粮，大国弃子，何去何从？"
+        year: 2026
+        author: "时雨集"
+        url: "https://www.xiaoyuzhoufm.com/episode/6a9d92d0f03e74ee6b060d1d"

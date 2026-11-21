@@ -1128,10 +1128,10 @@ mark {
 /* Friends: a little island-hopping ticket office. */
 .island-friends-page {
   max-width: 64rem;
-  margin-inline: auto;
+  margin: 1.25rem auto 3rem;
 }
 
-.island-friends-page #single_header,
+
 .island-page-heading {
   position: relative;
   max-width: none;
@@ -1590,4 +1590,176 @@ mark {
     background-position: 65% top;
     opacity: 0.7;
   }
+}
+
+/* Island museum: rounded category tabs, cover shelves, and reading lists. */
+.island-museum {
+  max-width: 64rem;
+  margin: 1.25rem auto 3rem;
+  color: var(--island-ink);
+}
+.island-page-description {
+  max-width: 65ch;
+  margin-block: 1.25rem;
+  font-family: var(--island-sans);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--island-ink);
+}
+.museum-nav {
+  isolation: isolate;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 0;
+  padding: 1rem 0.5rem 1.5rem;
+}
+.museum-tab {
+  position: relative;
+  display: flex;
+  flex: 0 0 5.5rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 5.5rem;
+  padding: 0.65rem 0.3rem;
+  margin-inline: -0.5rem;
+  border-radius: 50%;
+  background: transparent;
+  font: 800 0.65rem/1.3 "Nunito Variable", var(--island-sans);
+  color: var(--island-ink);
+  text-decoration: none;
+  cursor: pointer;
+}
+.museum-tab::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--island-cream);
+  pointer-events: none;
+}
+.museum-tab :is(.icon, svg) { width: 1.7rem; height: 1.7rem; }
+.museum-tab .icon { color: #b8b39f; }
+.museum-tab svg [fill="#B8B39F"] { fill: currentColor; }
+.museum-tab[aria-current="location"] .icon {
+  color: #fd9303;
+}
+.museum-tab:not([aria-current="location"]):is(:hover, :focus-visible) .icon {
+  color: #fd9503a5;
+}
+.museum-tab[aria-current="location"] > span:last-child {
+  color: #fd9303;
+}
+.museum-tab:focus-visible {
+  outline: 2px solid var(--island-ink);
+  outline-offset: 2px;
+}
+.museum-galleries {
+  padding: clamp(1rem, 4vw, 2.5rem);
+  border-radius: 2.5rem 2rem 2.8rem 2rem;
+  background: var(--island-surface);
+}
+.museum-gallery { scroll-margin-top: calc(var(--island-header-height) + 1.5rem); }
+#museum-top { scroll-margin-top: calc(var(--island-header-height) + 1rem); }
+.museum-gallery + .museum-gallery { margin-top: 3.5rem; }
+.museum-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  padding-bottom: 0.7rem;
+  background: repeating-linear-gradient(to right, var(--island-muted-brown) 0 7px, transparent 7px 14px) left bottom / 100% 2px no-repeat;
+}
+.museum-section-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.35rem;
+}
+.museum-section-heading :is(.icon, svg) { width: 1.4rem; height: 1.4rem; }
+.museum-section-heading .icon { color: var(--island-brown); }
+.museum-section-heading svg [fill="#B8B39F"] { fill: currentColor; }
+.museum-section-heading p { font-size: 0.8rem; }
+.museum-year-group { margin-top: 1.2rem; }
+.museum-year-group h3 {
+  display: inline-block;
+  margin-bottom: 0.85rem;
+  padding: 0.15rem 0.75rem;
+  border-radius: 1rem;
+  background: var(--island-cream);
+  font: 800 0.85rem/1.5 "Nunito Variable", var(--island-sans);
+}
+.museum-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+}
+.museum-card { min-width: 0; max-width: 11rem; }
+.museum-card a { display: block; border-radius: 0.5rem; text-decoration: none; }
+.museum-cover {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  border: 3px solid var(--island-cream);
+  border-radius: 0.4rem 0.65rem 0.65rem 0.4rem;
+  background: #d8e4bf;
+  box-shadow: 2px 3px 0 rgb(86 70 50 / 12%);
+}
+.museum-card:nth-child(even) .museum-cover { background: #e9d7b1; }
+.museum-cover img { width: 100%; height: 100%; object-fit: cover; }
+.museum-cover :is(.icon, svg) { width: 2.5rem; height: 2.5rem; opacity: 0.3; }
+.museum-cover-caption { font-size: 0.7rem; }
+.museum-card h4 { margin-top: 0.65rem; font-size: 0.85rem; line-height: 1.6; overflow-wrap: anywhere; }
+.museum-card a:is(:hover, :focus-visible) { color: var(--island-link-ink); outline: 2px solid var(--island-link-ink); outline-offset: 5px; }
+.museum-links { list-style: none; }
+.museum-link-row { display: flex; align-items: baseline; gap: 0.65rem; width: 100%; padding-block: 0.65rem; font-size: 0.9rem; }
+.museum-link-title { min-width: 0; overflow-wrap: anywhere; }
+.museum-links a { color: var(--island-link-ink); text-decoration: none; border-radius: 0.35rem; }
+.museum-links a:is(:hover, :focus-visible) .museum-link-title { text-decoration: underline; text-underline-offset: 0.2em; }
+.museum-leader {
+  flex: 1;
+  align-self: center;
+  min-width: 1rem;
+  height: 2px;
+  opacity: 0.65;
+  background: radial-gradient(circle, var(--island-muted-brown) 0 0.75px, transparent 1px)
+    left center / 6px 2px repeat-x;
+}
+.museum-link-author { font-size: 0.8rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .museum-tab .icon { transition: transform 180ms ease, color 180ms ease; }
+  .museum-tab:hover .icon { transform: translateY(-3px) rotate(-3deg); }
+  html:has(.island-museum) { scroll-behavior: smooth; }
+}
+@media (width < 40rem) {
+  .museum-nav {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: 0;
+    padding-inline: 0.4rem;
+  }
+  .museum-tab {
+    grid-column: span 2;
+    min-width: 0;
+    min-height: clamp(4rem, 19vw, 5rem);
+    margin-inline: 0;
+    padding-inline: 0;
+    font-size: clamp(0.48rem, 1.9vw, 0.6rem);
+  }
+  .museum-tab::before { inset-inline: -0.4rem; }
+  .museum-tab:nth-child(6) { grid-column: 2 / span 2; }
+  .museum-tab:nth-child(n + 6) { margin-top: -0.65rem; }
+  .museum-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; }
+  .museum-link-row { flex-wrap: wrap; gap: 0.35rem 0.5rem; }
+  .museum-link-title { flex-basis: 100%; }
+  .museum-leader { display: none; }
 }

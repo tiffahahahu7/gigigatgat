@@ -2,6 +2,7 @@
 title: "友情鏈接"
 description: "友鄰博客直通門"
 layout: "friends"
+intro: "每次造訪友鄰的博客我都感到幸福，請大家也幸福一下。"
 
 aliases:
 - /zh-tw/friends
@@ -16,7 +17,6 @@ showComments: true
 switchLang: false
 ---
 
-每次造訪友鄰的博客我都感到幸福，請大家也幸福一下。
 
 {{<friendList>}}
 
