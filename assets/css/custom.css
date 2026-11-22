@@ -1912,3 +1912,13 @@ mark {
 .museum-year-empty { padding-block: 1.5rem; font-size: 0.9rem; }
 
 .museum-results { margin-top: 1.2rem; }
+
+html:not(:has(.island-friends-page, .island-home)) {
+  background:
+    radial-gradient(circle, rgba(196, 184, 158, 0.15) 1.4px, transparent 1.4px) 0px 0px / 28px 28px,
+    radial-gradient(circle, rgba(196, 184, 158, 0.1) 1px, transparent 1px) 7px 7px / 14px 14px,
+    rgb(247, 243, 223);
+}
+body:not(.island-home):not(:has(.island-friends-page)) {
+  background: transparent;
+}
