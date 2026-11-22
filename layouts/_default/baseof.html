@@ -22,15 +22,13 @@
   <div class="relative flex flex-col grow">
     <main id="main-content" class="grow">
       {{ block "main" . }}{{ end }}
-      {{ if and (.Site.Params.footer.showScrollToTop | default true) (gt .WordCount 1) }}
-      {{- partial "scroll-to-top.html" . -}}
-      {{ end }}
     </main>
     {{- partial "footer.html" . -}}
     {{ if .Site.Params.enableSearch | default false }}
     {{- partial "search.html" . -}}
     {{ end }}
   </div>
+  {{ partial "island-balloon.html" . }}
 </body>
 {{ if .Site.Params.buymeacoffee.globalWidget | default false }}
 <script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js"

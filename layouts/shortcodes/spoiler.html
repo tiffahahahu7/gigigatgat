@@ -1,0 +1,7 @@
+{{- /* Inline plain text; each spoiler toggles independently. */ -}}
+<span role="button" tabindex="0" class="island-spoiler" data-spoiler aria-expanded="true"><span class="island-spoiler-text">{{ trim .Inner " \n\r\t" }}</span></span>
+{{- if not (.Page.Scratch.Get "island-spoiler-script") -}}
+  {{- .Page.Scratch.Set "island-spoiler-script" true -}}
+  {{- $script := resources.Get "js/island-spoiler.js" | minify | fingerprint -}}
+  <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
+{{- end -}}

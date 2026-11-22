@@ -1,0 +1,6 @@
+{{ $balloon := resources.Get "img/balloon.png" }}
+<a id="island-balloon-top" class="island-balloon-top print:hidden" href="#the-top" aria-label="{{ i18n "nav.scroll_to_top_title" }}" title="{{ i18n "nav.scroll_to_top_title" }}" hidden>
+  <img class="nozoom" src="{{ $balloon.RelPermalink }}" alt="" width="80" height="80">
+</a>
+{{ $script := resources.Get "js/island-balloon.js" | minify | fingerprint }}
+<script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>

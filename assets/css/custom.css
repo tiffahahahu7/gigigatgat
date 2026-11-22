@@ -1781,29 +1781,11 @@ mark {
 .museum-card a,
 .museum-card a img { cursor: pointer; }
 .museum-cover { position: relative; }
-.museum-cover-link {
-  position: absolute;
-  right: 0.4rem;
-  bottom: 0.4rem;
-  display: grid;
-  place-items: center;
-  width: 1.8rem;
-  height: 1.8rem;
-  border-radius: 50%;
-  background: var(--island-cream);
-  color: var(--island-link-ink);
-  box-shadow: 0 2px 6px rgb(86 70 50 / 15%);
-  font-size: 1.2rem;
-  opacity: 0;
-  pointer-events: none;
-}
-.museum-card a:focus-visible .museum-cover-link { opacity: 1; }
 @media (hover: hover) and (pointer: fine) {
   .museum-card a:hover { color: var(--island-link-ink); }
   .museum-card a:hover .museum-cover {
     box-shadow: 4px 8px 0 rgb(86 70 50 / 10%), 0 12px 20px rgb(86 70 50 / 12%);
   }
-  .museum-card a:hover .museum-cover-link { opacity: 1; }
   .museum-card a:hover h4 { text-decoration: underline; text-underline-offset: 0.2em; }
   .museum-links a:hover { background: rgb(var(--island-paper-rgb), 0.65); }
 }
@@ -1811,9 +1793,7 @@ mark {
   .museum-card a .museum-cover {
     transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms ease;
   }
-  .museum-cover-link { transform: translateY(5px); transition: opacity 180ms ease, transform 240ms ease; }
   .museum-card a:hover .museum-cover { transform: translateY(-6px) rotate(-1.5deg); }
-  .museum-card a:hover .museum-cover-link { transform: translateY(0); }
   .museum-links a { transition: background-color 180ms ease; }
 }
 
@@ -1832,4 +1812,75 @@ mark {
 .island-friends-page details:has(.details-summary-image) li {
   margin-block: 0.4rem;
   overflow-wrap: anywhere;
+}
+
+/* Inline, click-to-reveal text. Visible without JavaScript. */
+.island-spoiler {
+  display: inline;
+  padding: 0;
+  border: 0;
+  border-radius: 0.35em;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-align: inherit;
+  vertical-align: baseline;
+  cursor: pointer;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.island-spoiler-text { pointer-events: none; }
+.island-spoiler[aria-expanded="false"] .island-spoiler-text {
+  color: transparent;
+  text-shadow: 0 0 0.65em var(--island-ink);
+  user-select: none;
+  -webkit-user-select: none;
+}
+.island-spoiler:focus-visible {
+  outline: 2px solid var(--island-link-ink);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .island-spoiler-text { transition: color 180ms ease, text-shadow 180ms ease; }
+}
+
+/* The existing back-to-top control takes a balloon ride. */
+.island-balloon-top {
+  position: fixed;
+  z-index: 90;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  display: block;
+  width: clamp(3.5rem, 6vw, 5rem);
+  cursor: pointer;
+  transform-origin: center bottom;
+}
+.island-balloon-top[hidden] { display: none; }
+.island-balloon-top img {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  transform-origin: 50% 90%;
+}
+.island-balloon-top:focus-visible {
+  outline: 2px dashed var(--island-link-ink);
+  outline-offset: 4px;
+  border-radius: 50%;
+}
+.island-balloon-top.is-flying { pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .island-balloon-top img { animation: island-balloon-sway 4s ease-in-out infinite; }
+  .island-balloon-top.is-flying { animation: island-balloon-flight 1.3s cubic-bezier(.3, 0, .65, 1) forwards; }
+}
+@keyframes island-balloon-sway {
+  0%, 100% { transform: rotate(-7deg) translateY(0); }
+  50% { transform: rotate(7deg) translateY(-5px); }
+}
+@keyframes island-balloon-flight {
+  0% { transform: translate(0, 0); opacity: 1; }
+  25% { opacity: 1; }
+  75% { opacity: 0.8; }
+  100% { transform: translate(-2rem, -110vh) rotate(-8deg); opacity: 0; }
 }

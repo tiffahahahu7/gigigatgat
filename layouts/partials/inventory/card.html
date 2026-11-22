@@ -21,7 +21,6 @@
       <span aria-hidden="true">{{ partial "icon.html" "leaf" }}</span>
       <span class="museum-cover-caption">{{ if .placeholder }}等待入藏{{ else }}暫無封面{{ end }}</span>
       {{ end }}
-      {{ if and $url (not .placeholder) }}<span class="museum-cover-link" aria-hidden="true">↗</span>{{ end }}
     </div>
     <h4>{{ $title }}</h4>
   {{ if and $url (not .placeholder) }}</a>{{ else }}</div>{{ end }}

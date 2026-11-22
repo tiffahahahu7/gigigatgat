@@ -182,6 +182,18 @@ sections:
     title: Videos
     layout: list
     items:
+      - title: "柴静：毛泽东为什么没留住胡适？"
+        year: 2026
+        author: "柴靜"
+        url: "https://www.youtube.com/watch?v=4zRUAiJtv-Q"
+      - title: "柴静：周恩来为什么没留住张爱玲？"
+        year: 2026
+        author: "柴靜"
+        url: "https://www.youtube.com/watch?v=Q6K95r2rdfA"
+      - title: "柴静谈朱镕基:“对执政者最危险的不是坏消息，是假消息”"
+        year: 2026
+        author: "柴靜"
+        url: "https://www.youtube.com/watch?v=sn2qfuxTNG4"
       - title: "《两晋十六国》看懂后三国时代174年的乱世风雨"
         year: 2026
         author: "安州牧"
@@ -194,7 +206,23 @@ sections:
     title: Podcasts
     layout: list
     items:
+      - title: "皇帝武曌系列"
+        year: 2026
+        author: "两步之遥"
+        url: "https://www.xiaoyuzhoufm.com/podcast-topic/690318e899bcc1035e1cd2d9"
+      - title: "从平壤到维也纳：一场拍给“将军”看的逃亡大戏"
+        year: 2026
+        author: "无所世事"
+        url: "https://www.xiaoyuzhoufm.com/episode/6a536d251e32575f5eb52ad3"
       - title: "古巴的至暗时刻：断油断电断粮，大国弃子，何去何从？"
         year: 2026
         author: "时雨集"
         url: "https://www.xiaoyuzhoufm.com/episode/6a9d92d0f03e74ee6b060d1d"
+      - title: "野狗叼走了我的孩子｜澳洲林迪·张伯伦案"
+        year: 2026
+        author: "回音谷"
+        url: "https://podcasts.apple.com/cn/podcast/ep38-%E9%87%8E%E7%8B%97%E5%8F%BC%E8%B5%B0%E4%BA%86%E6%88%91%E7%9A%84%E5%AD%A9%E5%AD%90-%E6%BE%B3%E6%B4%B2%E6%9E%97%E8%BF%AA-%E5%BC%A0%E4%BC%AF%E4%BC%A6%E6%A1%88/id1772410285?i=1000726670872"
+      - title: "电视里的求救声| 湖北武汉曾强保囚禁案"
+        year: 2026
+        author: "回音谷"
+        url: "https://www.xiaoyuzhoufm.com/episode/6707293d6c7f817786ee9423"
