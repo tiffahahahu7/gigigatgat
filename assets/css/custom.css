@@ -1884,3 +1884,31 @@ mark {
   75% { opacity: 0.8; }
   100% { transform: translate(-2rem, -110vh) rotate(-8deg); opacity: 0; }
 }
+
+.museum-year-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.9rem;
+}
+.museum-year-filters[hidden],
+[data-museum-year-group][hidden],
+.museum-year-empty[hidden] { display: none; }
+.museum-year-filters button {
+  padding: 0.25rem 0.8rem;
+  border-radius: 1rem;
+  color: var(--island-ink);
+  font: 800 0.85rem/1.5 "Nunito Variable", var(--island-sans);
+  cursor: pointer;
+}
+.museum-year-filters button[aria-pressed="true"] {
+  background: var(--island-cream);
+  color: var(--island-brown);
+}
+.museum-year-filters button:hover { color: var(--island-brown); background: rgb(var(--island-paper-rgb), 0.6); }
+.museum-year-filters button:focus-visible { outline: 2px solid var(--island-link-ink); outline-offset: 2px; }
+.museum-gallery[data-year-filter]:not([data-year-filter="all"]) .museum-year-group h3 { display: none; }
+.museum-year-empty { padding-block: 1.5rem; font-size: 0.9rem; }
+
+.museum-results { margin-top: 1.2rem; }

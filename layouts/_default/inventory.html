@@ -10,34 +10,36 @@
   </nav>
   <div class="museum-galleries">
     {{ range $collection.sections }}
-    {{ $section := . }}
     <section class="museum-gallery" id="museum-{{ .id }}">
       <header class="museum-section-heading"><h2>{{ partial "icon.html" (printf "museum/%s" .id) }}{{ .title }}</h2></header>
       {{ $years := slice }}
       {{ range .items }}{{ $years = $years | append (int .year) }}{{ end }}
-      {{ range sort (uniq $years) "value" "desc" }}
-      {{ $year := . }}
-      <div class="museum-year-group">
-        <h3>{{ $year }}</h3>
-        {{ if eq $section.layout "cards" }}
+      <div class="museum-year-filters" role="group" aria-label="{{ .title }} 年份篩選" hidden>
+        <button type="button" data-museum-year="all" aria-pressed="true">All</button>
+        {{ range sort (uniq $years) "value" "desc" }}
+        <button type="button" data-museum-year="{{ . }}" aria-pressed="false">{{ . }}</button>
+        {{ end }}
+      </div>
+      <p class="museum-year-empty" role="status" hidden>這一年還沒有收藏。</p>
+      <div class="museum-results">
+        {{ if eq .layout "cards" }}
         <ul class="museum-cards">
-          {{ range $section.items }}{{ if eq (int .year) $year }}{{ partial "inventory/card.html" . }}{{ end }}{{ end }}
+          {{ range sort .items "year" "desc" }}{{ partial "inventory/card.html" . }}{{ end }}
         </ul>
         {{ else }}
         <ul class="museum-links">
-          {{ range $section.items }}{{ if eq (int .year) $year }}
-          <li>
+          {{ range sort .items "year" "desc" }}
+          <li data-museum-year-group="{{ int .year }}">
             {{ if and .url (not .placeholder) }}<a class="museum-link-row" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ else }}<div class="museum-link-row">{{ end }}
               <span class="museum-link-title">{{ .title }}</span>
               <span class="museum-leader" aria-hidden="true"></span>
               <span class="museum-link-author">{{ .author }}</span>
             {{ if and .url (not .placeholder) }}</a>{{ else }}</div>{{ end }}
           </li>
-          {{ end }}{{ end }}
+          {{ end }}
         </ul>
         {{ end }}
       </div>
-      {{ end }}
     </section>
     {{ end }}
   </div>

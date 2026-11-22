@@ -14,7 +14,7 @@
     {{ end }}
   {{ end }}
 {{ end }}
-<li class="museum-card{{ if .placeholder }} museum-placeholder{{ end }}">
+<li class="museum-card{{ if .placeholder }} museum-placeholder{{ end }}" data-museum-year-group="{{ int .year }}">
   {{ if and $url (not .placeholder) }}<a href="{{ $url }}" target="_blank" rel="noopener noreferrer">{{ else }}<div>{{ end }}
     <div class="museum-cover">
       {{ if $cover }}<img class="nozoom" src="{{ $cover }}" alt="" loading="lazy" referrerpolicy="no-referrer" width="180" height="260">{{ else }}
