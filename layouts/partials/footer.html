@@ -13,19 +13,22 @@
   <script defer src="https://vercount.one/js"></script>
   <!-- embed language toggle-->
   <script src="https://cdn.jsdelivr.net/npm/opencc-js@1.0.5/dist/umd/full.js"></script>
-  <script src="/js/language-toggle.js"></script>
+  {{ $languageToggle := resources.FromString "js/language-toggle.js" (readFile "static/js/language-toggle.js") | minify | fingerprint }}
+  <script defer src="{{ $languageToggle.RelPermalink }}" integrity="{{ $languageToggle.Data.Integrity }}"></script>
 
   {{ $counterJS := resources.Get "js/island-counter.js" | minify | fingerprint }}
   <script defer src="{{ $counterJS.RelPermalink }}" integrity="{{ $counterJS.Data.Integrity }}"></script>
   <script>
     {{ if not .Site.Params.disableImageZoom | default true }}
-    mediumZoom(document.querySelectorAll("img:not(.nozoom)"), {
+    mediumZoom([...document.querySelectorAll("img:not(.nozoom)")].filter(image => !image.closest(".article-content")), {
       margin: 24,
       background: 'rgba(0,0,0,0.5)',
       scrollOffset: 0,
     })
     {{ end }}
   </script>
+  {{ $imageViewer := resources.Get "js/island-image-viewer.js" | minify | fingerprint }}
+  <script defer src="{{ $imageViewer.RelPermalink }}" integrity="{{ $imageViewer.Data.Integrity }}"></script>
   {{ $jsProcess := resources.Get "js/process.js" }}
   {{ $jsProcess = $jsProcess | resources.Minify | resources.Fingerprint "sha512" }}
   <script type="text/javascript" src="{{ $jsProcess.RelPermalink }}" integrity="{{ $jsProcess.Data.Integrity }}"></script>

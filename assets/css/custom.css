@@ -1922,3 +1922,87 @@ html:not(:has(.island-friends-page, .island-home)) {
 body:not(.island-home):not(:has(.island-friends-page)) {
   background: transparent;
 }
+
+.article-content img:not(.nozoom):not(.db-card img, [data-twe-carousel-init] img) { border-radius: 1rem; }
+.island-image-trigger { cursor: zoom-in; }
+.island-image-trigger:focus-visible { outline: 2px solid var(--island-link-ink); outline-offset: 4px; }
+.island-image-viewer {
+  position: fixed;
+  inset: 0;
+  width: fit-content;
+  height: fit-content;
+  max-width: 90vw;
+  max-height: 88svh;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 1.25rem;
+  background: transparent;
+  overflow: visible;
+  box-shadow: 0 1rem 3rem rgb(0 0 0 / 20%);
+}
+.island-image-viewer::backdrop { background: rgb(44 49 39 / 65%); }
+.island-image-viewer > img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(1100px, 84vw);
+  max-height: 80svh;
+  margin: 0;
+  border-radius: 1.25rem;
+  object-fit: contain;
+}
+.island-image-close {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 2px solid var(--island-cream);
+  border-radius: 50%;
+  background: rgb(var(--island-paper-rgb), 0.9);
+  color: var(--island-brown);
+  cursor: pointer;
+}
+.island-image-close span::before,
+.island-image-close span::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 16px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
+.island-image-close span::before { transform: translate(-50%, -50%) rotate(45deg); }
+.island-image-close span::after { transform: translate(-50%, -50%) rotate(-45deg); }
+.island-image-close:hover { background: var(--island-cream); }
+.island-image-close:focus-visible { outline: 2px solid var(--island-link-ink); outline-offset: 3px; }
+@media (width < 40rem) {
+  .island-image-viewer > img { max-width: 90vw; max-height: 78svh; border-radius: 1rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .island-image-viewer[open] { animation: island-image-appear 180ms ease-out; }
+}
+@keyframes island-image-appear {
+  from { opacity: 0; transform: translateY(6px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.article-content .island-carousel {
+  overflow: hidden;
+  border-radius: 1rem;
+  clip-path: inset(0 round 1rem);
+  isolation: isolate;
+}
+.article-content .island-carousel > .overflow-hidden {
+  border-radius: inherit;
+  clip-path: inset(0 round 1rem);
+}
+.article-content .island-carousel img {
+  margin: 0;
+  border-radius: 1rem;
+}
