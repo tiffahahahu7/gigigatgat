@@ -13,17 +13,26 @@
 {{ $dbFetch := getJSON $dbApiUrl $dbType }}
 
 {{ if $dbFetch }}
-    <div class="db-card">
-        <div class="db-card-subject">
-            <div class="db-card-post"><img class="nozoom" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="{{ $dbFetch.cover_image_url }}"></div>
-            <div class="db-card-content">
-                <div class="db-card-title"><a href="{{ $dbUrl }}" class="cute" target="_blank" rel="noreferrer">{{ $dbFetch.title }}</a></div>
-                <div class="rating"><span class="rating_nums">個人評分：</span><span class="allstardark"><span class="allstarlight" style="width:{{ $itemRating }}0%"></span></span></div>
-                <div class="db-card-abstract">{{ $dbFetch.brief }}</div>
-            </div>
-            <div class="db-card-cate">{{ $dbFetch.category }}</div>
-        </div>
+  {{ $brief := $dbFetch.brief | plainify | htmlUnescape }}
+  <aside class="db-card not-prose" aria-label="{{ $dbFetch.title }} · NeoDB">
+    {{ with $dbFetch.category }}<span class="db-card-cate">{{ . }}</span>{{ end }}
+    <a class="db-card-cover" href="{{ $dbUrl }}" target="_blank" rel="noopener noreferrer" aria-label="在 NeoDB 查看 {{ $dbFetch.title }}">
+      <img class="nozoom" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="{{ $dbFetch.cover_image_url }}" alt="{{ $dbFetch.title }} 封面">
+    </a>
+    <div class="db-card-content">
+      <h3 class="db-card-title"><a href="{{ $dbUrl }}" target="_blank" rel="noopener noreferrer">{{ $dbFetch.title }}</a></h3>
+      {{ with $itemRating }}
+      {{ $rating := math.Min 10 (math.Max 0 (float .)) }}
+      <div class="db-card-rating" aria-label="個人評分 {{ $rating }} / 10">
+        <span>個人評分</span>
+        <span class="allstardark" aria-hidden="true"><span class="allstarlight" style="width: {{ mul $rating 10 }}%"></span></span>
+      </div>
+      {{ end }}
+      {{ with $brief }}
+      <div class="db-card-abstract" tabindex="0" role="region" aria-label="{{ $dbFetch.title }} 作品簡介">{{ . }}</div>
+      {{ end }}
     </div>
-{{else}}
-    <p style="text-align: center;"><small>远程获取内容失败，请检查 API 有效性。</small></p>
-{{end}}
+  </aside>
+{{ else }}
+  <p><small>暫時無法載入作品資訊，<a href="{{ $dbUrl }}">前往 NeoDB 查看</a>。</small></p>
+{{ end }}

@@ -24,6 +24,6 @@ switchLang: false
 [Sleepingcat](https://sleepingcat.me/) · [枸橼](https://blog.citrons.cc/) · [昼河万里](https://tothemoonriver.icu) · [A Purrception](https://tortie.me/)
 {{< /details >}}
 
-## 居民服務處 · 交換友鏈
+## 服務處 · 交換友鏈
 
 {{< islandPass >}}
