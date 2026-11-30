@@ -1,0 +1,1 @@
+(()=>{const e=[...document.querySelectorAll(".island-reaction")];if(!e.length)return;window.customElements.whenDefined("open-heart").then(()=>{e.forEach(e=>e.getCount().catch(()=>{}))}),window.addEventListener("open-heart",e=>{const t=e.target;t.matches(".island-reaction")&&t.getCount().catch(()=>{})})})()

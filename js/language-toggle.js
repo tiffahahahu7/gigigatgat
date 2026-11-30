@@ -25,10 +25,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function updateButtonUI(lang) {
     if (lang === "s") {
-      label.textContent = "简体中文";
+      label.textContent = "簡繁切換";
       btn.title = "切换为繁体中文";
     } else {
-      label.textContent = "繁體中文";
+      label.textContent = "簡繁切換";
       btn.title = "切換為簡體中文";
     }
   }

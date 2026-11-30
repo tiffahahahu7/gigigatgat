@@ -1,0 +1,1 @@
+(()=>{const e=[...document.querySelectorAll(".museum-nav .museum-tab")];if(!e.length)return;const t=()=>{const t=e.find(e=>e.hash===window.location.hash)||e[0];e.forEach(e=>{e===t?e.setAttribute("aria-current","location"):e.removeAttribute("aria-current")})};window.addEventListener("hashchange",t),t()})()

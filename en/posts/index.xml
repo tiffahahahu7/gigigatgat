@@ -9,7 +9,7 @@
     <copyright>© 2023-2025 GiGiGatGat</copyright>
     <lastBuildDate>Fri, 19 Jul 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://www.gigigatgat.ca/en/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Book Notes｜Show Your Work</title>
+      <title>📚 Book Notes｜Show Your Work</title>
       <link>https://www.gigigatgat.ca/en/posts/show-your-work/</link>
       <pubDate>Fri, 19 Jul 2024 00:00:00 +0000</pubDate>
       
@@ -19,7 +19,7 @@
     </item>
     
     <item>
-      <title>Book Notes｜Steal Like An Artist</title>
+      <title>🎨 Book Notes｜Steal Like An Artist</title>
       <link>https://www.gigigatgat.ca/en/posts/steal-like-an-artist/</link>
       <pubDate>Sun, 07 Jul 2024 00:00:00 +0000</pubDate>
       
@@ -29,7 +29,7 @@
     </item>
     
     <item>
-      <title>Simplified Guide: Configuring a Custom Domain Name for GitHub Pages Site</title>
+      <title>🌐 Simplified Guide: Configuring a Custom Domain Name for GitHub Pages Site</title>
       <link>https://www.gigigatgat.ca/en/posts/custom-domain-name/</link>
       <pubDate>Sat, 20 Apr 2024 00:00:00 +0000</pubDate>
       
@@ -39,7 +39,7 @@
     </item>
     
     <item>
-      <title>How to host Restful API with MariaDB on Raspberry Pi using docker image, express.js and Ngrok</title>
+      <title>🖥️ How to host Restful API with MariaDB on Raspberry Pi using docker image, express.js and Ngrok</title>
       <link>https://www.gigigatgat.ca/en/posts/host-restful-api-with-docker/</link>
       <pubDate>Thu, 18 Apr 2024 00:00:00 +0000</pubDate>
       
@@ -49,7 +49,7 @@
     </item>
     
     <item>
-      <title>How to Install a Specific Version of Hugo on macOS</title>
+      <title>💻 How to Install a Specific Version of Hugo on macOS</title>
       <link>https://www.gigigatgat.ca/en/posts/install-specific-hugo-version/</link>
       <pubDate>Sat, 04 Nov 2023 00:00:00 +0000</pubDate>
       
@@ -59,7 +59,7 @@
     </item>
     
     <item>
-      <title>A Beginner-Friendly Tutorial for Building a Blog with Hugo, the Blowfish Theme, and GitHub Pages</title>
+      <title>🛠️ A Beginner-Friendly Tutorial for Building a Blog with Hugo, the Blowfish Theme, and GitHub Pages</title>
       <link>https://www.gigigatgat.ca/en/posts/how-to-create-a-blog/</link>
       <pubDate>Fri, 03 Nov 2023 00:00:00 +0000</pubDate>
       
@@ -69,7 +69,7 @@
     </item>
     
     <item>
-      <title>Getting Started with Entity Framework Core in Visual Studio</title>
+      <title>💻 Getting Started with Entity Framework Core in Visual Studio</title>
       <link>https://www.gigigatgat.ca/en/posts/how-to-use-entity-framework-core/</link>
       <pubDate>Tue, 24 Oct 2023 00:00:00 +0000</pubDate>
       

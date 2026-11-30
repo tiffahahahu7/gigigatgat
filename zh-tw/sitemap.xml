@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://www.gigigatgat.ca/</loc>
-    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
@@ -19,14 +19,8 @@
     />
   </url>
   <url>
-    <loc>https://www.gigigatgat.ca/posts/oct-2026-recap/</loc>
-    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
-    <changefreq>always</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.gigigatgat.ca/posts/</loc>
-    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
     <xhtml:link
@@ -39,6 +33,18 @@
       hreflang="zh-TW"
       href="https://www.gigigatgat.ca/posts/"
     />
+  </url>
+  <url>
+    <loc>https://www.gigigatgat.ca/posts/nov-2026-recap/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.gigigatgat.ca/posts/oct-2026-recap/</loc>
+    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
+    <changefreq>always</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.gigigatgat.ca/posts/toronto-2026/</loc>
@@ -578,12 +584,27 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.gigigatgat.ca/zh-tw/</loc>
+    <loc>https://www.gigigatgat.ca/about/</loc>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.gigigatgat.ca/friends/</loc>
+    <changefreq>always</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.gigigatgat.ca/inventory/</loc>
+    <changefreq>always</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.gigigatgat.ca/zh-tw/</loc>
+    <changefreq>always</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.gigigatgat.ca/guestbook/</loc>
     <changefreq>always</changefreq>
     <priority>0.5</priority>
   </url>

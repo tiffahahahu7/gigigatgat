@@ -1,0 +1,1 @@
+const pronunciation=document.getElementById("island-pronunciation"),pronunciationButton=document.querySelector(".island-logo-audio");pronunciationButton.addEventListener("click",()=>{pronunciation.currentTime=0,pronunciation.play().catch(()=>{pronunciation.controls=!0})})
