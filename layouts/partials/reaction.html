@@ -1,10 +1,16 @@
-<div class="island-reactions" role="group" aria-label="文章感想">
+<div class="island-reactions not-prose" role="group" aria-label="文章感想">
   {{ $endpoint := printf "https://worker-reaction.gigigatgat.workers.dev/%s" .Permalink }}
-  {{ range slice (dict "emoji" "❤️" "label" "喜歡" "image" "reaction-heart.png") (dict "emoji" "💡" "label" "有啟發" "image" "reaction-inspired.png") }}
+  {{ range slice (dict "emoji" "❤️" "label" "Love" "image" "reaction-heart.png") (dict "emoji" "💡" "label" "Inspired" "image" "reaction-inspired.png") }}
   {{ $image := resources.Get (printf "img/%s" .image) }}
-  <open-heart class="island-reaction" href="{{ $endpoint }}" emoji="{{ .emoji }}" count="0" aria-label="{{ .label }}這篇文章" title="{{ .label }}">
+  <open-heart class="island-reaction" href="{{ $endpoint }}" emoji="{{ .emoji }}" count="0" aria-label="{{ .label }}" title="{{ .label }}">
     <img class="island-reaction-icon nozoom" src="{{ $image.RelPermalink }}" alt="" width="44" height="44">
   </open-heart>
+  {{ end }}
+  {{ with resources.Get "img/coffee.png" }}
+  <a class="island-reaction island-reaction-support" href="https://ko-fi.com/gigigatgat" target="_blank" rel="noopener noreferrer" aria-label="Support me — Buy me a coffee" title="Support me">
+    <img class="island-reaction-icon nozoom" src="{{ .RelPermalink }}" alt="" width="44" height="44">
+    <span>Buy me a coffee</span>
+  </a>
   {{ end }}
 </div>
 <script src="https://unpkg.com/open-heart-element" type="module"></script>

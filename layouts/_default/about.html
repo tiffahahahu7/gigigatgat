@@ -49,6 +49,9 @@
     </section>
     {{ end }}
   </div>
+  {{ with resources.Get "img/divider_line.png" }}
+  <img class="island-about-divider nozoom" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" aria-hidden="true">
+  {{ end }}
   <div class="article-content prose dark:prose-invert">
     {{ .Content }}
   </div>

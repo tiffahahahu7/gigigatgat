@@ -15,7 +15,7 @@
   {{ end }}
   {{ end }}
 
-  {{ partial "island-page-heading.html" (dict "eyebrow" "ISLAND CONNECTIONS" "title" .Title "icon" "links" "description" .Params.intro) }}
+  {{ partial "island-page-heading.html" (dict "eyebrow" "ISLAND CONNECTIONS" "title" "友情鏈接" "icon" "links" "description" .Params.intro) }}
   <div class="island-friends-meta">
     {{ $authorsData := .Site.Data.authors }}
     {{ $about := (index .Sites 0).GetPage "/about" }}

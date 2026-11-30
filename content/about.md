@@ -1,5 +1,5 @@
 ---
-title: "關於嘰嘰乞乞"
+title: "about"
 description: "Avocado和Sloth的博客"
 layout: about
 aliases:
@@ -38,7 +38,6 @@ showTableOfContents: false
 目前是自由的移居者，是沒有國家的女人。
 
 對生活的態度是落子無悔，我走的每一步都算數。人生遺憾的事只有一件，{{< spoiler >}}就是青春期留長長的劉海，把眼睛遮住一半。自以為很酷很神秘，結果導致現在右眼度數是左眼的兩倍，直逼1000度。{{< /spoiler >}}
-
 
 我喜歡樹、海、鳥，綠色和秋色。
 

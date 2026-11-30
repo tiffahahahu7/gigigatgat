@@ -41,8 +41,8 @@ list:
   no_articles: "這裡還沒有任何文章。"
 
 nav:
-  scroll_to_top_title: "捲動到頁頂"
-  skip_to_main: "快轉到主要內容"
+  scroll_to_top_title: "Back to top"
+  skip_to_main: "Skip to main content"
 
 search:
   open_button_title: "搜尋 (/)"

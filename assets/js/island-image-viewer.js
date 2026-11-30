@@ -1,5 +1,5 @@
 (() => {
-  const images = [...document.querySelectorAll('.article-content img:not(.nozoom)')]
+  const images = [...document.querySelectorAll('.article-content img:not(.nozoom), .island-article-intro img.single_hero_round')]
     .filter(image => !image.closest('a, .db-card, .island-carousel, [data-twe-carousel-init]'));
   if (!images.length) return;
   const dialog = document.createElement('dialog');

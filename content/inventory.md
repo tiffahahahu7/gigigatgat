@@ -1,5 +1,5 @@
 ---
-title: "島嶼博物館"
+title: "inventory"
 layout: "inventory"
 showHero: false
 ---

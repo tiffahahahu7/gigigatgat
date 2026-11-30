@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ $collection := .Site.Data.inventory }}
 <article class="island-museum" id="museum-top">
-  {{ partial "island-page-heading.html" (dict "eyebrow" "MUSEUM INVENTORY" "title" .Title "icon" "inventory" "description" $collection.intro) }}
+  {{ partial "island-page-heading.html" (dict "eyebrow" "MUSEUM INVENTORY" "title" "島嶼博物館" "icon" "inventory" "description" $collection.intro) }}
   <nav class="museum-nav" aria-label="館藏目錄">
     <a href="#museum-top" class="museum-tab" aria-label="Everything" aria-current="location">{{ partial "icon.html" "museum/everything" }}<span>Everything</span></a>
     {{ range $collection.sections }}

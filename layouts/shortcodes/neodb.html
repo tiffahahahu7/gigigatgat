@@ -10,10 +10,18 @@
     {{ $dbApiUrl = "https://neodb.social/api/catalog/fetch?url=" }}
 {{ end }}
 
-{{ $dbFetch := getJSON $dbApiUrl $dbType }}
+{{ $dbFetch := false }}
+{{ $requestOptions := dict "headers" (dict "Accept" "application/json" "Accept-Language" "zh-Hans, zh-CN;q=0.9, en;q=0.8") }}
+{{ with resources.GetRemote (print $dbApiUrl $dbType) $requestOptions }}
+  {{ if .Err }}
+    {{ warnf "Unable to load NeoDB card %s: %s" $dbUrl .Err }}
+  {{ else }}
+    {{ $dbFetch = .Content | transform.Unmarshal }}
+  {{ end }}
+{{ end }}
 
 {{ if $dbFetch }}
-  {{ $brief := $dbFetch.brief | plainify | htmlUnescape }}
+  {{ $brief := ($dbFetch.description | default $dbFetch.brief | default "") | plainify | htmlUnescape }}
   <aside class="db-card not-prose" aria-label="{{ $dbFetch.title }} · NeoDB">
     {{ with $dbFetch.category }}<span class="db-card-cate">{{ . }}</span>{{ end }}
     <a class="db-card-cover" href="{{ $dbUrl }}" target="_blank" rel="noopener noreferrer" aria-label="在 NeoDB 查看 {{ $dbFetch.title }}">

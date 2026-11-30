@@ -1,0 +1,138 @@
+/* Shared type ramp. Rem units respect the reader's browser font preference.
+   Component sizes belong here; custom.css controls their layout and decoration. */
+:root {
+  --island-text-label: 0.75rem;
+  --island-text-small: 0.875rem;
+  --island-text-item: 1rem;
+  --island-text-body: 1.0625rem;
+  --island-text-item-heading: 1.125rem;
+  --island-text-subheading: clamp(1.125rem, 1.05rem + 0.4vw, 1.25rem);
+  --island-text-section: clamp(1.375rem, 1.2rem + 0.8vw, 1.625rem);
+  --island-text-page-title: clamp(1.875rem, 1.55rem + 1.5vw, 2.5rem);
+  --island-text-article-title: clamp(1.75rem, 1.5rem + 1.2vw, 2.25rem);
+  --island-text-app-label: 0.8125rem;
+  --island-text-museum-tab: 0.625rem;
+  --island-text-code: 0.875em;
+  --island-leading-heading: 1.3;
+  --island-leading-ui: 1.5;
+  --island-leading-copy: 1.8;
+  --island-leading-reading: 1.9;
+}
+
+body {
+  font-size: var(--island-text-body);
+  line-height: var(--island-leading-copy);
+}
+
+/* Theme utilities also occur in inherited templates and generated search results. */
+.text-xs { font-size: var(--island-text-label); line-height: var(--island-leading-ui); }
+.text-sm { font-size: var(--island-text-small); line-height: var(--island-leading-ui); }
+.text-base { font-size: var(--island-text-item); line-height: var(--island-leading-ui); }
+.text-lg { font-size: var(--island-text-item-heading); line-height: var(--island-leading-ui); }
+.text-xl { font-size: var(--island-text-subheading); line-height: var(--island-leading-heading); }
+.text-2xl { font-size: var(--island-text-section); line-height: var(--island-leading-heading); }
+.text-3xl, .text-4xl { font-size: var(--island-text-page-title); line-height: var(--island-leading-heading); }
+.font-semibold, .font-bold, .font-extrabold { font-weight: 700; }
+
+.island-page-heading h1,
+#main-content > article > header h1,
+#main-content > header h1 {
+  font-size: var(--island-text-page-title);
+  font-weight: 700;
+  line-height: var(--island-leading-heading);
+}
+#single_header h1 {
+  font-size: var(--island-text-article-title);
+  font-weight: 700;
+  line-height: var(--island-leading-heading);
+}
+.island-page-description {
+  margin-inline-end: -5.5rem;
+  font-size: var(--island-text-body);
+  line-height: var(--island-leading-copy);
+}
+
+/* Use :where so component headings inside prose retain their own type roles. */
+.prose {
+  font-size: var(--island-text-body);
+  line-height: var(--island-leading-reading);
+}
+.prose :where(h1, h2, h3, h4, h5, h6):not(:where(.not-prose, .not-prose *)) {
+  font-weight: 700;
+  line-height: var(--island-leading-heading);
+  overflow-wrap: anywhere;
+}
+.prose :where(h1):not(:where(.not-prose, .not-prose *)) { font-size: var(--island-text-article-title); }
+.prose :where(h2):not(:where(.not-prose, .not-prose *)) { font-size: var(--island-text-section); }
+@media (width > 1024px) {
+  .prose :where(h2):not(:where(.not-prose, .not-prose *)) {
+    margin-top: 0;
+  }
+}
+.prose :where(h3):not(:where(.not-prose, .not-prose *)) { font-size: var(--island-text-subheading); }
+.prose :where(h4, h5, h6):not(:where(.not-prose, .not-prose *)) { font-size: var(--island-text-item-heading); }
+.prose :where(blockquote):not(:where(.not-prose, .not-prose *)) {
+  font-size: inherit;
+  font-weight: 400;
+  line-height: inherit;
+}
+.prose :where(figcaption, table):not(:where(.not-prose, .not-prose *)) {
+  font-size: var(--island-text-small);
+  line-height: var(--island-leading-copy);
+}
+.article-content pre { font-size: var(--island-text-code); }
+.article-content pre code { font-size: inherit; }
+.island-alert { font-size: var(--island-text-item); line-height: var(--island-leading-copy); }
+.article-content summary { font-size: var(--island-text-item); line-height: var(--island-leading-ui); }
+
+/* Small supporting text should stay quiet without becoming miniature. */
+#single_header > .print\:hidden,
+.toc,
+.toc summary,
+.toc #TableOfContents {
+  font-size: var(--island-text-small);
+  line-height: var(--island-leading-copy);
+}
+.toc li { line-height: var(--island-leading-copy); }
+.author { font-size: var(--island-text-item); line-height: var(--island-leading-ui); }
+.author .uppercase { font-size: var(--island-text-label); line-height: var(--island-leading-ui); }
+.author .text-sm { font-size: var(--island-text-small); }
+.author .text-2xl { font-size: var(--island-text-item-heading); }
+#site-footer { font-size: var(--island-text-small); line-height: var(--island-leading-ui); }
+#site-footer p { font-size: inherit; line-height: inherit; }
+
+.island-header-bar nav :is(a, button) {
+  font-size: var(--island-text-label);
+  font-weight: 700;
+  line-height: var(--island-leading-ui);
+}
+.island-menu a span { font-size: var(--island-text-app-label); }
+.island-friends-eyebrow { font-size: var(--island-text-label); }
+.museum-tab { font-size: var(--island-text-museum-tab); font-weight: 400; }
+.museum-year-filters button { font-size: var(--island-text-small); }
+.museum-card h4 { font-size: var(--island-text-small); }
+.museum-link-row { font-size: var(--island-text-item); line-height: var(--island-leading-copy); }
+.museum-link-author { font-size: var(--island-text-small); }
+.island-journal-row { line-height: var(--island-leading-copy); }
+.island-journal-row time { font-size: var(--island-text-small); }
+.island-journal-entry { flex-wrap: wrap; }
+.island-journal-title { flex: 1 1 12ch; }
+.island-journal-tag { font-size: var(--island-text-label); }
+
+.island-passport-details { font-size: var(--island-text-item); line-height: var(--island-leading-ui); }
+.island-passport-motto { font-size: var(--island-text-item); }
+.island-passport-details h2 { font-size: var(--island-text-section); }
+.friend-ticket-details h2 { font-size: var(--island-text-item-heading); font-weight: 700; }
+.museum-section-heading h2 { font-weight: 700; line-height: var(--island-leading-heading); }
+.island-special-description p { line-height: var(--island-leading-copy); }
+
+#search-query { font-size: max(1rem, var(--island-text-body)); line-height: var(--island-leading-ui); }
+#search-results .text-lg { font-size: var(--island-text-item-heading); line-height: var(--island-leading-ui); margin-bottom: 0.25rem; }
+#search-results .text-sm { font-size: var(--island-text-small); }
+.db-card-title { font-size: var(--island-text-item-heading); }
+.db-card-abstract { font-size: var(--island-text-small); }
+
+@media (width < 40rem) {
+  /* Fit five touching tabs without letting Performance spill into its neighbor. */
+  .museum-tab { letter-spacing: 0; }
+}

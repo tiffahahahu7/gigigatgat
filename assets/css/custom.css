@@ -21,6 +21,30 @@ html {
   font-family: var(--island-sans);
   color: var(--island-ink);
   background-color: var(--island-paper);
+  scrollbar-width: thin;
+  scrollbar-color: var(--island-border) transparent;
+}
+
+html::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+html::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: var(--island-border);
+  border-radius: 1rem;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: var(--island-muted-brown);
+}
+
+html::-webkit-scrollbar-corner {
+  background: transparent;
 }
 
 code, kbd, samp, pre, .font-mono {
@@ -30,7 +54,7 @@ code, kbd, samp, pre, .font-mono {
 
 
 .tk-content span p, .tk-preview-container p{
-	font-size: 14px;
+	font-size: var(--island-text-small);
 }
 
 .tk-expand-wrap:hover .tk-expand {
@@ -226,9 +250,6 @@ mark {
   display: grid;
   justify-items: center;
   width: min(100%, 61rem);
-  padding-top: clamp(1.5rem, 2svh, 4rem);
-  padding-bottom: 1.5rem;
-  gap: clamp(1rem, 3vw, 2rem);
 }
 
 .island-logo {
@@ -272,8 +293,8 @@ mark {
   padding: 0.45rem 0.9rem;
   background: var(--tooltip-background) no-repeat center / 100% 100%;
   color: var(--island-ink);
-  font-size: 0.8rem;
-  line-height: 1.3;
+  font-size: var(--island-text-small);
+  line-height: var(--island-leading-heading);
   transform-origin: top right;
   visibility: hidden;
   pointer-events: none;
@@ -369,18 +390,18 @@ mark {
 .island-menu a span,
 .island-header-bar nav :is(a, button) {
   font-family: var(--island-sans);
-  font-weight: 750;
+  font-weight: 700;
   letter-spacing: 0.05em;
-  line-height: 1.5;
+  line-height: var(--island-leading-ui);
   text-transform: uppercase;
 }
 
 .island-menu a span {
-  font-weight: 750;
+  font-weight: 700;
   opacity: 0;
   transform: translateY(0.2rem);
   color: var(--island-ink);
-  font-size: clamp(0.49rem, 1.8vw, 0.73rem);
+  font-size: var(--island-text-app-label);
   transition: opacity 180ms ease, transform 180ms ease;
 }
 
@@ -434,7 +455,7 @@ mark {
   display: inline-block;
   padding-block: 0.2rem;
   color: inherit;
-  font-size: 0.7rem;
+  font-size: var(--island-text-label);
   text-decoration: none;
 }
 
@@ -574,7 +595,7 @@ mark {
   }
 
   .island-menu a span {
-    font-size: 0.7rem;
+    font-size: var(--island-text-app-label);
   }
 }
 
@@ -615,16 +636,16 @@ mark {
   padding: 0.1rem 1rem 0.1rem 0.65rem;
   background: var(--journal-year-background) no-repeat left center / 100% 100%;
   color: var(--island-cream);
-  font: 800 0.95rem/1.6 var(--island-sans);
+  font: 700 var(--island-text-item)/var(--island-leading-ui) var(--island-sans);
 }
 
 .island-journal-row {
   display: grid;
-  grid-template-columns: 3.5rem minmax(0, 1fr);
+  grid-template-columns: 4rem minmax(0, 1fr);
   gap: clamp(0.35rem, 2vw, 0.85rem);
   align-items: start;
-  font-size: 1rem;
-  line-height: 1.45;
+  font-size: var(--island-text-item);
+  line-height: var(--island-leading-ui);
 }
 
 .island-journal-row time,
@@ -633,7 +654,7 @@ mark {
 }
 
 .island-journal-row time {
-  font-size: 0.9rem;
+  font-size: var(--island-text-item);
   white-space: nowrap;
 }
 
@@ -664,7 +685,7 @@ mark {
   padding: 0.05rem 0.5rem;
   border-radius: 0.35rem;
   background: var(--island-surface);
-  font: 700 0.72rem/1.45 var(--island-sans);
+  font: 700 var(--island-text-label)/var(--island-leading-ui) var(--island-sans);
 }
 
 .island-about {
@@ -676,6 +697,13 @@ mark {
   display: grid;
   gap: 1.5rem;
   margin-bottom: 2rem;
+}
+
+.island-about-divider {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 2rem auto;
 }
 
 .island-passport {
@@ -696,8 +724,8 @@ mark {
   gap: 0.8rem;
   margin-bottom: 0.75rem;
   color: var(--island-ink);
-  font-size: 0.8rem;
-  font-weight: 800;
+  font-size: var(--island-text-small);
+  font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
 }
@@ -758,9 +786,9 @@ mark {
   border-radius: 0.35rem;
   color: var(--island-ink);
   background: var(--island-paper);
-  font-size: clamp(0.65rem, 1.8vw, 0.85rem);
-  font-weight: 800;
-  line-height: 1.25;
+  font-size: var(--island-text-label);
+  font-weight: 700;
+  line-height: var(--island-leading-heading);
   text-align: center;
   transform: rotate(6deg);
 }
@@ -781,7 +809,7 @@ mark {
   padding: 0.2rem 0.75rem;
   border-radius: 1rem;
   background: #F9F7DE;
-  font-weight: 750;
+  font-weight: 400;
 }
 
 .island-passport-motto::after {
@@ -794,6 +822,7 @@ mark {
 }
 
 .island-passport-field {
+  font-weight: 700;
   padding-block: 0.6rem;
   border-bottom: 2px solid var(--island-paper);
 }
@@ -802,7 +831,7 @@ mark {
   display: flex;
   align-items: center;
   gap: 0.45rem;
-  font-weight: 750;
+  font-weight: 700;
 }
 
 .island-passport-name img {
@@ -814,8 +843,8 @@ mark {
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
   padding-top: 0.5rem;
-  font-size: 0.85rem;
-  font-weight: 750;
+  font-size: var(--island-text-small);
+  font-weight: 400;
 }
 
 .island-passport-links a {
@@ -831,15 +860,15 @@ mark {
 
 .island-passport-details h2 {
   margin-top: 0.35rem;
-  font-size: clamp(1.25rem, 4vw, 2rem);
-  font-weight: 850;
+  font-size: var(--island-text-section);
+  font-weight: 700;
 }
 
 .island-passport-registration {
   margin-top: 1.25rem;
   color: var(--island-ink);
-  font-size: 0.85rem;
-  font-weight: 750;
+  font-size: var(--island-text-small);
+  font-weight: 400;
 }
 
 @media (width < 30rem) {
@@ -928,7 +957,7 @@ mark {
   -webkit-line-clamp: 2;
   overflow: hidden;
   margin-top: 0.3rem;
-  line-height: 1.65;
+  line-height: var(--island-leading-copy);
   overflow-wrap: anywhere;
 }
 
@@ -982,10 +1011,10 @@ mark {
 @media (min-width: 64rem) {
   .island-article-intro:has(.single_hero_round, .single_hero_basic) {
     display: grid;
-    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) clamp(15rem, 25vw, 20rem);
     align-items: center;
-    gap: clamp(2rem, 5vw, 4rem);
-    margin-block: 3rem;
+    gap: clamp(1.5rem, 3vw, 3rem);
+    margin-block: 1.5rem 2rem;
   }
 
   .island-article-intro:has(.single_hero_round, .single_hero_basic) > header {
@@ -1017,7 +1046,7 @@ mark {
   border-radius: 0.4em;
   color: var(--island-brown);
   background: var(--island-surface);
-  font-size: 0.88em;
+  font-size: var(--island-text-code);
   font-weight: 400;
   overflow-wrap: anywhere;
   -webkit-box-decoration-break: clone;
@@ -1048,7 +1077,7 @@ mark {
   border-radius: 0;
   background: transparent;
   color: inherit;
-  font-size: 0.88em;
+  font-size: var(--island-text-code);
 }
 
 .article-content .chroma .lntd pre {
@@ -1122,8 +1151,8 @@ mark {
 .island-friends-eyebrow,
 .friend-ticket-number {
   font-family: var(--island-sans);
-  font-size: 0.7rem;
-  font-weight: 800;
+  font-size: var(--island-text-label);
+  font-weight: 700;
   letter-spacing: 0.12em;
   color: var(--island-link-ink);
 }
@@ -1209,8 +1238,8 @@ mark {
   background: var(--ticket-accent);
   color: var(--island-cream);
   font-family: var(--island-sans);
-  font-size: 0.65rem;
-  font-weight: 800;
+  font-size: var(--island-text-label);
+  font-weight: 700;
   letter-spacing: 0.1em;
 }
 
@@ -1257,16 +1286,16 @@ mark {
 
 .friend-ticket-details h2 {
   margin: 0;
-  font-size: 1.15rem;
+  font-size: var(--island-text-item-heading);
   font-weight: 400;
-  line-height: 1.5;
+  line-height: var(--island-leading-ui);
 }
 
 .friend-ticket-details p,
 .friend-ticket-note {
   margin: 0.25rem 0 0;
-  font-size: 0.8rem;
-  line-height: 1.65;
+  font-size: var(--island-text-small);
+  line-height: var(--island-leading-copy);
 }
 
 .friend-ticket-note {
@@ -1287,7 +1316,7 @@ mark {
   border-left: 2px dashed var(--island-border);
   border-radius: 0 1.25rem 1.25rem 0;
   background: rgb(var(--island-green-rgb), 0.2);
-  font-size: 0.7rem;
+  font-size: var(--island-text-label);
 }
 
 .friend-ticket-stub {
@@ -1295,7 +1324,7 @@ mark {
 }
 
 .friend-ticket-stub .friend-ticket-number {
-  font-size: 0.6rem;
+  font-size: var(--island-text-label);
   letter-spacing: 0.06em;
 }
 
@@ -1385,7 +1414,7 @@ mark {
 .island-special-pass .friend-ticket-airline {
   height: 2.75rem;
   padding-inline: 1rem;
-  font-size: 0.7rem;
+  font-size: var(--island-text-label);
   color: var(--island-cream);
 }
 
@@ -1424,8 +1453,8 @@ mark {
 
 .island-special-title h3 {
   margin: 0;
-  font-size: 1.3rem;
-  font-weight: 400;
+  font-size: var(--island-text-item-heading);
+  font-weight: 700;
 }
 
 .island-special-logo {
@@ -1443,7 +1472,7 @@ mark {
 
 .island-special-description p {
   margin: 0.35rem 0 0;
-  font-size: 0.85rem;
+  font-size: var(--island-text-small);
 }
 
 .island-special-fields {
@@ -1458,13 +1487,13 @@ mark {
 }
 
 .island-special-fields dt {
-  font-size: 0.75rem;
+  font-size: var(--island-text-small);
   color: var(--island-link-ink);
 }
 
 .island-special-fields dd {
   margin: 0.35rem 0 0;
-  font-size: 0.85rem;
+  font-size: var(--island-text-small);
   overflow-wrap: anywhere;
 }
 
@@ -1489,7 +1518,7 @@ mark {
   border-left: 2px dashed var(--island-border);
   border-radius: 0 1.6rem 1.6rem 0;
   background: rgb(var(--island-green-rgb), 0.18);
-  font-size: 0.8rem;
+  font-size: var(--island-text-small);
 }
 
 .island-special-stub :is(.icon, svg) {
@@ -1505,7 +1534,7 @@ mark {
 @media (width < 40rem) {
   .island-special-pass { grid-template-columns: minmax(0, 1fr); }
   .island-special-main { border-radius: 1.6rem 1.6rem 0 0; }
-  .island-special-pass .friend-ticket-airline { padding-inline: 1rem; font-size: 0.6rem; }
+  .island-special-pass .friend-ticket-airline { padding-inline: 1rem; font-size: var(--island-text-label); }
   .island-special-body { padding: 1.25rem; }
   .island-special-stub {
     flex-direction: row;
@@ -1578,9 +1607,9 @@ mark {
   max-width: 65ch;
   margin-block: 1.25rem;
   font-family: var(--island-sans);
-  font-size: 1rem;
+  font-size: var(--island-text-body);
   font-weight: 400;
-  line-height: 1.75;
+  line-height: var(--island-leading-copy);
   color: var(--island-ink);
 }
 .museum-nav {
@@ -1604,7 +1633,7 @@ mark {
   margin-inline: -0.5rem;
   border-radius: 50%;
   background: transparent;
-  font: 800 0.65rem/1.3 var(--island-sans);
+  font: 700 var(--island-text-label)/var(--island-leading-ui) var(--island-sans);
   color: var(--island-ink);
   text-decoration: none;
   cursor: pointer;
@@ -1654,12 +1683,12 @@ mark {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-size: 1.35rem;
+  font-size: var(--island-text-section);
 }
 .museum-section-heading :is(.icon, svg) { width: 1.4rem; height: 1.4rem; }
 .museum-section-heading .icon { color: var(--island-brown); }
 .museum-section-heading svg [fill="#B8B39F"] { fill: currentColor; }
-.museum-section-heading p { font-size: 0.8rem; }
+.museum-section-heading p { font-size: var(--island-text-small); }
 .museum-year-group { margin-top: 1.2rem; }
 .museum-year-group h3 {
   display: inline-block;
@@ -1667,7 +1696,7 @@ mark {
   padding: 0.15rem 0.75rem;
   border-radius: 1rem;
   background: var(--island-cream);
-  font: 800 0.85rem/1.5 var(--island-sans);
+  font: 700 var(--island-text-small)/var(--island-leading-ui) var(--island-sans);
 }
 .museum-cards {
   display: grid;
@@ -1693,11 +1722,11 @@ mark {
 .museum-card:nth-child(even) .museum-cover { background: #e9d7b1; }
 .museum-cover img { width: 100%; height: 100%; object-fit: cover; }
 .museum-cover :is(.icon, svg) { width: 2.5rem; height: 2.5rem; opacity: 0.3; }
-.museum-cover-caption { font-size: 0.7rem; }
-.museum-card h4 { margin-top: 0.65rem; font-size: 0.85rem; line-height: 1.6; overflow-wrap: anywhere; }
+.museum-cover-caption { font-size: var(--island-text-label); }
+.museum-card h4 { margin-top: 0.65rem; font-size: var(--island-text-small); line-height: var(--island-leading-ui); overflow-wrap: anywhere; }
 .museum-card a:focus-visible { color: var(--island-link-ink); outline: 2px solid var(--island-link-ink); outline-offset: 5px; }
 .museum-links { list-style: none; }
-.museum-link-row { display: flex; align-items: baseline; gap: 0.65rem; width: 100%; padding: 0.75rem 1rem; font-size: 0.9rem; }
+.museum-link-row { display: flex; align-items: baseline; gap: 0.65rem; width: 100%; padding: 0.75rem 1rem; font-size: var(--island-text-item); }
 .museum-link-title { min-width: 0; overflow-wrap: anywhere; }
 .museum-links a { color: var(--island-link-ink); text-decoration: none; border-radius: 0.35rem; }
 .museum-links a:is(:hover, :focus-visible) .museum-link-title { text-decoration: underline; text-underline-offset: 0.2em; }
@@ -1710,7 +1739,7 @@ mark {
   background: radial-gradient(circle, var(--island-muted-brown) 0 0.75px, transparent 1px)
     left center / 6px 2px repeat-x;
 }
-.museum-link-author { font-size: 0.8rem; }
+.museum-link-author { font-size: var(--island-text-small); }
 @media (prefers-reduced-motion: no-preference) {
   .museum-tab .icon { transition: transform 180ms ease, color 180ms ease; }
   .museum-tab:hover .icon { transform: translateY(-3px) rotate(-3deg); }
@@ -1729,7 +1758,7 @@ mark {
     min-height: clamp(4rem, 19vw, 5rem);
     margin-inline: 0;
     padding-inline: 0;
-    font-size: clamp(0.48rem, 1.9vw, 0.6rem);
+    font-size: var(--island-text-museum-tab);
   }
   .museum-tab::before { inset-inline: -0.4rem; }
   .museum-tab:nth-child(6) { grid-column: 2 / span 2; }
@@ -1875,17 +1904,18 @@ mark {
   padding: 0.25rem 0.8rem;
   border-radius: 1rem;
   color: var(--island-ink);
-  font: 800 0.85rem/1.5 var(--island-sans);
+  font: 400 var(--island-text-small)/var(--island-leading-ui) var(--island-sans);
   cursor: pointer;
 }
 .museum-year-filters button[aria-pressed="true"] {
+  font-weight: 700;
   background: var(--island-cream);
   color: var(--island-brown);
 }
 .museum-year-filters button:hover { color: var(--island-brown); background: rgb(var(--island-paper-rgb), 0.6); }
 .museum-year-filters button:focus-visible { outline: 2px solid var(--island-link-ink); outline-offset: 2px; }
 .museum-gallery[data-year-filter]:not([data-year-filter="all"]) .museum-year-group h3 { display: none; }
-.museum-year-empty { padding-block: 1.5rem; font-size: 0.9rem; }
+.museum-year-empty { padding-block: 1.5rem; font-size: var(--island-text-item); }
 
 .museum-results { margin-top: 1.2rem; }
 
@@ -2023,23 +2053,23 @@ body:not(.island-home):not(:has(.island-friends-page)) {
   right: 0;
   padding: 0.2rem 0.8rem;
   border-radius: 0 1.35rem 0 0.85rem;
-  font: 800 0.7rem/1.5 var(--island-sans);
+  font: 700 var(--island-text-label)/var(--island-leading-ui) var(--island-sans);
   background: rgb(var(--island-green-rgb), 0.25);
   color: var(--island-ink);
   letter-spacing: 0;
   text-transform: capitalize;
 }
-.db-card-title { margin: 0; font-size: 1.1rem; line-height: 1.5; font-weight: 400; overflow-wrap: anywhere; }
+.db-card-title { margin: 0; font-size: var(--island-text-item-heading); line-height: var(--island-leading-ui); font-weight: 400; overflow-wrap: anywhere; }
 .db-card-title a { color: var(--island-link-ink); text-decoration: none; }
 .db-card-title a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
-.db-card-rating { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; font-size: 0.75rem; }
+.db-card-rating { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; font-size: var(--island-text-small); }
 .db-card-abstract {
-  max-height: 7.2em;
+  max-height: calc(4em * var(--island-leading-copy));
   overflow-y: auto;
   overflow-x: hidden;
   padding-right: 0.65rem;
-  font-size: 0.85rem;
-  line-height: 1.8;
+  font-size: var(--island-text-small);
+  line-height: var(--island-leading-copy);
   white-space: pre-line;
   overflow-wrap: anywhere;
   scrollbar-width: thin;
@@ -2053,8 +2083,8 @@ body:not(.island-home):not(:has(.island-friends-page)) {
 .db-card a:focus-visible { outline: 2px solid var(--island-link-ink); outline-offset: 4px; border-radius: 0.3rem; }
 @media (width < 40rem) {
   .db-card { grid-template-columns: 4.5rem minmax(0, 1fr); gap: 0.85rem; padding: 1rem; }
-  .db-card-title { font-size: 1rem; }
-  .db-card-abstract { font-size: 0.8rem; }
+  .db-card-title { font-size: var(--island-text-item); }
+  .db-card-abstract { font-size: var(--island-text-small); }
 }
 
 /* Original SVG stars, including partial-star ratings. */
@@ -2083,7 +2113,7 @@ body:not(.island-home):not(:has(.island-friends-page)) {
   border-radius: 2rem;
   color: var(--island-ink);
   background: transparent;
-  font: 800 0.8rem/1.4 var(--island-sans);
+  font: 700 var(--island-text-small)/var(--island-leading-ui) var(--island-sans);
   cursor: pointer;
   user-select: none;
 }
@@ -2096,23 +2126,32 @@ body:not(.island-home):not(:has(.island-friends-page)) {
   object-fit: contain;
   pointer-events: none;
 }
+.island-reaction-support {
+  padding: 0.25rem 0.85rem 0.25rem 0.25rem;
+  border-radius: 999px;
+  background: var(--island-cream);
+  font-weight: 400;
+  text-decoration: none;
+}
 .island-reaction[count]::after {
   content: attr(count);
   margin-left: 0.15rem;
   color: var(--island-muted-brown);
-  font-size: 0.75rem;
+  font-size: var(--island-text-small);
 }
 .island-reaction[aria-pressed="true"] { background: rgb(var(--island-green-rgb), 0.14); }
 .island-reaction[emoji="❤️"][aria-pressed="true"] { background: rgb(255 94 114 / 10%); }
 .island-reaction[aria-busy="true"] { cursor: progress; }
 .island-reaction:focus-visible { outline: 2px dashed var(--island-link-ink); outline-offset: 3px; }
 @media (hover: hover) {
-  .island-reaction:not([disabled]):hover { background: var(--island-cream); }
+  open-heart.island-reaction:not([disabled]):hover { background: var(--island-cream); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .island-reaction { transition: background-color 180ms ease; }
   .island-reaction-icon { transition: transform 180ms ease; }
-  .island-reaction:not([disabled]):hover .island-reaction-icon { transform: rotate(-6deg) scale(1.12); }
+  .island-reaction:not([disabled], .island-reaction-support):hover .island-reaction-icon { transform: rotate(-6deg) scale(1.12); }
+  .island-reaction-support { transition: none; }
+  .island-reaction-support:hover .island-reaction-icon { transform: rotate(-6deg) scale(1.12); }
 }
 
 .island-article .toc :is(.toc-right, .toc-inside) > div {
