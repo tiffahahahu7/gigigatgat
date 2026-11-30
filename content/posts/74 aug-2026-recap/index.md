@@ -5,7 +5,7 @@ draft: false
 description: "avocado的八月小結"
 slug: "aug 2026 recap"
 featureimage: "https://images.gigigatgat.ca/20260915-cover.jpg"
-tags: ["monthly"]
+tags: ["trip", "monthly"]
 showComments: true
 showAuthor: false
 authors:

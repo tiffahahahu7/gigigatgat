@@ -5,7 +5,7 @@ draft: false
 description: "關於盧巧音Candy Lo的大小事記錄兼個人歌單大放送"
 slug: "candy-lo"
 featureimage: "https://images.gigigatgat.ca/20261011-cover.jpg"
-tags: ["review"]
+tags: ["review", "music"]
 showComments: true
 showAuthor: false
 authors:

@@ -5,7 +5,7 @@ draft: false
 description: "我為什麼開始寫博客"
 slug: "why blogging"
 featureimage: "https://images.gigigatgat.ca/20231030-cover.jpg"
-tags: ["other"]
+tags: ["random"]
 aliases:
 - /zh-tw/posts/why-blogging/
 showComments: true

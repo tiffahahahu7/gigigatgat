@@ -5,7 +5,7 @@ draft: false
 description: "首次嘗試寶麗來移膜技術"
 slug: "polaroid-emulsion-lift"
 featureimage: "https://images.gigigatgat.ca/20260727-cover.jpg"
-tags: ["tutorial"]
+tags: ["random"]
 showComments: true
 showAuthor: false
 authors:

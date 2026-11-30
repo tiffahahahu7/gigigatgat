@@ -5,7 +5,7 @@ draft: false
 description: "co-op sharing in Canada"
 slug: "coop sharing"
 featureimage: "https://images.gigigatgat.ca/20240329-cover.jpg"
-tags: ["other"]
+tags: ["random"]
 aliases:
 - /zh-tw/posts/coop-sharing/
 showComments: true
@@ -44,7 +44,7 @@ authors:
 
 我本來美滋滋地以為就這麼圓滿結束了，但天就是不遂人願。在花了差不多一禮拜時間填完臭長的security screening form後，突然來了封郵件說"I’m afraid to tell you that Government of Canada rules on hiring priority meant we had to offer the position first to a permanent resident of Canada." 我到嘴的offer就這麼飛了——飛了——。這應該是一個非常小概率事件，原則上雇主應該在job posting裡就寫明身份要求，或者在篩選candidates的過程中就以該要求為先。我最無語的是他們在邀請我面試前甚至發郵件問過我的身份，但還是決定給我發offer，最後時隔一星期卻用這個理由又撤回了offer。心好痛啊！之前拒的另一個offer也早已依據排名順位給了下一個人選，我不得已又要重新開始投簡歷。
 
-這麼重新一投就是艱難的兩個月，合適的職位不多，和round1加起來我也只投出了36份申請，前前後後4個面試，所幸最後收到的唯一一個offer就是我的dream offer——Warner Bros Discovery的UX/UI Designer！塵埃落定之後甚至有點感謝之前那個插曲，如果沒有它我也不會有今天這個更理想的offer。一句老土的話已經湧上心頭：一切都是最好的安排！
+這麼重新一投就是艱難的兩個月，合適的職位不多，和round1加起來我也只投出了36份申請，前前後後4個面試，所幸最後收到的唯一一個offer就是我的dream offer。塵埃落定之後甚至有點感謝之前那個插曲，如果沒有它我也不會有今天這個更理想的offer。一句老土的話已經湧上心頭：一切都是最好的安排！
 ## 面試心得
 我之前並不是一個很擅長面試的人，本科畢業後找了3個多月工作才終於拿到1個offer，那段時間的心理壓力還記憶猶新。也不知道是換了專業還是換了環境的關係，在加拿大找工作我反而如魚得水。在4/7的co-op面試成功率支持下，我有信心來分享一些自己摸索出來的面試準備技巧：
 ### Research - 找亮點，也找茬

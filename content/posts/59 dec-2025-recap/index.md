@@ -1,5 +1,5 @@
 ---
-title: "🎉 十二月｜今天應該很高興"
+title: "🎄 十二月｜今天應該很高興"
 date: 2025-12-26
 draft: false
 description: "avocado的十二月小結"

@@ -1008,6 +1008,10 @@ mark {
   margin-block: 1.5rem 2rem;
 }
 
+.island-article > footer.pt-8 {
+  padding-top: 0;
+}
+
 @media (min-width: 64rem) {
   .island-article-intro:has(.single_hero_round, .single_hero_basic) {
     display: grid;

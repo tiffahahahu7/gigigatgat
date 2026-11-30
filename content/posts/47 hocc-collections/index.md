@@ -5,7 +5,7 @@ draft: false
 description: "何韻詩HOCC歌單及舞台整理"
 slug: "hocc-collections"
 featureimage: "https://images.gigigatgat.ca/20250510-cover.jpg"
-tags: ["review"]
+tags: ["music"]
 showComments: true
 showAuthor: false
 authors:

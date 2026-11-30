@@ -5,7 +5,7 @@ draft: false
 description: "生日記錄"
 slug: "27-birthday-reflection"
 featureimage: "https://images.gigigatgat.ca/20240618-cover.jpg"
-tags: ["other"]
+tags: ["yearly"]
 showComments: true
 showAuthor: false
 authors:

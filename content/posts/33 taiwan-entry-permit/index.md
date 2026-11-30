@@ -5,7 +5,7 @@ draft: false
 description: "海外申請入台證"
 slug: "taiwan-entry-permit"
 featureimage: "https://images.gigigatgat.ca/20241011-cover.jpg"
-tags: ["tutorial"]
+tags: ["random"]
 showComments: true
 showAuthor: false
 authors:

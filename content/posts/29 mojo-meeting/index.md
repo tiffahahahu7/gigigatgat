@@ -5,7 +5,7 @@ draft: false
 description: "神奇週會的一百種樣子"
 slug: "mojo-meeting"
 featureimage: "https://images.gigigatgat.ca/20240818-cover.jpg"
-tags: ["other"]
+tags: ["random"]
 showComments: true
 showAuthor: false
 authors:

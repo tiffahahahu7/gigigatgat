@@ -5,7 +5,7 @@ draft: false
 description: "牙齒護理心得"
 slug: "toothcare"
 featureimage: "https://images.gigigatgat.ca/20240512-cover.jpg"
-tags: ["other"]
+tags: ["random"]
 showComments: true
 showAuthor: false
 authors:

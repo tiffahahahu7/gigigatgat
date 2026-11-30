@@ -5,7 +5,7 @@ draft: false
 description: "我的人生廣東歌"
 slug: "my fav cantonese songs_2"
 featureimage: "https://images.gigigatgat.ca/20240122-cover.jpg"
-tags: ["other"]
+tags: ["music"]
 aliases:
 - /zh-tw/posts/my-fav-cantonese-songs_2/
 series: ["人生廣東歌"]

@@ -5,7 +5,7 @@ draft: false
 description: "廣東歌彩蛋揭秘時間"
 slug: "callback-in-cantonese-songs-2"
 featureimage: "https://images.gigigatgat.ca/20260113-cover.jpg"
-tags: ["review"]
+tags: ["music"]
 series: ["人生廣東歌"]
 series_order: 4
 seriesOpened: false

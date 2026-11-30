@@ -5,7 +5,7 @@ draft: false
 description: "avocado的三月小結"
 slug: "mar 2026 recap"
 featureimage: "https://images.gigigatgat.ca/20260404-cover.jpg"
-tags: ["monthly"]
+tags: ["trip", "monthly"]
 showComments: true
 showAuthor: false
 authors:

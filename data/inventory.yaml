@@ -41,6 +41,12 @@ sections:
     title: TV
     layout: cards
     items:
+      - title: "True Detective"
+        year: 2026
+        neodb: "https://neodb.social/tv/season/4LAVo2lGTGZSBbcfIWf6kG"
+      - title: "魔鬼的計謀3"
+        year: 2026
+        neodb: "https://neodb.social/tv/season/2fDVvYAIPQXAtdZTHpn4wv"
       - title: "The Rehearsal S1"
         year: 2026
         neodb: "https://neodb.social/tv/season/0FjyyV9pRCqaYJFoIULqiJ"
@@ -75,6 +81,9 @@ sections:
     title: Movies
     layout: cards
     items:
+      - title: "Kiki’s Delivery Service"
+        year: 2026
+        neodb: "https://neodb.social/movie/0uOyPhvIS5IWaLz2VmQYma"
       - title: "You Can See Everything"
         year: 2026
         neodb: "https://neodb.social/movie/6rFLomKp9MIZkZGT8up9ff"
@@ -149,12 +158,24 @@ sections:
       - title: "Sneaky Sasquatch"
         year: 2025
         neodb: "https://neodb.social/game/3mEGSvlUMSmOpckIjTeYDC"
-      - title: "潜水员戴夫"
+      - title: "Super Mario Odyssey"
+        year: 2025
+        neodb: "https://neodb.social/game/79Id9YxczIJAjDQTB7rijK"
+      - title: "Phoenix Wright: Ace Attorney Trilogy"
+        year: 2025
+        neodb: "https://neodb.social/game/3sLROTkRFhc3wTLDBcKUZo"
+      - title: "Dave the Diver"
         year: 2025
         neodb: "https://neodb.social/game/5Eb8sXUedIofTyx1dG9NtK"
       - title: "Balatro"
         year: 2025
         neodb: "https://neodb.social/game/3ptorNahFU4Dd11d8584ga"
+      - title: "The Legend of Zelda: Link's Awakening"
+        year: 2024
+        neodb: "https://neodb.social/game/3vGLJrlKIiqtQqpso4Ukk6"
+      - title: "The Legend of Zelda: Echoes of Wisdom"
+        year: 2024
+        neodb: "https://neodb.social/game/0V6kivFu2oyZDpykEC7IeS"
       - title: "The Legend of Zelda: Breath of the Wild"
         year: 2024
         neodb: "https://neodb.social/game/5rrQab2d2xhxGWrjJOZUs0"

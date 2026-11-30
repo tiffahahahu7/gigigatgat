@@ -1,6 +1,6 @@
 ---
 title: 🧹 十一月｜清掃房間和內心
-date: 2026-11-28
+date: 2026-11-29
 draft: false
 description: avocado的十一月小結
 slug: nov-2026-recap

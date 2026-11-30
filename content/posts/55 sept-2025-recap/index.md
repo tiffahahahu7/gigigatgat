@@ -5,7 +5,7 @@ draft: false
 description: "avocado的九月小結"
 slug: "sept 2025 recap"
 featureimage: "https://images.gigigatgat.ca/20250930-cover.jpg"
-tags: ["monthly"]
+tags: ["trip", "monthly"]
 showComments: true
 showAuthor: false
 authors:
