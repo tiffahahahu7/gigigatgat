@@ -162,6 +162,10 @@ sections:
     title: Articles
     layout: list
     items:
+      - title: "The soft stars that shine at night ——大埔宏福苑大火紀念專題"
+        year: 2026
+        author: "SCMP"
+        url: "https://sc.mp/dc3363"
       - title: "尋找謝燁"
         year: 2024
         author: "馬欣宜"
@@ -178,6 +182,22 @@ sections:
         year: 2024
         author: "洪蔚琳"
         url: "https://mp.weixin.qq.com/s/Z8dn1VbW0bikAQLUXwoXNQ"
+      - title: "被兩地「驅逐」的人"
+        year: 2023
+        author: "林秋銘"
+        url: "https://theinitium.com/20231205-mainland-she-who-was-expelled/"
+      - title: "被赶走前，她在红色电话亭住了一个月"
+        year: 2022
+        author: "旁立"
+        url: "https://mp.weixin.qq.com/s/BpX6FKDWnrqq5Hn5dSQFUg"
+      - title: "內地生筆記：中大校長對話場內外，與那篇讓內地生激憤的人民日報評論"
+        year: 2019
+        author: "桃子燒酒"
+        url: "https://theinitium.com/20191018-notes-meeting-with-principal/"
+      - title: "香港反送中大事記"
+        year: 2019
+        author: "報導者"
+        url: "https://www.twreporter.org/a/hong-kong-extradition-law-events"
   - id: videos
     title: Videos
     layout: list

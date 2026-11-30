@@ -18,7 +18,7 @@
   --island-border: #d1c6a4;
   --island-brown: #855a25;
   --island-muted-brown: #9a835a;
-  --island-sans: "Huninn", sans-serif;
+  --island-sans: "GenSen Rounded", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --island-mono: "Maple Mono CN", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --color-neutral: var(--island-paper-rgb);

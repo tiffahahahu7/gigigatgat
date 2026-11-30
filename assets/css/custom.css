@@ -1,3 +1,19 @@
+@font-face {
+  font-family: "GenSen Rounded";
+  src: url("../fonts/gensen/GenSenRounded2TW-R.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GenSen Rounded";
+  src: url("../fonts/gensen/GenSenRounded2TW-B.otf") format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
 html {
   container-type: inline-size;
   --island-header-height: 4.25rem;
@@ -352,7 +368,7 @@ mark {
 
 .island-menu a span,
 .island-header-bar nav :is(a, button) {
-  font-family: "Nunito", var(--island-sans);
+  font-family: var(--island-sans);
   font-weight: 750;
   letter-spacing: 0.05em;
   line-height: 1.5;
@@ -599,7 +615,7 @@ mark {
   padding: 0.1rem 1rem 0.1rem 0.65rem;
   background: var(--journal-year-background) no-repeat left center / 100% 100%;
   color: var(--island-cream);
-  font: 800 0.95rem/1.6 "Nunito", var(--island-sans);
+  font: 800 0.95rem/1.6 var(--island-sans);
 }
 
 .island-journal-row {
@@ -648,7 +664,7 @@ mark {
   padding: 0.05rem 0.5rem;
   border-radius: 0.35rem;
   background: var(--island-surface);
-  font: 700 0.72rem/1.45 "Nunito", var(--island-sans);
+  font: 700 0.72rem/1.45 var(--island-sans);
 }
 
 .island-about {
@@ -1105,7 +1121,7 @@ mark {
 
 .island-friends-eyebrow,
 .friend-ticket-number {
-  font-family: "Nunito Variable", var(--island-sans);
+  font-family: var(--island-sans);
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -1192,7 +1208,7 @@ mark {
   padding-inline: 0.85rem;
   background: var(--ticket-accent);
   color: var(--island-cream);
-  font-family: "Nunito Variable", var(--island-sans);
+  font-family: var(--island-sans);
   font-size: 0.65rem;
   font-weight: 800;
   letter-spacing: 0.1em;
@@ -1588,7 +1604,7 @@ mark {
   margin-inline: -0.5rem;
   border-radius: 50%;
   background: transparent;
-  font: 800 0.65rem/1.3 "Nunito Variable", var(--island-sans);
+  font: 800 0.65rem/1.3 var(--island-sans);
   color: var(--island-ink);
   text-decoration: none;
   cursor: pointer;
@@ -1651,7 +1667,7 @@ mark {
   padding: 0.15rem 0.75rem;
   border-radius: 1rem;
   background: var(--island-cream);
-  font: 800 0.85rem/1.5 "Nunito Variable", var(--island-sans);
+  font: 800 0.85rem/1.5 var(--island-sans);
 }
 .museum-cards {
   display: grid;
@@ -1859,7 +1875,7 @@ mark {
   padding: 0.25rem 0.8rem;
   border-radius: 1rem;
   color: var(--island-ink);
-  font: 800 0.85rem/1.5 "Nunito Variable", var(--island-sans);
+  font: 800 0.85rem/1.5 var(--island-sans);
   cursor: pointer;
 }
 .museum-year-filters button[aria-pressed="true"] {
@@ -2007,7 +2023,7 @@ body:not(.island-home):not(:has(.island-friends-page)) {
   right: 0;
   padding: 0.2rem 0.8rem;
   border-radius: 0 1.35rem 0 0.85rem;
-  font: 800 0.7rem/1.5 "Nunito Variable", var(--island-sans);
+  font: 800 0.7rem/1.5 var(--island-sans);
   background: rgb(var(--island-green-rgb), 0.25);
   color: var(--island-ink);
   letter-spacing: 0;
@@ -2067,7 +2083,7 @@ body:not(.island-home):not(:has(.island-friends-page)) {
   border-radius: 2rem;
   color: var(--island-ink);
   background: transparent;
-  font: 800 0.8rem/1.4 "Nunito Variable", var(--island-sans);
+  font: 800 0.8rem/1.4 var(--island-sans);
   cursor: pointer;
   user-select: none;
 }

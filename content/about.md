@@ -17,7 +17,7 @@ passports:
     backgroundColor: "#d7d7d7"
     portrait: img/sloth_avatar.png
     stamp: Island Resident
-    title: Sleeping Human
+    title: 靚仔
     motto: Sleeping zzZ
 showDate: false
 showHero: false
@@ -55,4 +55,5 @@ showTableOfContents: false
 - Homepage wallpaper from [peach](https://www.pinterest.com/bowsersfav/) and [Zoe Ding](https://www.pinterest.com/zotintin/) on Pinterest
 - Homepage app icons一部分來自Figma UI Kit和Pinterest素材，一部分自己手搓的
 - Friends page no-entry icon created by [Pop Vectors](https://www.flaticon.com/free-icons/no-entry) - Flaticon
+- Font: [源泉圓體](https://github.com/ButTaiwan/gensen-font)
 - Powered by [**Hugo**](https://gohugo.io/) & [**Blowfish**](https://blowfish.page/)
