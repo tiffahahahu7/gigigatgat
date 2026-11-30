@@ -7,9 +7,9 @@
         twikoo.init({
             envId: "https://gigigatgat.netlify.app/.netlify/functions/twikoo",
             el: "#tcomment",
-            lang: 'en',
+            lang: {{ .Params.commentLang | default "en" }},
             region: '',
-            path: window.TWIKOO_MAGIC_PATH||window.location.pathname,
+            path: {{ with .Params.commentPath }}{{ . }}{{ else }}window.TWIKOO_MAGIC_PATH||window.location.pathname{{ end }},
         });
     </script>
 </div>

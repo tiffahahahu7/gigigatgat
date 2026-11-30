@@ -1,0 +1,18 @@
+{{ define "main" }}
+{{ $dialogue := resources.Get "img/light-dialog-box.svg" }}
+{{ $dialogueBackground := resources.FromString "img/guestbook-dialogue.svg" (replace $dialogue.Content "<svg " "<svg preserveAspectRatio=\"none\" ") }}
+{{ $dialogueMarker := resources.Get "icons/down-arrow.svg" }}
+<article class="island-guestbook" style="--guestbook-dialogue-background: url('{{ $dialogueBackground.RelPermalink }}'); --guestbook-dialogue-marker: url('{{ $dialogueMarker.RelPermalink }}')">
+  {{ partial "island-page-heading.html" (dict "eyebrow" "ISLAND GUESTBOOK" "title" .Title "icon" "guestbook" "description" .Params.intro) }}
+  <section class="island-guestbook-board" aria-label="留言簿">
+    <header class="island-guestbook-note">
+      <div>
+        <p class="island-guestbook-recipient" lang="en">TO AVOCADO</p>
+      </div>
+      <span class="island-guestbook-stamp" aria-hidden="true">{{ partial "icon.html" "green-island" }}</span>
+    </header>
+    {{ partial "comments.html" . }}
+    <noscript><p>留言簿需要啟用 JavaScript 才能載入及送出留言。</p></noscript>
+  </section>
+</article>
+{{ end }}

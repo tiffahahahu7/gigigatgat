@@ -1,13 +1,6 @@
 {{ $logo := resources.Get "img/gigigatgat.png" }}
-{{ $posts := where .Site.RegularPages "Section" "posts" }}
-{{ $postURLs := slice }}
-{{ range $posts }}
-  {{ $postURLs = $postURLs | append .RelPermalink }}
-{{ end }}
-{{ $journal := .Site.GetPage "/posts" }}
 {{ $feed := .OutputFormats.Get "RSS" }}
 {{ $items := partial "island-nav-items.html" . | append (slice
-  (dict "label" "RANDOM" "icon" "random.svg" "url" $journal.RelPermalink)
   (dict "label" "RSS" "icon" "rss.svg" "url" $feed.RelPermalink)
   (dict "label" "SUPPORT ME" "icon" "brewster.svg" "url" "https://ko-fi.com/gigigatgat")
 )}}
@@ -29,7 +22,7 @@
       {{ range $items }}
         {{ $icon := resources.Get (printf "icons/%s" .icon) }}
         <li>
-          <a href="{{ .url }}"{{ if and (eq .icon "random.svg") $posts }} data-random-posts="{{ jsonify $postURLs }}"{{ end }}>
+          <a href="{{ .url }}">
             <img class="nozoom" src="{{ $icon.RelPermalink }}" alt="" width="72" height="72">
             <span>{{ .label }}</span>
           </a>
@@ -40,7 +33,3 @@
 </div>
 {{ $audioJS := resources.Get "js/island-pronunciation.js" | minify | fingerprint }}
 <script defer src="{{ $audioJS.RelPermalink }}" integrity="{{ $audioJS.Data.Integrity }}"></script>
-{{ if $posts }}
-  {{ $randomJS := resources.Get "js/island-random.js" | minify | fingerprint }}
-  <script defer src="{{ $randomJS.RelPermalink }}" integrity="{{ $randomJS.Data.Integrity }}"></script>
-{{ end }}

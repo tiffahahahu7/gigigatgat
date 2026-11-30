@@ -2,6 +2,7 @@
 {{ $journal := .Site.GetPage "/posts" }}
 {{ $inventory := (index .Sites 0).GetPage "/inventory" }}
 {{ $recipe := (index .Sites 0).GetPage "/tags/recipe" }}
+{{ $guestbook := (index .Sites 0).GetPage "/guestbook" }}
 {{ $trip := .Site.GetPage "/tags/trip" }}
 {{ if not $trip }}
   {{ $trip = (index .Sites 0).GetPage "/tags/trip" }}
@@ -17,4 +18,5 @@
   (dict "label" "RECIPE" "icon" "recipe.svg" "url" $recipe.RelPermalink)
   (dict "label" "TRIP" "icon" "trip.svg" "url" $trip.RelPermalink)
   (dict "label" "FRIENDS" "icon" "links.svg" "url" $friends.RelPermalink)
+  (dict "label" "GUESTBOOK" "icon" "guestbook.svg" "url" $guestbook.RelPermalink)
 )}}

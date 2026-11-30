@@ -81,6 +81,13 @@ code, kbd, samp, pre, .font-mono {
     color: var(--island-ink);
 }
 
+.twikoo :is(input.el-input__inner, textarea.el-textarea__inner):is(:focus, :focus-visible) {
+  border: 1px solid var(--island-muted-brown);
+  outline: none;
+  outline-offset: 0;
+  box-shadow: none;
+}
+
 .pronounce {
     display: flex;
     flex-wrap: wrap;
@@ -565,7 +572,7 @@ mark {
   }
 }
 
-@media (width < 48rem) {
+@media (width < 900px) {
   .island-header-bar {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -582,7 +589,9 @@ mark {
   .island-header-bar .island-nav-desktop {
     display: none;
   }
+}
 
+@media (width < 48rem) {
   .island-menu {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2160,4 +2169,220 @@ body:not(.island-home):not(:has(.island-friends-page)) {
 
 .island-article .toc :is(.toc-right, .toc-inside) > div {
   border-color: var(--island-muted-brown);
+}
+
+/* Guestbook: a letter-style composer and ACNH dialogue bubbles for messages. */
+.island-guestbook {
+  max-width: 48rem;
+  margin: 1.25rem auto 3rem;
+}
+.island-guestbook-board {
+  margin-top: 2rem;
+}
+.island-guestbook-note {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--island-border);
+  border-bottom: 0;
+  border-radius: 1.8rem 2.2rem 0 0;
+  background: var(--island-cream);
+}
+.island-guestbook-note::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 0.4rem;
+  background: repeating-linear-gradient(125deg, var(--island-green) 0 1rem, var(--island-cream) 1rem 1.5rem, var(--island-surface) 1.5rem 2.5rem, var(--island-cream) 2.5rem 3rem);
+}
+.island-guestbook-recipient {
+  margin-bottom: 0.4rem;
+  font-size: var(--island-text-label);
+  line-height: var(--island-leading-ui);
+  letter-spacing: 0.1em;
+  color: var(--island-link-ink);
+}
+.island-guestbook-note h2 {
+  font-size: var(--island-text-subheading);
+  line-height: var(--island-leading-heading);
+  font-weight: 700;
+}
+.island-guestbook-stamp {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 2px dashed var(--island-green);
+  border-radius: 0.65rem;
+  color: var(--island-green);
+  transform: rotate(8deg);
+}
+.island-guestbook-stamp :is(.icon, svg) { width: 2.4rem; height: 2.4rem; }
+.island-guestbook .twikoo {
+  color: var(--island-ink);
+  font-family: var(--island-sans);
+  font-size: var(--island-text-small);
+  line-height: var(--island-leading-copy);
+}
+.island-guestbook .twikoo .tk-submit {
+  margin-top: 0;
+  padding: 0 clamp(1rem, 3vw, 2rem) clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--island-border);
+  border-top: 0;
+  border-radius: 0 0 1.9rem 2rem;
+  background: var(--island-cream);
+  box-shadow: 0 0.3rem 0 var(--island-surface);
+}
+
+.island-guestbook .twikoo .tk-replies .tk-submit {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-top: 1px solid var(--island-border);
+  border-radius: 1rem;
+}
+.island-guestbook .twikoo .tk-comment {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(1.5rem, 4vw, 2.25rem) clamp(1rem, 4vw, 2.5rem);
+}
+.island-guestbook .twikoo .tk-comment::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: var(--guestbook-dialogue-background) no-repeat center / 100% 100%;
+  pointer-events: none;
+}
+.island-guestbook .twikoo .tk-replies .tk-comment::before { content: none; }
+.island-guestbook .twikoo .tk-comments-container > .tk-comment {
+  margin-block: 2rem;
+}
+.island-guestbook .twikoo .tk-comments-container > .tk-comment > .tk-main,
+.island-guestbook .twikoo .tk-comments-container > .tk-comment > .tk-main > .tk-row,
+.island-guestbook .twikoo .tk-comments-container > .tk-comment > .tk-main > .tk-row > .tk-meta {
+  position: static;
+}
+.island-guestbook .twikoo .tk-comments-container > .tk-comment > .tk-main > .tk-row > .tk-meta > .tk-nick {
+  position: absolute;
+  top: -0.65rem;
+  left: clamp(1.75rem, 5vw, 3rem);
+  max-width: calc(100% - 5rem);
+  padding: 0.25rem 0.95rem;
+  border-radius: 999px;
+  background: var(--guestbook-name-background, #FF7717);
+  color: var(--guestbook-name-color, #EEE9CA);
+  font-size: var(--island-text-small);
+  line-height: var(--island-leading-ui);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  transform: rotate(-4deg);
+}
+.island-guestbook .twikoo .tk-comments-container > .tk-comment:nth-child(even) {
+  --guestbook-name-background: #E2826A;
+  --guestbook-name-color: #FFFFF7;
+}
+.island-guestbook .twikoo .tk-comments-container > .tk-comment::after {
+  content: "";
+  position: absolute;
+  bottom: -0.1rem;
+  left: 50%;
+  width: 0.8rem;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  background: var(--guestbook-dialogue-marker) no-repeat center / contain;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.island-guestbook .twikoo :is(input, textarea, button) { font-family: inherit; }
+.island-guestbook .twikoo :is(.el-input__inner, .el-textarea__inner) {
+  border-color: var(--island-border);
+  background: transparent;
+  color: var(--island-ink);
+  box-shadow: none;
+  font-size: var(--island-text-item);
+}
+.island-guestbook .twikoo .el-input__inner { border-radius: 0 0.8rem 0.8rem 0; }
+.island-guestbook .twikoo .el-input-group__prepend {
+  border-color: var(--island-border);
+  border-radius: 0.8rem 0 0 0.8rem;
+  background: var(--island-surface);
+  color: var(--island-ink);
+  font-size: var(--island-text-small);
+}
+.island-guestbook .twikoo .el-textarea__inner {
+  min-height: 9rem !important;
+  padding: 0.85rem 1rem;
+  border-radius: 1rem;
+  line-height: var(--island-leading-copy);
+}
+.island-guestbook .twikoo .el-button {
+  padding: 0.6rem 1.1rem;
+  border-color: var(--island-border);
+  border-radius: 2rem;
+  background: var(--island-cream);
+  color: var(--island-ink);
+  font-size: var(--island-text-small);
+}
+.island-guestbook .twikoo .el-button--primary {
+  border-color: #FFB400;
+  background: #FFB400;
+  color: var(--island-ink);
+  font-weight: 700;
+}
+.island-guestbook .twikoo .el-button:not(.is-disabled):hover { background: var(--island-surface); }
+.island-guestbook .twikoo .el-button--primary:not(.is-disabled):is(:hover, :focus-visible, :active) {
+  border-color: #FD9303;
+  background: #FD9303;
+  color: var(--island-ink);
+}
+.island-guestbook .twikoo .el-button.is-disabled { opacity: 0.55; }
+.island-guestbook .twikoo .el-button:not(.el-button--primary):not(.el-button--text) {
+  border-color: var(--island-border);
+  background: var(--island-cream);
+  color: var(--island-ink);
+}
+.island-guestbook .twikoo .el-button:not(.el-button--primary):not(.el-button--text):is(:hover, :focus, :active) {
+  border-color: var(--island-muted-brown);
+  background: var(--island-surface);
+  color: var(--island-ink);
+}
+.island-guestbook .twikoo .el-button--primary.is-disabled,
+.island-guestbook .twikoo .el-button--primary.is-disabled:is(:hover, :focus, :active) {
+  border-color: #FFB400;
+  background: #FFB400;
+  color: var(--island-ink);
+}
+.island-guestbook .twikoo textarea {
+  scrollbar-width: thin;
+  scrollbar-color: var(--island-border) transparent;
+}
+.island-guestbook .twikoo .tk-comments-container {
+  margin-top: 1.5rem;
+}
+.island-guestbook .twikoo .tk-comment {
+  margin-block: 1rem;
+  background: transparent;
+}
+.island-guestbook .twikoo .tk-replies .tk-comment { padding: 0.75rem 0 0; }
+.island-guestbook .twikoo .tk-content { font-size: var(--island-text-item); line-height: var(--island-leading-copy); }
+.island-guestbook .twikoo :is(.tk-content p, .tk-preview-container p) { font-size: inherit; }
+.island-guestbook .twikoo .tk-preview-container {
+  padding: 0.85rem 1rem;
+  border-color: var(--island-border);
+  border-radius: 1rem;
+  background: transparent;
+}
+.island-guestbook .twikoo :is(.tk-nick, .tk-reply) { color: var(--island-link-ink); }
+.island-guestbook .twikoo :is(.tk-time, .tk-action-count, .tk-meta-input .el-input__count, .tk-input .el-textarea__count, .tk-footer) {
+  color: var(--island-muted-brown);
+  font-size: var(--island-text-label);
+}
+@media (width < 48rem) {
+  .island-menu li:last-child:nth-child(3n + 1) { grid-column: 2; }
 }

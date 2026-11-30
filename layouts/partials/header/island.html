@@ -7,6 +7,9 @@
         {{ range partial "island-nav-items.html" . }}
         <li{{ if not (in (slice "ABOUT" "JOURNAL" "FRIENDS") .label) }} class="island-nav-desktop"{{ end }}><a href="{{ .url }}"{{ if eq .url $.RelPermalink }} aria-current="page"{{ end }}>{{ lower .label }}</a></li>
         {{ end }}
+        {{ with .Site.Home.OutputFormats.Get "RSS" }}
+        <li class="island-nav-desktop"><a href="{{ .RelPermalink }}">rss</a></li>
+        {{ end }}
         {{ if .Site.Params.enableSearch | default false }}
         <li class="island-nav-desktop"><button type="button" id="search-button">search</button></li>
         {{ end }}
