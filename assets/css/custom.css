@@ -582,6 +582,12 @@ mark {
   content: " · ";
 }
 
+@media (width <= 440px) {
+  .island-footer-credit #runningdays {
+    display: none;
+  }
+}
+
 @media (width < 30rem) {
   .island-logo-audio {
     /* Offset the button against the PNG's transparent right margin. */

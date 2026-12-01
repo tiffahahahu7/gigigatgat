@@ -151,6 +151,27 @@ sections:
       - title: "Come From Away"
         year: 2019
         neodb: "https://neodb.social/movie/2oPVNWZ0qu4gxr7N6JJuZm"
+      - title: "Dear Evan Hansen"
+        year: 2019
+        neodb: "https://neodb.social/movie/7GUYpuLGhVnjnGzCkZV4lw"
+      - title: "Matilda"
+        year: 2019
+        neodb: "https://neodb.social/album/1WgMLlyDhlbZ3GIghTVINT"
+      - title: "被遗忘的莫扎特"
+        year: 2019
+        neodb: "https://neodb.social/movie/4tNhcJ0VD468KWEDN8SzqL"
+      - title: "梁祝的繼承者們"
+        year: 2019
+        neodb: "https://neodb.social/album/068DP7tYtfwOoYfWiEpyH7"
+      - title: "如夢之夢"
+        year: 2019
+        neodb: "https://neodb.social/tv/season/1Mc0L9HqoSzv23BidWLcNT"
+      - title: "Les Misérables"
+        year: 2018
+        neodb: "https://neodb.social/album/4kwT4HWB2COdvJAfQksjfc"
+      - title: "Roméo & Juliette"
+        year: 2018
+        neodb: "https://neodb.social/album/0XfcSH3S2DBGBzfEgMCUAy"
       - title: "Elizabeth"
         year: 2018
         neodb: "https://neodb.social/movie/1gjctjDOEjakKHw1MIVt4p"
