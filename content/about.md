@@ -50,7 +50,7 @@ showTableOfContents: false
 又稱Raymond，容易一頭扎進自己的project出不來，欠了很多篇blog至今未面世。
 ## 製作資訊 Credit
 
-- Animal Crossing: New Horizons UI Kit by [Kat Manalo](https://manaloka.com/)
+- [Animal Crossing: New Horizons UI Kit](https://www.figma.com/community/file/1155196388062943961/animal-crossing-ui-kit) by [Kat Manalo](https://manaloka.com/)
 - Homepage wallpaper from [peach](https://www.pinterest.com/bowsersfav/) and [Zoe Ding](https://www.pinterest.com/zotintin/) on Pinterest
 - Homepage app icons一部分來自Figma UI Kit和Pinterest素材，一部分自己手搓的
 - Friends page no-entry icon created by [Pop Vectors](https://www.flaticon.com/free-icons/no-entry) - Flaticon

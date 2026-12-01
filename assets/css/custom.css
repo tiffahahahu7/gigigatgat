@@ -247,6 +247,24 @@ mark {
   }
 }
 
+@media (width < 64rem) {
+  html:has(.island-home) {
+    /* Continue the wallpaper's bottom-edge color into Safari's page canvas. */
+    --island-home-ground: #1e9e6c;
+    background-color: var(--island-home-ground);
+  }
+
+  .island-home {
+    background-color: var(--island-home-ground);
+    background-image:
+      linear-gradient(to bottom, transparent, var(--island-home-ground)),
+      var(--island-mobile-background);
+    background-position: center bottom, center;
+    background-size: 100% 1rem, cover;
+    background-repeat: no-repeat;
+  }
+}
+
 .island-home #main-content {
   display: grid;
   justify-items: center;

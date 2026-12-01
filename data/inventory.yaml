@@ -145,6 +145,18 @@ sections:
       - title: "Suffs"
         year: 2025
         neodb: "https://neodb.social/movie/0yZZzKzJIfSGiZTsppBXzw"
+      - title: "Hamilton"
+        year: 2019
+        neodb: "https://neodb.social/movie/3uv4rfKjondiU7Mbo3VvOg"
+      - title: "Come From Away"
+        year: 2019
+        neodb: "https://neodb.social/movie/2oPVNWZ0qu4gxr7N6JJuZm"
+      - title: "Elizabeth"
+        year: 2018
+        neodb: "https://neodb.social/movie/1gjctjDOEjakKHw1MIVt4p"
+      - title: "Mozart!"
+        year: 2018
+        neodb: "https://neodb.social/movie/6O2TzIwpAzriKWBJmUgyyD"
   - id: games
     title: Games
     layout: cards
