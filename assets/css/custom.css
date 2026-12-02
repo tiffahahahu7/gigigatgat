@@ -721,6 +721,44 @@ mark {
   font: 700 var(--island-text-label)/var(--island-leading-ui) var(--island-sans);
 }
 
+.island-journal-tags {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  max-width: 100%;
+}
+
+@media (width < 48rem) {
+  .island-journal-row {
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+    column-gap: 0.65rem;
+  }
+
+  .island-journal-entry {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.4rem 0.6rem;
+  }
+
+  .island-journal-entry .island-journal-title {
+    flex: 0 1 auto;
+    max-width: 100%;
+  }
+
+  .island-journal-row time,
+  .island-journal-entry {
+    padding-block: 0.75rem;
+  }
+
+  .island-journal-tags {
+    justify-content: flex-end;
+    margin-inline-start: auto;
+  }
+
+}
+
 .island-about {
   max-width: 48rem;
   margin: 3.5rem auto 0;
@@ -1757,9 +1795,15 @@ mark {
   box-shadow: 2px 3px 0 rgb(86 70 50 / 12%);
 }
 .museum-card:nth-child(even) .museum-cover { background: #e9d7b1; }
-.museum-cover img { width: 100%; height: 100%; object-fit: cover; }
+.museum-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .museum-cover :is(.icon, svg) { width: 2.5rem; height: 2.5rem; opacity: 0.3; }
-.museum-cover-caption { font-size: var(--island-text-label); }
+.museum-cover-decoration {
+  position: absolute;
+  bottom: calc(50% + 1.5rem);
+  left: 50%;
+  transform: translateX(-50%);
+}
+.museum-cover-caption { font-size: var(--island-text-label); text-align: center; }
 .museum-card h4 { margin-top: 0.65rem; font-size: var(--island-text-small); line-height: var(--island-leading-ui); overflow-wrap: anywhere; }
 .museum-card a:focus-visible { color: var(--island-link-ink); outline: 2px solid var(--island-link-ink); outline-offset: 5px; }
 .museum-links { list-style: none; }
@@ -2067,12 +2111,24 @@ body:not(.island-home):not(:has(.island-friends-page)) {
   font-family: var(--island-sans);
 }
 .db-card-cover {
-  display: block;
+  display: grid;
+  aspect-ratio: 2 / 3;
   overflow: hidden;
   border-radius: 0.5rem;
+  background: var(--island-surface);
   box-shadow: 2px 3px 8px rgb(86 70 50 / 14%);
 }
+.db-card-cover-placeholder {
+  grid-area: 1 / 1;
+  align-self: center;
+  padding: 0.4rem;
+  color: var(--island-ink);
+  font-size: var(--island-text-label);
+  text-align: center;
+}
 .article-content .db-card-cover img {
+  grid-area: 1 / 1;
+  z-index: 1;
   display: block;
   width: 100%;
   height: auto;

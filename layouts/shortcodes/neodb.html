@@ -25,7 +25,10 @@
   <aside class="db-card not-prose" aria-label="{{ $dbFetch.title }} · NeoDB">
     {{ with $dbFetch.category }}<span class="db-card-cate">{{ . }}</span>{{ end }}
     <a class="db-card-cover" href="{{ $dbUrl }}" target="_blank" rel="noopener noreferrer" aria-label="在 NeoDB 查看 {{ $dbFetch.title }}">
-      <img class="nozoom" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="{{ $dbFetch.cover_image_url }}" alt="{{ $dbFetch.title }} 封面">
+      <span class="db-card-cover-placeholder" aria-hidden="true">暫無封面</span>
+      {{ with $dbFetch.cover_image_url }}
+      <img class="nozoom" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="{{ . }}" alt="{{ $dbFetch.title }} 封面" onerror="this.style.display='none'">
+      {{ end }}
     </a>
     <div class="db-card-content">
       <h3 class="db-card-title"><a href="{{ $dbUrl }}" target="_blank" rel="noopener noreferrer">{{ $dbFetch.title }}</a></h3>

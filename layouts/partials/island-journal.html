@@ -21,8 +21,12 @@
         <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
         <div class="island-journal-entry">
           <a class="island-journal-title" href="{{ .RelPermalink }}">{{ .LinkTitle | emojify }}</a>
-          {{ range .GetTerms "tags" }}
-          <a class="island-journal-tag" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+          {{ with .GetTerms "tags" }}
+          <div class="island-journal-tags">
+            {{ range . }}
+            <a class="island-journal-tag" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+            {{ end }}
+          </div>
           {{ end }}
         </div>
       </li>
